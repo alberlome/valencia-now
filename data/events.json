@@ -1,5 +1,5 @@
 {
- "version": 13,
+ "version": 14,
  "events": [
   {
    "id": "jury26",
@@ -110,43 +110,6 @@
    }
   },
   {
-   "id": "lud-racing26",
-   "n": "Levante UD – Racing Santander",
-   "s": "2026-11-27",
-   "v": "Estadi Ciutat de València",
-   "k": "sport",
-   "sp": "football",
-   "d": {
-    "en": "LaLiga match.",
-    "es": "Partido de LaLiga.",
-    "it": "Partita di LaLiga.",
-    "de": "LaLiga-Spiel.",
-    "fr": "Match de LaLiga.",
-    "pt": "Jogo da LaLiga.",
-    "va": "Partit de LaLiga."
-   },
-   "u": "https://www.levanteud.com/es/",
-   "time": "21:00"
-  },
-  {
-   "id": "ov-abono11",
-   "n": "Orquestra de València – Silver-Garburg Piano Duo",
-   "s": "2026-11-27",
-   "time": "19:30",
-   "v": "Palau de la Música",
-   "k": "concert",
-   "u": "https://www.palauvalencia.com/",
-   "d": {
-    "en": "The city orchestra under Christian Vásquez with the Silver-Garburg piano duo.",
-    "es": "La Orquestra de València, dirigida por Christian Vásquez, con el dúo de pianos Silver-Garburg.",
-    "it": "L'Orquestra de València diretta da Christian Vásquez con il duo pianistico Silver-Garburg.",
-    "de": "Das Stadtorchester unter Christian Vásquez mit dem Klavierduo Silver-Garburg.",
-    "fr": "L'orchestre de la ville dirigé par Christian Vásquez avec le duo de pianos Silver-Garburg.",
-    "pt": "A orquestra da cidade dirigida por Christian Vásquez com o duo de pianos Silver-Garburg.",
-    "va": "L'Orquestra de València, dirigida per Christian Vásquez, amb el duo de pianos Silver-Garburg."
-   }
-  },
-  {
    "id": "motogp-valencia26",
    "n": "MotoGP – Gran Premio Motul de la Comunitat Valenciana",
    "s": "2026-11-27",
@@ -163,42 +126,6 @@
     "fr": "Dernière manche du Mondial MotoGP, Moto2 et Moto3. Courses le dimanche 29. Billets dès 61,20 €.",
     "pt": "Última prova do Mundial de MotoGP, Moto2 e Moto3. Corridas no domingo, 29. Bilhetes desde 61,20 €.",
     "va": "Última carrera del Mundial de MotoGP, Moto2 i Moto3. Carreres el diumenge 29. Entrades des de 61,20 €."
-   }
-  },
-  {
-   "id": "accept26",
-   "n": "Accept",
-   "s": "2026-11-27",
-   "time": "21:00",
-   "v": "Auditorio Roig Arena",
-   "k": "concert",
-   "u": "https://www.roigarena.com/en/event/accept-20261127/",
-   "d": {
-    "en": "The legendary German heavy metal band plays the Roig Arena's auditorium hall.",
-    "es": "La legendaria banda alemana de heavy metal actúa en la Sala Auditorio del Roig Arena.",
-    "it": "La leggendaria band heavy metal tedesca suona nella Sala Auditorio del Roig Arena.",
-    "de": "Die legendäre deutsche Heavy-Metal-Band spielt im Auditorium der Roig Arena.",
-    "fr": "Le légendaire groupe allemand de heavy metal joue dans la salle Auditorio du Roig Arena.",
-    "pt": "A lendária banda alemã de heavy metal atua na Sala Auditorio do Roig Arena.",
-    "va": "La llegendària banda alemanya de heavy metal actua a la Sala Auditori del Roig Arena."
-   }
-  },
-  {
-   "id": "yerai26",
-   "n": "Yerai Cortés – Popular",
-   "s": "2026-11-27",
-   "time": "19:30",
-   "v": "Palau de les Arts – Auditori",
-   "k": "concert",
-   "u": "https://www.lesarts.com/es/programacion/c/1326-yerai-cortes.html",
-   "d": {
-    "en": "Flamenco guitar from one of the genre's most personal young voices. From €32.",
-    "es": "Guitarra flamenca de una de las voces jóvenes más personales del género. Desde 32 €.",
-    "it": "Chitarra flamenca di una delle giovani voci più originali del genere. Da 32 €.",
-    "de": "Flamencogitarre von einer der eigenwilligsten jungen Stimmen des Genres. Ab 32 €.",
-    "fr": "Guitare flamenca par l'une des jeunes voix les plus singulières du genre. Dès 32 €.",
-    "pt": "Guitarra flamenca de uma das jovens vozes mais pessoais do género. Desde 32 €.",
-    "va": "Guitarra flamenca d'una de les veus jóvens més personals del gènere. Des de 32 €."
    }
   },
   {
