@@ -1,5 +1,5 @@
 {
- "version": 6,
+ "version": 7,
  "places": [
   {
    "id": "la3",
@@ -261,7 +261,8 @@
    "ll": [
     39.4757,
     -0.3768
-   ]
+   ],
+   "u": "https://www.cafedelashoras.com/"
   },
   {
    "id": "jimmy",
@@ -283,7 +284,8 @@
    "ll": [
     39.4772,
     -0.38
-   ]
+   ],
+   "u": "https://www.jimmyglassjazz.net/"
   },
   {
    "id": "radiocity",
@@ -3245,7 +3247,8 @@
    "ll": [
     39.4569,
     -0.3512
-   ]
+   ],
+   "u": "https://www.restaurantevertical.com/"
   },
   {
    "id": "sky-blanq",
@@ -3393,7 +3396,8 @@
    "ll": [
     39.4721,
     -0.3759
-   ]
+   ],
+   "u": "https://www.federalcafe.es/"
   },
   {
    "id": "cafe-cafeinomanos",

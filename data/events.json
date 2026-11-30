@@ -1,5 +1,5 @@
 {
- "version": 14,
+ "version": 15,
  "events": [
   {
    "id": "jury26",
@@ -36,6 +36,42 @@
    },
    "e": "2027-01-17",
    "u": "https://feverup.com/en/valencia"
+  },
+  {
+   "id": "rembrandt26",
+   "n": "Rembrandt's etchings",
+   "s": "2026-10-02",
+   "e": "2027-02-07",
+   "v": "CaixaForum València",
+   "k": "art",
+   "u": "https://www.visitvalencia.com/agenda-valencia/los-grabados-de-rembrandt-en-caixaforum-valencia",
+   "d": {
+    "en": "Exhibition of etchings by Rembrandt, one of the great masters of printmaking.",
+    "es": "Exposición de grabados de Rembrandt, uno de los grandes maestros del grabado.",
+    "it": "Mostra di incisioni di Rembrandt, uno dei grandi maestri dell'incisione.",
+    "de": "Ausstellung mit Radierungen Rembrandts, eines der großen Meister der Druckgrafik.",
+    "fr": "Exposition de gravures de Rembrandt, l'un des grands maîtres de l'estampe.",
+    "pt": "Exposição de gravuras de Rembrandt, um dos grandes mestres da gravura.",
+    "va": "Exposició de gravats de Rembrandt, un dels grans mestres del gravat."
+   }
+  },
+  {
+   "id": "pompeya26",
+   "n": "The Last Days of Pompeii – immersive experience",
+   "s": "2026-11-17",
+   "e": "2027-04-04",
+   "v": "Bombas Gens",
+   "k": "art",
+   "u": "https://www.visitvalencia.com/agenda-valencia/los-ultimos-dias-de-pompeya-asi-es-la-experiencia-inmersiva-en-bombas-gens",
+   "d": {
+    "en": "Immersive experience recreating Pompeii's last days before the eruption of Vesuvius.",
+    "es": "Experiencia inmersiva que recrea los últimos días de Pompeya antes de la erupción del Vesubio.",
+    "it": "Esperienza immersiva che ricrea gli ultimi giorni di Pompei prima dell'eruzione del Vesuvio.",
+    "de": "Immersives Erlebnis über Pompejis letzte Tage vor dem Ausbruch des Vesuvs.",
+    "fr": "Expérience immersive qui recrée les derniers jours de Pompéi avant l'éruption du Vésuve.",
+    "pt": "Experiência imersiva que recria os últimos dias de Pompeia antes da erupção do Vesúvio.",
+    "va": "Experiència immersiva que recrea els últims dies de Pompeia abans de l'erupció del Vesuvi."
+   }
   },
   {
    "id": "xmaseci26",
@@ -183,55 +219,21 @@
    "time": "10:30–14:00, 16:30–21:00"
   },
   {
-   "id": "estopa26",
-   "n": "Estopa",
-   "s": "2026-11-28",
-   "v": "Roig Arena",
-   "k": "concert",
+   "id": "wonderland26",
+   "n": "Gran Circo Wonderland – Un espectáculo de cine",
+   "s": "2026-11-27",
+   "e": "2027-01-24",
+   "v": "Av. Pío Baroja (opposite Bioparc)",
+   "k": "show",
+   "u": "https://grancircowonderland.es/",
    "d": {
-    "en": "Their only concert of 2026, with guest Mafalda Cardenal.",
-    "es": "Su único concierto de 2026, con Mafalda Cardenal como invitada.",
-    "it": "Il loro unico concerto del 2026, ospite Mafalda Cardenal.",
-    "de": "Ihr einziges Konzert 2026, Gast: Mafalda Cardenal.",
-    "fr": "Leur unique concert de 2026, invitée Mafalda Cardenal.",
-    "pt": "O seu único concerto de 2026, com a convidada Mafalda Cardenal.",
-    "va": "El seu únic concert de 2026, amb la convidada Mafalda Cardenal."
-   },
-   "u": "https://www.roigarena.com/"
-  },
-  {
-   "id": "fagioli26",
-   "n": "Franco Fagioli – Farinelli",
-   "s": "2026-11-28",
-   "v": "Palau de les Arts",
-   "k": "concert",
-   "u": "https://www.lesarts.com/",
-   "d": {
-    "en": "Star countertenor in a programme devoted to the legendary castrato Farinelli.",
-    "es": "El gran contratenor en un programa dedicado al legendario castrato Farinelli.",
-    "it": "Il celebre controtenore in un programma dedicato al leggendario castrato Farinelli.",
-    "de": "Der Star-Countertenor mit einem Programm rund um den legendären Kastraten Farinelli.",
-    "fr": "Le célèbre contre-ténor dans un programme consacré au légendaire castrat Farinelli.",
-    "pt": "O famoso contratenor num programa dedicado ao lendário castrato Farinelli.",
-    "va": "El gran contratenor en un programa dedicat al llegendari castrat Farinelli."
-   }
-  },
-  {
-   "id": "mindent26",
-   "n": "Mind Enterprises",
-   "s": "2026-11-28",
-   "time": "21:00",
-   "v": "Auditorio Roig Arena",
-   "k": "concert",
-   "u": "https://www.roigarena.com/en/event/mind-enterprises-20261128/",
-   "d": {
-    "en": "Dance-pop and indie electronica from the international project led by Andrea Tirone.",
-    "es": "Dance-pop y electrónica indie del proyecto internacional liderado por Andrea Tirone.",
-    "it": "Dance-pop ed elettronica indie dal progetto internazionale guidato da Andrea Tirone.",
-    "de": "Dance-Pop und Indie-Elektronik vom internationalen Projekt um Andrea Tirone.",
-    "fr": "Dance-pop et électro indie du projet international mené par Andrea Tirone.",
-    "pt": "Dance-pop e eletrónica indie do projeto internacional liderado por Andrea Tirone.",
-    "va": "Dance-pop i electrònica indie del projecte internacional liderat per Andrea Tirone."
+    "en": "Big-top circus with acts inspired by the movies; about two hours with an interval.",
+    "es": "Circo de gran formato con números inspirados en el cine; unas dos horas con descanso.",
+    "it": "Circo di grande formato con numeri ispirati al cinema; circa due ore con intervallo.",
+    "de": "Großzirkus mit Nummern rund ums Kino; etwa zwei Stunden mit Pause.",
+    "fr": "Grand cirque avec des numéros inspirés du cinéma ; environ deux heures avec entracte.",
+    "pt": "Circo de grande formato com números inspirados no cinema; cerca de duas horas com intervalo.",
+    "va": "Circ de gran format amb números inspirats en el cinema; unes dues hores amb descans."
    }
   },
   {
@@ -271,6 +273,43 @@
     "va": "Bàsquet femení, Lliga Femenina Endesa. Confirma el pavelló a la web del club."
    },
    "u": "https://www.valenciabasket.com/"
+  },
+  {
+   "id": "unesco10-26",
+   "n": "Fallas UNESCO 10th anniversary – Piromusical & cremà",
+   "s": "2026-11-30",
+   "time": "21:00",
+   "v": "Plaza de la Crida (Torres de Serranos)",
+   "k": "party",
+   "u": "https://www.valenciabonita.es/2026/11/26/programacion-10-aniversario-fallas-unesco-2026/",
+   "d": {
+    "en": "Free piromusical by Hermanos Caballer and the burning of a figure by the Serranos Towers to celebrate ten years of the Fallas as UNESCO heritage, after a parade.",
+    "es": "Piromusical gratuito de Hermanos Caballer y cremà de una figura junto a las Torres de Serranos por los diez años de las Fallas como Patrimonio de la Humanidad, tras un pasacalle.",
+    "it": "Piromusicale gratuito di Hermanos Caballer e cremà di una figura accanto alle Torri di Serranos per i dieci anni delle Fallas Patrimonio UNESCO, dopo una sfilata.",
+    "de": "Kostenloses Pyromusical von Hermanos Caballer und Verbrennung einer Figur an den Serranos-Türmen zum zehnjährigen UNESCO-Welterbe der Fallas, nach einem Umzug.",
+    "fr": "Piromusical gratuit des Hermanos Caballer et cremà d'une figure près des tours de Serranos pour les dix ans des Fallas au patrimoine de l'UNESCO, après un défilé.",
+    "pt": "Piromusical gratuito dos Hermanos Caballer e cremà de uma figura junto às Torres de Serranos pelos dez anos das Fallas como Património da UNESCO, após um desfile.",
+    "va": "Piromusical gratuït dels Germans Caballer i cremà d'una figura al costat de les Torres de Serrans pels deu anys de les Falles com a Patrimoni de la Humanitat, després d'una cercavila."
+   }
+  },
+  {
+   "id": "playmobil26",
+   "n": "Playmobil diorama – King Jaume I",
+   "s": "2026-11-30",
+   "e": "2027-02-07",
+   "time": "Tu-Sa 10:00–19:00; Su 10:00–14:00",
+   "v": "Museu d'Història de València",
+   "k": "art",
+   "u": "https://www.valenciabonita.es/2026/11/30/exposiciones-playmobil-comunitat-valenciana-navidad-2026/",
+   "d": {
+    "en": "Large Playmobil diorama about King Jaume I, founder of the Kingdom of Valencia. €2, free on Sundays.",
+    "es": "Gran diorama de clicks de Playmobil sobre el rey Jaume I, fundador del Reino de Valencia. 2 €, gratis los domingos.",
+    "it": "Grande diorama Playmobil sul re Giacomo I, fondatore del Regno di Valencia. 2 €, gratis la domenica.",
+    "de": "Großes Playmobil-Diorama über König Jakob I., den Gründer des Königreichs Valencia. 2 €, sonntags gratis.",
+    "fr": "Grand diorama Playmobil sur le roi Jacques Iᵉʳ, fondateur du royaume de Valence. 2 €, gratuit le dimanche.",
+    "pt": "Grande diorama Playmobil sobre o rei Jaime I, fundador do Reino de Valência. 2 €, grátis aos domingos.",
+    "va": "Gran diorama de clics de Playmobil sobre el rei Jaume I, fundador del Regne de València. 2 €, gratis els diumenges."
+   }
   },
   {
    "id": "motogp-test26",
@@ -417,6 +456,42 @@
    }
   },
   {
+   "id": "alaska26",
+   "n": "Gran Circo Alaska – Dumbo, el musical",
+   "s": "2026-12-04",
+   "e": "2027-01-17",
+   "v": "Bulevar Sur (next to the Cementerio General)",
+   "k": "show",
+   "u": "https://grancircoalaska.es/entradas-circo-alaska-valencia/",
+   "d": {
+    "en": "Family musical circus inspired by Dumbo; tickets online from €8.",
+    "es": "Circo musical familiar inspirado en Dumbo; entradas online desde 8 €.",
+    "it": "Circo musicale per famiglie ispirato a Dumbo; biglietti online da 8 €.",
+    "de": "Musikalischer Familienzirkus nach Dumbo; Tickets online ab 8 €.",
+    "fr": "Cirque musical familial inspiré de Dumbo ; billets en ligne dès 8 €.",
+    "pt": "Circo musical familiar inspirado no Dumbo; bilhetes online desde 8 €.",
+    "va": "Circ musical familiar inspirat en Dumbo; entrades en línia des de 8 €."
+   }
+  },
+  {
+   "id": "faura26",
+   "n": "Fira de Faura",
+   "s": "2026-12-04",
+   "e": "2026-12-06",
+   "v": "Faura (Camp de Morvedre)",
+   "k": "market",
+   "u": "https://www.valenciabonita.es/2026/11/30/fira-de-faura-2026/",
+   "d": {
+    "en": "Traditional fair of medieval origin that heralds Christmas: almost 1 km of stalls with toys, turrón and sweets; main day Sun 6 Dec, with concert and fireworks.",
+    "es": "Feria tradicional de origen medieval que anuncia la Navidad: casi 1 km de puestos de juguetes, turrón y dulces; el día grande es el domingo 6, con concierto y fuegos.",
+    "it": "Fiera tradizionale di origine medievale che annuncia il Natale: quasi 1 km di bancarelle di giocattoli, torrone e dolci; giorno clou domenica 6, con concerto e fuochi.",
+    "de": "Traditioneller Markt mittelalterlichen Ursprungs, der Weihnachten einläutet: fast 1 km Stände mit Spielzeug, Turrón und Süßem; Haupttag So. 6.12. mit Konzert und Feuerwerk.",
+    "fr": "Foire traditionnelle d'origine médiévale qui annonce Noël : près d'1 km d'étals de jouets, de touron et de douceurs ; grand jour le dimanche 6, avec concert et feux d'artifice.",
+    "pt": "Feira tradicional de origem medieval que anuncia o Natal: quase 1 km de bancas de brinquedos, torrão e doces; o dia grande é domingo, 6, com concerto e fogo de artifício.",
+    "va": "Fira tradicional d'origen medieval que anuncia el Nadal: quasi 1 km de parades de joguets, torró i dolços; el dia gran és diumenge 6, amb concert i focs."
+   }
+  },
+  {
    "id": "raimundo26",
    "n": "Raimundo Amador",
    "s": "2026-12-05",
@@ -466,6 +541,25 @@
     "fr": "Balade en bateau dans le port avec le Père Noël et le Grinch (5–8, 12–13 déc. et tous les jours du 19 déc. au 4 janv.).",
     "pt": "Passeio de barco pelo porto com o Pai Natal e o Grinch (5–8, 12–13 dez e diariamente de 19 dez a 4 jan).",
     "va": "Passeig en barca pel port amb el Pare Noel i el Grinch (5–8, 12–13 des i cada dia del 19 des al 4 gen)."
+   }
+  },
+  {
+   "id": "espurnes26",
+   "n": "Espurnes de Nadal – Christmas fireworks",
+   "s": "2026-12-05",
+   "e": "2027-01-02",
+   "time": "20:30",
+   "v": "Plaza del Ayuntamiento",
+   "k": "party",
+   "u": "https://www.valenciabonita.es/2026/11/28/pirotecnia-valencia-navidad-2026-2027/",
+   "d": {
+    "en": "Free light-and-colour fireworks by Pirotecnia Valenciana on Christmas Saturdays: 5, 12, 19 and 26 Dec and 2 Jan.",
+    "es": "Espectáculos pirotécnicos gratuitos de luz y color de Pirotecnia Valenciana los sábados de Navidad: 5, 12, 19 y 26 de diciembre y 2 de enero.",
+    "it": "Spettacoli pirotecnici gratuiti di luce e colore di Pirotecnia Valenciana i sabati di Natale: 5, 12, 19 e 26 dicembre e 2 gennaio.",
+    "de": "Kostenlose Licht- und Farbfeuerwerke von Pirotecnia Valenciana an den Weihnachtssamstagen: 5., 12., 19. und 26. Dezember und 2. Januar.",
+    "fr": "Spectacles pyrotechniques gratuits de lumière et de couleur de Pirotecnia Valenciana les samedis de Noël : 5, 12, 19 et 26 décembre et 2 janvier.",
+    "pt": "Espetáculos pirotécnicos gratuitos de luz e cor da Pirotecnia Valenciana aos sábados de Natal: 5, 12, 19 e 26 de dezembro e 2 de janeiro.",
+    "va": "Espectacles pirotècnics gratuïts de llum i color de Pirotecnia Valenciana els dissabtes de Nadal: 5, 12, 19 i 26 de desembre i 2 de gener."
    }
   },
   {
@@ -901,6 +995,43 @@
    "time": "20:30"
   },
   {
+   "id": "adviento26",
+   "n": "Advent calendar video-mapping – Palau de la Generalitat",
+   "s": "2026-12-12",
+   "e": "2026-12-24",
+   "time": "20:00–22:00",
+   "v": "Palau de la Generalitat / Plaza de la Virgen",
+   "k": "other",
+   "u": "https://www.valenciabonita.es/2026/09/24/navidad-palau-generalitat-valenciana-2026/",
+   "d": {
+    "en": "Free: each night a different Advent-calendar image is projected on the palace tower (repeats about every 15 min), with a 15 m Christmas tree in the square.",
+    "es": "Gratis: cada noche se proyecta una imagen distinta del calendario de Adviento sobre la torre del palacio (se repite cada 15 min aprox.), con un árbol de 15 m en la plaza.",
+    "it": "Gratis: ogni sera un'immagine diversa del calendario dell'Avvento viene proiettata sulla torre del palazzo (si ripete ogni 15 min circa), con un albero di 15 m nella piazza.",
+    "de": "Gratis: Jeden Abend wird ein anderes Adventskalender-Motiv auf den Palastturm projiziert (etwa alle 15 Min.), dazu ein 15 m hoher Baum auf dem Platz.",
+    "fr": "Gratuit : chaque soir, une image différente du calendrier de l'Avent est projetée sur la tour du palais (toutes les 15 min environ), avec un sapin de 15 m sur la place.",
+    "pt": "Grátis: cada noite é projetada uma imagem diferente do calendário do Advento na torre do palácio (repete-se a cada 15 min aprox.), com uma árvore de 15 m na praça.",
+    "va": "Gratuït: cada nit es projecta una imatge diferent del calendari d'Advent sobre la torre del palau (es repeteix cada 15 min aprox.), amb un arbre de 15 m a la plaça."
+   }
+  },
+  {
+   "id": "cahhnadal26",
+   "n": "Christmas at the Centre de Arte Hortensia Herrero",
+   "s": "2026-12-12",
+   "e": "2027-01-05",
+   "v": "Centre de Arte Hortensia Herrero (C/ del Mar)",
+   "k": "art",
+   "u": "https://tickets.cahh.es/1267-web-actividades",
+   "d": {
+    "en": "Christmas programme with family workshops, storytelling, carols (13 Dec, 18:00) and night visits on 26 Dec and 2 Jan at 20:00.",
+    "es": "Programa navideño con talleres familiares, cuentacuentos, villancicos (13 dic, 18:00) y visitas nocturnas el 26 de diciembre y el 2 de enero a las 20:00.",
+    "it": "Programma natalizio con laboratori per famiglie, racconti, canti natalizi (13 dic, 18:00) e visite notturne il 26 dicembre e il 2 gennaio alle 20:00.",
+    "de": "Weihnachtsprogramm mit Familienworkshops, Erzählstunden, Weihnachtsliedern (13.12., 18 Uhr) und Abendführungen am 26.12. und 2.1. um 20 Uhr.",
+    "fr": "Programme de Noël avec ateliers en famille, contes, chants de Noël (13 déc., 18h) et visites nocturnes les 26 décembre et 2 janvier à 20h.",
+    "pt": "Programa de Natal com oficinas para famílias, contos, cânticos de Natal (13 dez, 18:00) e visitas noturnas a 26 de dezembro e 2 de janeiro às 20:00.",
+    "va": "Programa nadalenc amb tallers familiars, contacontes, nadales (13 des, 18:00) i visites nocturnes el 26 de desembre i el 2 de gener a les 20:00."
+   }
+  },
+  {
    "id": "benimarket26",
    "n": "Benimarket – Christmas edition",
    "s": "2026-12-13",
@@ -1168,6 +1299,24 @@
     "fr": "Concert de Noël gratuit de l'orchestre d'harmonie municipal avec chœur et solistes ; billets (2 max.) dès le 18 déc.",
     "pt": "Concerto de Natal gratuito da banda sinfónica municipal com coro e solistas; bilhetes (máx. 2) a partir de 18 dez.",
     "va": "Concert de Nadal gratuït de la Banda Simfònica Municipal amb cor i solistes; entrades (màx. 2) des del 18 de desembre."
+   }
+  },
+  {
+   "id": "papanoelada26",
+   "n": "Papanoelada Motera Solidaria",
+   "s": "2026-12-20",
+   "time": "16:00",
+   "v": "Bulevar Sur → Ausiàs March, Av. Francia, Alameda, Colón, Xàtiva",
+   "k": "other",
+   "u": "https://papanoelada.com/",
+   "d": {
+    "en": "Hundreds of bikers dressed as Santa ride through the city collecting and delivering toys for children in need.",
+    "es": "Cientos de moteros disfrazados de Papá Noel recorren la ciudad repartiendo juguetes a niños en situación vulnerable.",
+    "it": "Centinaia di motociclisti vestiti da Babbo Natale attraversano la città portando giocattoli ai bambini in difficoltà.",
+    "de": "Hunderte als Weihnachtsmann verkleidete Motorradfahrer fahren durch die Stadt und bringen Spielzeug für bedürftige Kinder.",
+    "fr": "Des centaines de motards déguisés en Père Noël traversent la ville en distribuant des jouets aux enfants défavorisés.",
+    "pt": "Centenas de motards vestidos de Pai Natal percorrem a cidade a distribuir brinquedos a crianças carenciadas.",
+    "va": "Centenars de motoristes disfressats de Pare Noel recorren la ciutat repartint joguets a xiquets en situació vulnerable."
    }
   },
   {
@@ -1458,6 +1607,25 @@
     "fr": "Spectacle de chorale gospel entraînant ; deux dates seulement : 1er janv. à 19h et 5 janv. à 20h.",
     "pt": "Vibrante espetáculo de coro gospel; apenas duas sessões: 1 jan. às 19:00 e 5 jan. às 20:00.",
     "va": "Vibrant espectacle de cor gospel; només dues funcions: l'1 de gener a les 19.00 i el 5 de gener a les 20.00."
+   }
+  },
+  {
+   "id": "xativamedieval27",
+   "n": "Medieval Christmas market – Xàtiva",
+   "s": "2027-01-02",
+   "e": "2027-01-06",
+   "time": "11:00–15:00, 17:00–",
+   "v": "Plaza del Mercat, Xàtiva",
+   "k": "market",
+   "u": "https://www.valenciabonita.es/2026/11/28/navidad-en-xativa-2026/",
+   "d": {
+    "en": "Medieval-style market in Xàtiva's old town over the Three Kings days; opens Sat 2 Jan at 13:00.",
+    "es": "Mercado medieval navideño en el casco histórico de Xàtiva durante los días de Reyes; abre el sábado 2 de enero a las 13:00.",
+    "it": "Mercato medievale natalizio nel centro storico di Xàtiva nei giorni dell'Epifania; apre sabato 2 gennaio alle 13:00.",
+    "de": "Mittelalterlicher Weihnachtsmarkt in der Altstadt von Xàtiva rund um Dreikönige; Eröffnung Sa. 2.1. um 13 Uhr.",
+    "fr": "Marché médiéval de Noël dans la vieille ville de Xàtiva pendant les jours des Rois ; ouverture le samedi 2 janvier à 13h.",
+    "pt": "Mercado medieval de Natal no centro histórico de Xàtiva durante os dias de Reis; abre sábado, 2 de janeiro, às 13:00.",
+    "va": "Mercat medieval nadalenc al nucli antic de Xàtiva durant els dies de Reis; obri dissabte 2 de gener a les 13:00."
    }
   },
   {
