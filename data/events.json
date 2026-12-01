@@ -1,5 +1,5 @@
 {
- "version": 15,
+ "version": 16,
  "events": [
   {
    "id": "jury26",
@@ -109,62 +109,6 @@
    "e": "2027-01-06"
   },
   {
-   "id": "motogp-fanfest26",
-   "n": "MotoGP Fan Fest",
-   "s": "2026-11-25",
-   "e": "2026-11-29",
-   "v": "Ciutat de les Arts i les Ciències",
-   "k": "sport",
-   "sp": "motor",
-   "u": "https://www.motogp.com/",
-   "d": {
-    "en": "Free MotoGP fan zone in the city: riders, simulators, gaming and big screens for the races. Free, advance registration required.",
-    "es": "Zona de aficionados gratuita de MotoGP en la ciudad: pilotos, simuladores, videojuegos y pantallas para ver las carreras. Gratis con inscripción previa.",
-    "it": "Fan zone gratuita della MotoGP in città: piloti, simulatori, videogiochi e maxischermi per le gare. Gratis con registrazione.",
-    "de": "Kostenlose MotoGP-Fanzone in der Stadt: Fahrer, Simulatoren, Gaming und Leinwände für die Rennen. Gratis, Anmeldung nötig.",
-    "fr": "Fan zone MotoGP gratuite en ville : pilotes, simulateurs, jeux vidéo et écrans géants pour les courses. Gratuit sur inscription.",
-    "pt": "Zona de fãs gratuita do MotoGP na cidade: pilotos, simuladores, videojogos e ecrãs gigantes para as corridas. Grátis com inscrição prévia.",
-    "va": "Zona d'aficionats gratuïta de MotoGP a la ciutat: pilots, simuladors, videojocs i pantalles per a veure les carreres. Gratis amb inscripció prèvia."
-   }
-  },
-  {
-   "id": "2ruedas26",
-   "n": "Salón 2Ruedas",
-   "s": "2026-11-27",
-   "e": "2026-11-29",
-   "v": "Feria Valencia",
-   "k": "fair",
-   "u": "https://dosruedas.feriavalencia.com/",
-   "d": {
-    "en": "Motorbike and bicycle show: new models, accessories, test rides and stunt shows.",
-    "es": "Salón de la moto y la bici: novedades, accesorios, pruebas y exhibiciones.",
-    "it": "Salone di moto e bici: novità, accessori, prove ed esibizioni.",
-    "de": "Motorrad- und Fahrradmesse: Neuheiten, Zubehör, Probefahrten und Shows.",
-    "fr": "Salon de la moto et du vélo : nouveautés, accessoires, essais et démonstrations.",
-    "pt": "Salão de motas e bicicletas: novidades, acessórios, test-drives e exibições.",
-    "va": "Saló de la moto i la bici: novetats, accessoris, proves i exhibicions."
-   }
-  },
-  {
-   "id": "motogp-valencia26",
-   "n": "MotoGP – Gran Premio Motul de la Comunitat Valenciana",
-   "s": "2026-11-27",
-   "e": "2026-11-29",
-   "v": "Circuit Ricardo Tormo (Cheste)",
-   "k": "sport",
-   "sp": "motor",
-   "u": "https://www.circuitricardotormo.com/",
-   "d": {
-    "en": "Season finale of the MotoGP, Moto2 and Moto3 World Championship. Races on Sunday 29. Tickets from €61.20.",
-    "es": "Última carrera del Mundial de MotoGP, Moto2 y Moto3. Carreras el domingo 29. Entradas desde 61,20 €.",
-    "it": "Gara finale del Mondiale MotoGP, Moto2 e Moto3. Gare domenica 29. Biglietti da 61,20 €.",
-    "de": "Saisonfinale der MotoGP-, Moto2- und Moto3-WM. Rennen am Sonntag, 29. Tickets ab 61,20 €.",
-    "fr": "Dernière manche du Mondial MotoGP, Moto2 et Moto3. Courses le dimanche 29. Billets dès 61,20 €.",
-    "pt": "Última prova do Mundial de MotoGP, Moto2 e Moto3. Corridas no domingo, 29. Bilhetes desde 61,20 €.",
-    "va": "Última carrera del Mundial de MotoGP, Moto2 i Moto3. Carreres el diumenge 29. Entrades des de 61,20 €."
-   }
-  },
-  {
    "id": "pistahielo26",
    "n": "Ice rink & carousel – Plaza del Ayuntamiento",
    "s": "2026-11-27",
@@ -235,44 +179,6 @@
     "pt": "Circo de grande formato com números inspirados no cinema; cerca de duas horas com intervalo.",
     "va": "Circ de gran format amb números inspirats en el cinema; unes dues hores amb descans."
    }
-  },
-  {
-   "id": "vcf-osasuna26",
-   "n": "Valencia CF – CA Osasuna",
-   "s": "2026-11-29",
-   "v": "Mestalla",
-   "k": "sport",
-   "sp": "football",
-   "d": {
-    "en": "LaLiga match.",
-    "es": "Partido de LaLiga.",
-    "it": "Partita di LaLiga.",
-    "de": "LaLiga-Spiel.",
-    "fr": "Match de LaLiga.",
-    "pt": "Jogo da LaLiga.",
-    "va": "Partit de LaLiga."
-   },
-   "u": "https://www.valenciacf.com/",
-   "time": "14:00"
-  },
-  {
-   "id": "vbcf-estepona26",
-   "n": "Valencia BC (women) – Impulso 360 Estepona",
-   "s": "2026-11-29",
-   "time": "12:15",
-   "v": "Roig Arena",
-   "k": "sport",
-   "sp": "basketball",
-   "d": {
-    "en": "Women's basketball, Liga Femenina Endesa. Check venue on the club website.",
-    "es": "Baloncesto femenino, Liga Femenina Endesa. Confirma el pabellón en la web del club.",
-    "it": "Basket femminile, Liga Femenina Endesa. Verifica l'impianto sul sito del club.",
-    "de": "Frauenbasketball, Liga Femenina Endesa. Halle auf der Vereinsseite prüfen.",
-    "fr": "Basket féminin, Liga Femenina Endesa. Vérifiez la salle sur le site du club.",
-    "pt": "Basquetebol feminino, Liga Femenina Endesa. Confirme o pavilhão no site do clube.",
-    "va": "Bàsquet femení, Lliga Femenina Endesa. Confirma el pavelló a la web del club."
-   },
-   "u": "https://www.valenciabasket.com/"
   },
   {
    "id": "unesco10-26",
