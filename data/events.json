@@ -1,5 +1,5 @@
 {
- "version": 16,
+ "version": 17,
  "events": [
   {
    "id": "jury26",
@@ -178,24 +178,6 @@
     "fr": "Grand cirque avec des numéros inspirés du cinéma ; environ deux heures avec entracte.",
     "pt": "Circo de grande formato com números inspirados no cinema; cerca de duas horas com intervalo.",
     "va": "Circ de gran format amb números inspirats en el cinema; unes dues hores amb descans."
-   }
-  },
-  {
-   "id": "unesco10-26",
-   "n": "Fallas UNESCO 10th anniversary – Piromusical & cremà",
-   "s": "2026-11-30",
-   "time": "21:00",
-   "v": "Plaza de la Crida (Torres de Serranos)",
-   "k": "party",
-   "u": "https://www.valenciabonita.es/2026/11/26/programacion-10-aniversario-fallas-unesco-2026/",
-   "d": {
-    "en": "Free piromusical by Hermanos Caballer and the burning of a figure by the Serranos Towers to celebrate ten years of the Fallas as UNESCO heritage, after a parade.",
-    "es": "Piromusical gratuito de Hermanos Caballer y cremà de una figura junto a las Torres de Serranos por los diez años de las Fallas como Patrimonio de la Humanidad, tras un pasacalle.",
-    "it": "Piromusicale gratuito di Hermanos Caballer e cremà di una figura accanto alle Torri di Serranos per i dieci anni delle Fallas Patrimonio UNESCO, dopo una sfilata.",
-    "de": "Kostenloses Pyromusical von Hermanos Caballer und Verbrennung einer Figur an den Serranos-Türmen zum zehnjährigen UNESCO-Welterbe der Fallas, nach einem Umzug.",
-    "fr": "Piromusical gratuit des Hermanos Caballer et cremà d'une figure près des tours de Serranos pour les dix ans des Fallas au patrimoine de l'UNESCO, après un défilé.",
-    "pt": "Piromusical gratuito dos Hermanos Caballer e cremà de uma figura junto às Torres de Serranos pelos dez anos das Fallas como Património da UNESCO, após um desfile.",
-    "va": "Piromusical gratuït dels Germans Caballer i cremà d'una figura al costat de les Torres de Serrans pels deu anys de les Falles com a Patrimoni de la Humanitat, després d'una cercavila."
    }
   },
   {
