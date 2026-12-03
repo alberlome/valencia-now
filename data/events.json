@@ -1,5 +1,5 @@
 {
- "version": 17,
+ "version": 18,
  "events": [
   {
    "id": "jury26",
@@ -197,43 +197,6 @@
     "fr": "Grand diorama Playmobil sur le roi Jacques Iᵉʳ, fondateur du royaume de Valence. 2 €, gratuit le dimanche.",
     "pt": "Grande diorama Playmobil sobre o rei Jaime I, fundador do Reino de Valência. 2 €, grátis aos domingos.",
     "va": "Gran diorama de clics de Playmobil sobre el rei Jaume I, fundador del Regne de València. 2 €, gratis els diumenges."
-   }
-  },
-  {
-   "id": "motogp-test26",
-   "n": "MotoGP Valencia Test",
-   "s": "2026-12-01",
-   "time": "10:00",
-   "v": "Circuit Ricardo Tormo (Cheste)",
-   "k": "sport",
-   "sp": "motor",
-   "u": "https://www.circuitricardotormo.com/",
-   "d": {
-    "en": "Official test: first laps of the new 2027 850cc bikes, 10:00–17:00. Tickets on the circuit website.",
-    "es": "Test oficial: primeras vueltas de las nuevas motos de 850 cc de 2027, de 10:00 a 17:00. Entradas en la web del circuito.",
-    "it": "Test ufficiale: primi giri delle nuove moto 850 cc del 2027, 10:00–17:00. Biglietti sul sito del circuito.",
-    "de": "Offizieller Test: erste Runden der neuen 850-cm³-Bikes für 2027, 10–17 Uhr. Tickets auf der Website der Strecke.",
-    "fr": "Test officiel : premiers tours des nouvelles motos 850 cm³ de 2027, de 10 h à 17 h. Billets sur le site du circuit.",
-    "pt": "Teste oficial: primeiras voltas das novas motos de 850 cc de 2027, das 10:00 às 17:00. Bilhetes no site do circuito.",
-    "va": "Test oficial: primeres voltes de les noves motos de 850 cc de 2027, de 10:00 a 17:00. Entrades a la web del circuit."
-   }
-  },
-  {
-   "id": "perianes26",
-   "n": "Javier Perianes – Chopin",
-   "s": "2026-12-01",
-   "time": "19:30",
-   "v": "Palau de la Música – Sala Iturbi",
-   "k": "concert",
-   "u": "https://palauvalencia.com/event?id=2684&mod=1795601019",
-   "d": {
-    "en": "Spain's star pianist plays Chopin nocturnes, mazurkas and waltzes.",
-    "es": "El gran pianista español interpreta nocturnos, mazurcas y valses de Chopin.",
-    "it": "Il grande pianista spagnolo interpreta notturni, mazurche e valzer di Chopin.",
-    "de": "Spaniens Starpianist spielt Nocturnes, Mazurken und Walzer von Chopin.",
-    "fr": "Le grand pianiste espagnol joue nocturnes, mazurkas et valses de Chopin.",
-    "pt": "O grande pianista espanhol interpreta noturnos, mazurcas e valsas de Chopin.",
-    "va": "El gran pianista espanyol interpreta nocturns, masurques i valsos de Chopin."
    }
   },
   {
