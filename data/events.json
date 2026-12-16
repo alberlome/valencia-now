@@ -1,5 +1,5 @@
 {
- "version": 18,
+ "version": 19,
  "events": [
   {
    "id": "jury26",
@@ -200,113 +200,6 @@
    }
   },
   {
-   "id": "expo42k26",
-   "n": "Expo 42K — Valencia Marathon",
-   "s": "2026-12-03",
-   "e": "2026-12-05",
-   "v": "Feria Valencia",
-   "k": "fair",
-   "u": "https://www.valenciaciudaddelrunning.com/en/",
-   "d": {
-    "en": "Runners' fair and bib pick-up for the Valencia Marathon: brands, gear and running talks.",
-    "es": "Feria del corredor y recogida de dorsales del Maratón Valencia: marcas, material y charlas.",
-    "it": "Fiera del runner e ritiro pettorali della Maratona di Valencia: marchi, materiale e incontri.",
-    "de": "Läufermesse und Startnummernausgabe des Valencia-Marathons: Marken, Ausrüstung, Vorträge.",
-    "fr": "Salon du coureur et retrait des dossards du Marathon de Valence : marques, matériel, conférences.",
-    "pt": "Feira do corredor e levantamento de dorsais da Maratona de Valência: marcas, material e palestras.",
-    "va": "Fira del corredor i recollida de dorsals del Marató València: marques, material i xarrades."
-   }
-  },
-  {
-   "id": "catupecu26",
-   "n": "Catupecu Machu",
-   "s": "2026-12-04",
-   "v": "Sala Rock City",
-   "k": "concert",
-   "d": {
-    "en": "Argentine rock.",
-    "es": "Rock argentino.",
-    "it": "Rock argentino.",
-    "de": "Argentinischer Rock.",
-    "fr": "Rock argentin.",
-    "pt": "Rock argentino.",
-    "va": "Rock argentí."
-   }
-  },
-  {
-   "id": "ov-rousset26",
-   "n": "Orquestra de València – Haydn & Mozart (Christophe Rousset)",
-   "s": "2026-12-04",
-   "time": "19:30",
-   "v": "Palau de la Música",
-   "k": "concert",
-   "u": "https://www.visitvalencia.com/agenda-valencia/conciertos-de-la-orquesta-de-la-valencia-en-el-palau-de-la-musica",
-   "d": {
-    "en": "Haydn and Mozart symphonies conducted by Christophe Rousset.",
-    "es": "Sinfonías de Haydn y Mozart dirigidas por Christophe Rousset.",
-    "it": "Sinfonie di Haydn e Mozart dirette da Christophe Rousset.",
-    "de": "Sinfonien von Haydn und Mozart unter Christophe Rousset.",
-    "fr": "Symphonies de Haydn et Mozart dirigées par Christophe Rousset.",
-    "pt": "Sinfonias de Haydn e Mozart dirigidas por Christophe Rousset.",
-    "va": "Simfonies de Haydn i Mozart dirigides per Christophe Rousset."
-   }
-  },
-  {
-   "id": "feriaautomovil26",
-   "n": "Feria del Automóvil de Valencia",
-   "s": "2026-12-04",
-   "e": "2026-12-06",
-   "time": "10:00–20:00",
-   "v": "Feria Valencia",
-   "k": "fair",
-   "sp": "motor",
-   "u": "https://www.feriaautomovil.es/",
-   "d": {
-    "en": "Spain's biggest car show: new, electric and used cars from dozens of brands, across four halls.",
-    "es": "La mayor feria del automóvil de España: coches nuevos, eléctricos y de ocasión de decenas de marcas en cuatro pabellones.",
-    "it": "La più grande fiera dell'auto in Spagna: auto nuove, elettriche e usate di decine di marchi in quattro padiglioni.",
-    "de": "Spaniens größte Automesse: Neu-, Elektro- und Gebrauchtwagen Dutzender Marken in vier Hallen.",
-    "fr": "Le plus grand salon automobile d'Espagne : voitures neuves, électriques et d'occasion de dizaines de marques, sur quatre halls.",
-    "pt": "A maior feira automóvel de Espanha: carros novos, elétricos e usados de dezenas de marcas em quatro pavilhões.",
-    "va": "La fira de l'automòbil més gran d'Espanya: cotxes nous, elèctrics i d'ocasió de desenes de marques en quatre pavellons."
-   }
-  },
-  {
-   "id": "luces26",
-   "n": "Christmas lights switch-on",
-   "s": "2026-12-04",
-   "v": "Plaza del Ayuntamiento",
-   "k": "party",
-   "u": "https://www.visitvalencia.com/agenda-valencia/encendido-de-las-luces-de-navidad-en-valencia-2026",
-   "d": {
-    "en": "Free evening party as the falleras mayores switch on the city's Christmas lights beside the giant tree; time to be confirmed, expect crowds and traffic cuts.",
-    "es": "Fiesta gratuita en la que las falleras mayores encienden las luces navideñas junto al gran árbol; hora por confirmar, habrá mucha gente y cortes de tráfico.",
-    "it": "Festa gratuita: le falleras mayores accendono le luci di Natale accanto al grande albero; orario da confermare, folla e strade chiuse.",
-    "de": "Kostenloses Fest, bei dem die Falleras Mayores die Weihnachtsbeleuchtung am großen Baum einschalten; Uhrzeit noch offen, viel Andrang und Straßensperren.",
-    "fr": "Fête gratuite où les falleras mayores allument les illuminations de Noël près du grand sapin ; horaire à confirmer, foule et routes fermées.",
-    "pt": "Festa gratuita em que as falleras mayores acendem as luzes de Natal junto à grande árvore; hora por confirmar, muita gente e cortes de trânsito.",
-    "va": "Festa gratuïta en què les falleres majors encenen les llums de Nadal al costat del gran arbre; hora per confirmar, hi haurà molta gent i talls de trànsit."
-   }
-  },
-  {
-   "id": "laleona26",
-   "n": "La Leona – Olga Pericet",
-   "s": "2026-12-04",
-   "time": "19:30",
-   "v": "Palau de les Arts – Teatre Martín i Soler",
-   "k": "show",
-   "u": "https://www.lesarts.com/es/programacion/c/1293-la-leona.html",
-   "d": {
-    "en": "Acclaimed flamenco dance piece by National Dance Award winner Olga Pericet, with live music. From €30.",
-    "es": "Aclamado espectáculo de baile flamenco de la Premio Nacional de Danza Olga Pericet, con música en directo. Desde 30 €.",
-    "it": "Acclamato spettacolo di danza flamenca di Olga Pericet, Premio Nazionale di Danza, con musica dal vivo. Da 30 €.",
-    "de": "Gefeiertes Flamenco-Tanzstück der Nationalpreisträgerin Olga Pericet mit Livemusik. Ab 30 €.",
-    "fr": "Spectacle de danse flamenca acclamé d'Olga Pericet, Prix national de danse, avec musique live. Dès 30 €.",
-    "pt": "Aclamado espetáculo de dança flamenca de Olga Pericet, Prémio Nacional de Dança, com música ao vivo. Desde 30 €.",
-    "va": "Aclamat espectacle de ball flamenc de la Premi Nacional de Dansa Olga Pericet, amb música en directe. Des de 30 €."
-   }
-  },
-  {
    "id": "alaska26",
    "n": "Gran Circo Alaska – Dumbo, el musical",
    "s": "2026-12-04",
@@ -323,58 +216,6 @@
     "pt": "Circo musical familiar inspirado no Dumbo; bilhetes online desde 8 €.",
     "va": "Circ musical familiar inspirat en Dumbo; entrades en línia des de 8 €."
    }
-  },
-  {
-   "id": "faura26",
-   "n": "Fira de Faura",
-   "s": "2026-12-04",
-   "e": "2026-12-06",
-   "v": "Faura (Camp de Morvedre)",
-   "k": "market",
-   "u": "https://www.valenciabonita.es/2026/11/30/fira-de-faura-2026/",
-   "d": {
-    "en": "Traditional fair of medieval origin that heralds Christmas: almost 1 km of stalls with toys, turrón and sweets; main day Sun 6 Dec, with concert and fireworks.",
-    "es": "Feria tradicional de origen medieval que anuncia la Navidad: casi 1 km de puestos de juguetes, turrón y dulces; el día grande es el domingo 6, con concierto y fuegos.",
-    "it": "Fiera tradizionale di origine medievale che annuncia il Natale: quasi 1 km di bancarelle di giocattoli, torrone e dolci; giorno clou domenica 6, con concerto e fuochi.",
-    "de": "Traditioneller Markt mittelalterlichen Ursprungs, der Weihnachten einläutet: fast 1 km Stände mit Spielzeug, Turrón und Süßem; Haupttag So. 6.12. mit Konzert und Feuerwerk.",
-    "fr": "Foire traditionnelle d'origine médiévale qui annonce Noël : près d'1 km d'étals de jouets, de touron et de douceurs ; grand jour le dimanche 6, avec concert et feux d'artifice.",
-    "pt": "Feira tradicional de origem medieval que anuncia o Natal: quase 1 km de bancas de brinquedos, torrão e doces; o dia grande é domingo, 6, com concerto e fogo de artifício.",
-    "va": "Fira tradicional d'origen medieval que anuncia el Nadal: quasi 1 km de parades de joguets, torró i dolços; el dia gran és diumenge 6, amb concert i focs."
-   }
-  },
-  {
-   "id": "raimundo26",
-   "n": "Raimundo Amador",
-   "s": "2026-12-05",
-   "v": "Auditorio Roig Arena",
-   "k": "concert",
-   "d": {
-    "en": "Flamenco-blues guitar master.",
-    "es": "Maestro de la guitarra flamenco-blues.",
-    "it": "Maestro della chitarra flamenco-blues.",
-    "de": "Meister der Flamenco-Blues-Gitarre.",
-    "fr": "Maître de la guitare flamenco-blues.",
-    "pt": "Mestre da guitarra flamenco-blues.",
-    "va": "Mestre de la guitarra flamenc-blues."
-   },
-   "u": "https://www.roigarena.com/"
-  },
-  {
-   "id": "airbag26",
-   "n": "Airbag",
-   "s": "2026-12-05",
-   "v": "Sala 16 Toneladas",
-   "k": "concert",
-   "d": {
-    "en": "Power-pop / punk-pop.",
-    "es": "Power pop / punk pop.",
-    "it": "Power pop / punk pop.",
-    "de": "Power-Pop / Punk-Pop.",
-    "fr": "Power-pop / punk-pop.",
-    "pt": "Power-pop / punk-pop.",
-    "va": "Power-pop / punk-pop."
-   },
-   "u": "https://16toneladas.com/"
   },
   {
    "id": "barconavidad26",
@@ -412,148 +253,6 @@
     "pt": "Espetáculos pirotécnicos gratuitos de luz e cor da Pirotecnia Valenciana aos sábados de Natal: 5, 12, 19 e 26 de dezembro e 2 de janeiro.",
     "va": "Espectacles pirotècnics gratuïts de llum i color de Pirotecnia Valenciana els dissabtes de Nadal: 5, 12, 19 i 26 de desembre i 2 de gener."
    }
-  },
-  {
-   "id": "pastori26",
-   "n": "Niña Pastori",
-   "s": "2026-12-06",
-   "v": "Auditorio Roig Arena",
-   "k": "concert",
-   "d": {
-    "en": "Flamenco singer.",
-    "es": "Cantaora flamenca.",
-    "it": "Cantante di flamenco.",
-    "de": "Flamenco-Sängerin.",
-    "fr": "Chanteuse de flamenco.",
-    "pt": "Cantora de flamenco.",
-    "va": "Cantaora de flamenc."
-   },
-   "u": "https://www.roigarena.com/"
-  },
-  {
-   "id": "maraton26",
-   "n": "Valencia Marathon",
-   "s": "2026-12-06",
-   "v": "City streets · finish at City of Arts & Sciences",
-   "k": "sport",
-   "u": "https://www.valenciaciudaddelrunning.com/en/",
-   "d": {
-    "en": "One of the world's fastest marathons. Great atmosphere to cheer along the route; expect road closures.",
-    "es": "Uno de los maratones más rápidos del mundo. Gran ambiente para animar; habrá cortes de tráfico.",
-    "it": "Una delle maratone più veloci al mondo. Ottima atmosfera lungo il percorso; strade chiuse.",
-    "de": "Einer der schnellsten Marathons der Welt. Tolle Stimmung an der Strecke; Straßensperrungen.",
-    "fr": "L'un des marathons les plus rapides du monde. Superbe ambiance sur le parcours ; routes fermées.",
-    "pt": "Uma das maratonas mais rápidas do mundo. Ótimo ambiente ao longo do percurso; haverá cortes de trânsito.",
-    "va": "Un dels maratons més ràpids del món. Gran ambient per a animar; hi haurà talls de trànsit."
-   }
-  },
-  {
-   "id": "bunbury26",
-   "n": "Bunbury",
-   "s": "2026-12-07",
-   "v": "Roig Arena",
-   "k": "concert",
-   "d": {
-    "en": "'Nuevas Mutaciones Tour 2026'.",
-    "es": "Gira «Nuevas Mutaciones 2026».",
-    "it": "Tour 'Nuevas Mutaciones 2026'.",
-    "de": "'Nuevas Mutaciones Tour 2026'.",
-    "fr": "Tournée « Nuevas Mutaciones 2026 ».",
-    "pt": "Digressão 'Nuevas Mutaciones 2026'.",
-    "va": "Gira 'Nuevas Mutaciones 2026'."
-   },
-   "u": "https://www.roigarena.com/"
-  },
-  {
-   "id": "jaywheeler26",
-   "n": "Jay Wheeler",
-   "s": "2026-12-08",
-   "time": "20:30",
-   "v": "Roig Arena",
-   "k": "concert",
-   "u": "https://www.roigarena.com/",
-   "d": {
-    "en": "Puerto Rican reggaeton and R&B.",
-    "es": "Reguetón y R&B puertorriqueño.",
-    "it": "Reggaeton e R&B portoricano.",
-    "de": "Reggaeton und R&B aus Puerto Rico.",
-    "fr": "Reggaeton et R&B portoricain.",
-    "pt": "Reggaeton e R&B porto-riquenho.",
-    "va": "Reggaeton i R&B porto-riqueny."
-   }
-  },
-  {
-   "id": "vbcf-euskotren26",
-   "n": "Valencia BC (women) – Mirai Euskotren",
-   "s": "2026-12-09",
-   "time": "19:00",
-   "v": "Roig Arena",
-   "k": "sport",
-   "sp": "basketball",
-   "d": {
-    "en": "Women's basketball, Liga Femenina Endesa. Check venue on the club website.",
-    "es": "Baloncesto femenino, Liga Femenina Endesa. Confirma el pabellón en la web del club.",
-    "it": "Basket femminile, Liga Femenina Endesa. Verifica l'impianto sul sito del club.",
-    "de": "Frauenbasketball, Liga Femenina Endesa. Halle auf der Vereinsseite prüfen.",
-    "fr": "Basket féminin, Liga Femenina Endesa. Vérifiez la salle sur le site du club.",
-    "pt": "Basquetebol feminino, Liga Femenina Endesa. Confirme o pavilhão no site do clube.",
-    "va": "Bàsquet femení, Lliga Femenina Endesa. Confirma el pavelló a la web del club."
-   },
-   "u": "https://www.valenciabasket.com/"
-  },
-  {
-   "id": "freiburger26",
-   "n": "Freiburger Barockorchester & Collegium Vocale Gent – Schubert",
-   "s": "2026-12-09",
-   "time": "19:30",
-   "v": "Palau de la Música – Sala Iturbi",
-   "k": "concert",
-   "u": "https://palauvalencia.com/event?id=2680&mod=1793699435",
-   "d": {
-    "en": "Pablo Heras-Casado conducts two top European period ensembles in Schubert's 'Great' Symphony.",
-    "es": "Pablo Heras-Casado dirige a dos grandes conjuntos historicistas europeos en la Sinfonía «La Grande» de Schubert.",
-    "it": "Pablo Heras-Casado dirige due grandi ensemble europei su strumenti d'epoca nella Sinfonia «La Grande» di Schubert.",
-    "de": "Pablo Heras-Casado dirigiert zwei europäische Spitzenensembles für Alte Musik in Schuberts „Großer“ Sinfonie.",
-    "fr": "Pablo Heras-Casado dirige deux grands ensembles européens sur instruments d'époque dans la « Grande » Symphonie de Schubert.",
-    "pt": "Pablo Heras-Casado dirige dois grandes agrupamentos europeus de instrumentos de época na Sinfonia «A Grande» de Schubert.",
-    "va": "Pablo Heras-Casado dirigix dos grans conjunts historicistes europeus en la Simfonia «La Gran» de Schubert."
-   }
-  },
-  {
-   "id": "ubago26",
-   "n": "Álex Ubago",
-   "s": "2026-12-10",
-   "v": "Roig Arena",
-   "k": "concert",
-   "d": {
-    "en": "25th anniversary of '¿Qué pides tú?'.",
-    "es": "25 aniversario de «¿Qué pides tú?».",
-    "it": "25° anniversario di '¿Qué pides tú?'.",
-    "de": "25 Jahre '¿Qué pides tú?'.",
-    "fr": "25 ans de « ¿Qué pides tú? ».",
-    "pt": "25.º aniversário de '¿Qué pides tú?'.",
-    "va": "25é aniversari de '¿Qué pides tú?'."
-   },
-   "u": "https://www.roigarena.com/"
-  },
-  {
-   "id": "vb-zvezda26",
-   "n": "Valencia Basket – Crvena Zvezda",
-   "s": "2026-12-10",
-   "v": "Roig Arena",
-   "k": "sport",
-   "sp": "basketball",
-   "d": {
-    "en": "EuroLeague basketball — top European level.",
-    "es": "Euroliga de baloncesto, la máxima competición europea.",
-    "it": "Eurolega di basket, il top europeo.",
-    "de": "EuroLeague-Basketball – Europas Spitzenklasse.",
-    "fr": "EuroLigue de basket, le plus haut niveau européen.",
-    "pt": "EuroLiga de basquetebol, o topo europeu.",
-    "va": "Eurolliga de bàsquet, la màxima competició europea."
-   },
-   "time": "20:30",
-   "u": "https://www.valenciabasket.com/"
   },
   {
    "id": "lohengrin26",
@@ -629,77 +328,6 @@
    }
   },
   {
-   "id": "brownlee26",
-   "n": "Lawrence Brownlee – recital",
-   "s": "2026-12-11",
-   "v": "Palau de les Arts",
-   "k": "concert",
-   "u": "https://www.lesarts.com/",
-   "d": {
-    "en": "Recital by the American bel canto tenor.",
-    "es": "Recital del tenor belcantista estadounidense.",
-    "it": "Recital del tenore belcantista statunitense.",
-    "de": "Liederabend des US-amerikanischen Belcanto-Tenors.",
-    "fr": "Récital du ténor belcantiste américain.",
-    "pt": "Recital do tenor belcantista norte-americano.",
-    "va": "Recital del tenor belcantista nord-americà."
-   }
-  },
-  {
-   "id": "betacam26",
-   "n": "Visuals: Betacam + \"Espíritu Sagrado\"",
-   "s": "2026-12-11",
-   "time": "19:30",
-   "v": "Palau de la Música",
-   "k": "concert",
-   "u": "https://www.visitvalencia.com/agenda-valencia/cine-y-musica-en-directo-se-encuentran-en-el-palau-de-la-musica-con-el-ciclo",
-   "d": {
-    "en": "Betacam plays a live synth soundtrack to the film.",
-    "es": "Betacam pone banda sonora en directo con sintetizadores a la película.",
-    "it": "Betacam esegue dal vivo una colonna sonora elettronica per il film.",
-    "de": "Betacam spielt live einen Synth-Soundtrack zum Film.",
-    "fr": "Betacam joue en direct une bande-son électro sur le film.",
-    "pt": "Betacam toca ao vivo uma banda sonora eletrónica para o filme.",
-    "va": "Betacam posa banda sonora en directe amb sintetitzadors a la pel·lícula."
-   }
-  },
-  {
-   "id": "lol26",
-   "n": "Love of Lesbian",
-   "s": "2026-12-11",
-   "time": "21:00",
-   "v": "Roig Arena",
-   "k": "concert",
-   "u": "https://www.roigarena.com/en/event/Love-of-lesbian-20261211",
-   "d": {
-    "en": "Catalan indie band's big show before an indefinite break.",
-    "es": "El gran concierto del grupo indie catalán antes de su parón indefinido.",
-    "it": "Il grande concerto della band indie catalana prima di una pausa a tempo indeterminato.",
-    "de": "Großes Konzert der katalanischen Indie-Band vor ihrer unbefristeten Pause.",
-    "fr": "Le grand concert du groupe indie catalan avant une pause indéfinie.",
-    "pt": "O grande concerto da banda indie catalã antes de uma pausa indefinida.",
-    "va": "El gran concert del grup indie català abans de la seua aturada indefinida."
-   }
-  },
-  {
-   "id": "hens26",
-   "n": "Hens – Una mudanza",
-   "s": "2026-12-11",
-   "time": "21:00",
-   "v": "Auditorio Roig Arena",
-   "k": "concert",
-   "u": "https://www.roigarena.com/en/event/hens-20261211/",
-   "d": {
-    "en": "Valencian singer-songwriter on his new tour.",
-    "es": "El cantautor valenciano presenta su nueva gira.",
-    "it": "Il cantautore valenciano presenta il suo nuovo tour.",
-    "de": "Der valencianische Singer-Songwriter auf neuer Tour.",
-    "fr": "Le chanteur-compositeur valencien présente sa nouvelle tournée.",
-    "pt": "O cantautor valenciano apresenta a sua nova digressão.",
-    "va": "El cantautor valencià presenta la seua nova gira."
-   }
-  },
-  {
    "id": "xmascac26",
    "n": "Christmas market – City of Arts and Sciences",
    "s": "2026-12-11",
@@ -717,133 +345,6 @@
     "pt": "Grande mercado de Natal com bancas e comida (24 e 31 dez até às 17:00; 25 dez e 1 jan a partir das 17:00).",
     "va": "Gran mercat nadalenc amb parades i menjar (24 i 31 des fins a les 17:00; 25 des i 1 gen des de les 17:00)."
    }
-  },
-  {
-   "id": "ellar26",
-   "n": "Sofía Ellar",
-   "s": "2026-12-12",
-   "v": "Roig Arena",
-   "k": "concert",
-   "d": {
-    "en": "Spanish pop singer-songwriter.",
-    "es": "Cantautora pop española.",
-    "it": "Cantautrice pop spagnola.",
-    "de": "Spanische Pop-Singer-Songwriterin.",
-    "fr": "Auteure-compositrice pop espagnole.",
-    "pt": "Cantautora pop espanhola.",
-    "va": "Cantautora pop espanyola."
-   },
-   "u": "https://www.roigarena.com/"
-  },
-  {
-   "id": "zambomba26",
-   "n": "Zambomba Flamenca",
-   "s": "2026-12-12",
-   "v": "Palau de les Arts – Teatre Martín i Soler",
-   "k": "concert",
-   "u": "https://www.lesarts.com/",
-   "d": {
-    "en": "Traditional Andalusian Christmas flamenco party.",
-    "es": "Zambomba flamenca navideña de tradición andaluza.",
-    "it": "Festa natalizia di flamenco della tradizione andalusa.",
-    "de": "Traditionelles andalusisches Flamenco-Weihnachtsfest.",
-    "fr": "Fête de Noël flamenca de tradition andalouse.",
-    "pt": "Festa de Natal flamenca de tradição andaluza.",
-    "va": "Zambomba flamenca nadalenca de tradició andalusa."
-   }
-  },
-  {
-   "id": "russafira26",
-   "n": "Russafira – Mercat de les Ànimes",
-   "s": "2026-12-12",
-   "e": "2026-12-13",
-   "time": "12:00–22:00",
-   "v": "Parc Central",
-   "k": "fair",
-   "u": "https://www.visitvalencia.com/agenda-valencia/russafira-2026-artesania-pasacalles-y-conciertos",
-   "d": {
-    "en": "Ruzafa's craft and artists' fair with workshops, concerts and a parade (Sat 19:30).",
-    "es": "Feria de artesanía y artistas de Russafa con talleres, conciertos y pasacalles (sáb 19:30).",
-    "it": "Fiera di artigianato e artisti di Russafa con laboratori, concerti e parata (sab 19:30).",
-    "de": "Kunsthandwerks- und Künstlermarkt aus Russafa mit Workshops, Konzerten und Umzug (Sa 19:30).",
-    "fr": "Foire d'artisanat et d'artistes de Russafa avec ateliers, concerts et défilé (sam. 19h30).",
-    "pt": "Feira de artesanato e artistas de Russafa com oficinas, concertos e desfile (sáb 19:30).",
-    "va": "Fira d'artesania i artistes de Russafa amb tallers, concerts i cercavila (dissabte 19:30)."
-   }
-  },
-  {
-   "id": "ov-sheherazade26",
-   "n": "Orquestra de València – Shéhérazade",
-   "s": "2026-12-12",
-   "time": "19:00",
-   "v": "Palau de la Música",
-   "k": "concert",
-   "u": "https://www.visitvalencia.com/agenda-valencia/conciertos-de-la-orquesta-de-la-valencia-en-el-palau-de-la-musica",
-   "d": {
-    "en": "Christian Vásquez conducts Rimsky-Korsakov's Shéhérazade, with Edicson Ruiz on double bass.",
-    "es": "Christian Vásquez dirige «Shéhérazade» de Rimsky-Korsakov, con Edicson Ruiz al contrabajo.",
-    "it": "Christian Vásquez dirige «Shéhérazade» di Rimskij-Korsakov, con Edicson Ruiz al contrabbasso.",
-    "de": "Christian Vásquez dirigiert Rimski-Korsakows «Scheherazade», mit Edicson Ruiz am Kontrabass.",
-    "fr": "Christian Vásquez dirige «Shéhérazade» de Rimski-Korsakov, avec Edicson Ruiz à la contrebasse.",
-    "pt": "Christian Vásquez dirige «Sherazade» de Rimsky-Korsakov, com Edicson Ruiz no contrabaixo.",
-    "va": "Christian Vásquez dirigeix «Xahrazad» de Rimski-Kórsakov, amb Edicson Ruiz al contrabaix."
-   }
-  },
-  {
-   "id": "lud-alaves26",
-   "n": "Levante UD – Deportivo Alavés",
-   "s": "2026-12-12",
-   "v": "Estadi Ciutat de València",
-   "k": "sport",
-   "sp": "football",
-   "d": {
-    "en": "LaLiga match.",
-    "es": "Partido de LaLiga.",
-    "it": "Partita della LaLiga.",
-    "de": "LaLiga-Spiel.",
-    "fr": "Match de LaLiga.",
-    "pt": "Jogo da LaLiga.",
-    "va": "Partit de LaLiga."
-   },
-   "u": "https://www.levanteud.com/es/",
-   "time": "14:00"
-  },
-  {
-   "id": "tardeo26",
-   "n": "Christmas Tardeo – Parc Central",
-   "s": "2026-12-12",
-   "time": "17:00",
-   "v": "Parc Central",
-   "k": "party",
-   "u": "https://www.visitvalencia.com/agenda-valencia/tardeo-especial-navidad-en-el-parc-central-de-valencia",
-   "d": {
-    "en": "Open-air afternoon dance party with five DJs spinning dance and Valencian 'remember' classics. From €6.60.",
-    "es": "Fiesta al aire libre por la tarde con cinco DJs de dance y remember valenciano. Desde 6,60 €.",
-    "it": "Festa pomeridiana all'aperto con cinque DJ di dance e classici del 'remember' valenciano. Da 6,60 €.",
-    "de": "Open-Air-Tanzparty am Nachmittag mit fünf DJs, Dance und valencianischen „Remember“-Klassikern. Ab 6,60 €.",
-    "fr": "Fête dansante en plein air l'après-midi avec cinq DJ, dance et classiques du « remember » valencien. Dès 6,60 €.",
-    "pt": "Festa ao ar livre à tarde com cinco DJs de dance e clássicos do 'remember' valenciano. Desde 6,60 €.",
-    "va": "Festa a l'aire lliure de vesprada amb cinc DJ de dance i remember valencià. Des de 6,60 €."
-   }
-  },
-  {
-   "id": "melendi26",
-   "n": "Melendi",
-   "s": "2026-12-12",
-   "v": "Roig Arena",
-   "k": "concert",
-   "d": {
-    "en": "Spanish pop-rumba: two concerts, 12 and 13 December.",
-    "es": "Pop-rumba español: dos conciertos, 12 y 13 de diciembre.",
-    "it": "Pop-rumba spagnolo: due concerti, 12 e 13 dicembre.",
-    "de": "Spanischer Pop-Rumba: zwei Konzerte, 12. und 13. Dezember.",
-    "fr": "Pop-rumba espagnole : deux concerts, les 12 et 13 décembre.",
-    "pt": "Pop-rumba espanhola: dois concertos, 12 e 13 de dezembro.",
-    "va": "Pop-rumba espanyola: dos concerts, 12 i 13 de desembre."
-   },
-   "u": "https://www.roigarena.com/",
-   "e": "2026-12-13",
-   "time": "20:30"
   },
   {
    "id": "adviento26",
@@ -880,23 +381,6 @@
     "fr": "Programme de Noël avec ateliers en famille, contes, chants de Noël (13 déc., 18h) et visites nocturnes les 26 décembre et 2 janvier à 20h.",
     "pt": "Programa de Natal com oficinas para famílias, contos, cânticos de Natal (13 dez, 18:00) e visitas noturnas a 26 de dezembro e 2 de janeiro às 20:00.",
     "va": "Programa nadalenc amb tallers familiars, contacontes, nadales (13 des, 18:00) i visites nocturnes el 26 de desembre i el 2 de gener a les 20:00."
-   }
-  },
-  {
-   "id": "benimarket26",
-   "n": "Benimarket – Christmas edition",
-   "s": "2026-12-13",
-   "time": "11:00–14:00",
-   "v": "Plaza de Benimaclet",
-   "k": "market",
-   "d": {
-    "en": "Neighbourhood market with 60+ stalls of local artisans, vintage, vinyl and illustration, plus live music.",
-    "es": "Mercado de barrio con más de 60 puestos de artesanos, vintage, vinilos e ilustración, y música en directo.",
-    "it": "Mercato di quartiere con oltre 60 bancarelle di artigiani, vintage, vinili e illustrazione, più musica dal vivo.",
-    "de": "Viertelmarkt mit über 60 Ständen: Kunsthandwerk, Vintage, Vinyl und Illustration, dazu Livemusik.",
-    "fr": "Marché de quartier avec plus de 60 stands d'artisans, vintage, vinyles et illustration, et musique live.",
-    "pt": "Mercado de bairro com mais de 60 bancas de artesãos, vintage, vinil e ilustração, e música ao vivo.",
-    "va": "Mercat de barri amb més de 60 parades d'artesans, vintage, vinils i il·lustració, i música en directe."
    }
   },
   {
@@ -1081,20 +565,21 @@
   {
    "id": "vcf-espanyol26",
    "n": "Valencia CF – RCD Espanyol",
-   "s": "2026-12-20",
+   "s": "2026-12-19",
    "v": "Mestalla",
    "k": "sport",
    "sp": "football",
    "d": {
-    "en": "LaLiga match. Kick-off time to be confirmed (date may move by a day).",
-    "es": "Partido de LaLiga. Horario por confirmar (la fecha puede moverse un día).",
-    "it": "Partita di LaLiga. Orario da confermare (la data può slittare di un giorno).",
-    "de": "LaLiga-Spiel. Anstoßzeit noch offen (Termin kann sich um einen Tag verschieben).",
-    "fr": "Match de LaLiga. Horaire à confirmer (la date peut bouger d'un jour).",
-    "pt": "Jogo da LaLiga. Horário por confirmar (a data pode mudar um dia).",
-    "va": "Partit de LaLiga. Horari per confirmar (la data pot moure's un dia)."
+    "en": "LaLiga match.",
+    "es": "Partido de LaLiga.",
+    "it": "Partita di LaLiga.",
+    "de": "LaLiga-Spiel.",
+    "fr": "Match de LaLiga.",
+    "pt": "Jogo da LaLiga.",
+    "va": "Partit de LaLiga."
    },
-   "u": "https://www.valenciacf.com/"
+   "u": "https://www.valenciacf.com/",
+   "time": "16:15"
   },
   {
    "id": "vb-tenerife26",
@@ -1482,20 +967,21 @@
   {
    "id": "derbi27",
    "n": "Levante UD – Valencia CF",
-   "s": "2027-01-03",
+   "s": "2027-01-02",
    "v": "Estadi Ciutat de València",
    "k": "sport",
    "sp": "football",
    "d": {
-    "en": "The Valencia derby! LaLiga match. Kick-off time to be confirmed (date may move by a day).",
-    "es": "¡El derbi valenciano! Partido de LaLiga. Horario por confirmar (la fecha puede moverse un día).",
-    "it": "Il derby di Valencia! Partita di LaLiga. Orario da confermare (la data può slittare di un giorno).",
-    "de": "Das Valencia-Derby! LaLiga-Spiel. Anstoßzeit noch offen (Termin kann sich um einen Tag verschieben).",
-    "fr": "Le derby de Valence ! Match de LaLiga. Horaire à confirmer (la date peut bouger d'un jour).",
-    "pt": "O dérbi de Valência! Jogo da LaLiga. Horário por confirmar (a data pode mudar um dia).",
-    "va": "El derbi valencià! Partit de LaLiga. Horari per confirmar (la data pot moure's un dia)."
+    "en": "The Valencia derby! LaLiga match.",
+    "es": "¡El derbi valenciano! Partido de LaLiga.",
+    "it": "Il derby di Valencia! Partita di LaLiga.",
+    "de": "Das Valencia-Derby! LaLiga-Spiel.",
+    "fr": "Le derby de Valence ! Match de LaLiga.",
+    "pt": "O dérbi de Valência! Jogo da LaLiga.",
+    "va": "El derbi valencià! Partit de LaLiga."
    },
-   "u": "https://www.levanteud.com/es/"
+   "u": "https://www.levanteud.com/es/",
+   "time": "16:15"
   },
   {
    "id": "vbcf-girona27",
