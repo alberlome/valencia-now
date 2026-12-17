@@ -1,5 +1,5 @@
 {
- "version": 19,
+ "version": 20,
  "events": [
   {
    "id": "jury26",
@@ -382,42 +382,6 @@
     "pt": "Programa de Natal com oficinas para famílias, contos, cânticos de Natal (13 dez, 18:00) e visitas noturnas a 26 de dezembro e 2 de janeiro às 20:00.",
     "va": "Programa nadalenc amb tallers familiars, contacontes, nadales (13 des, 18:00) i visites nocturnes el 26 de desembre i el 2 de gener a les 20:00."
    }
-  },
-  {
-   "id": "macygray26",
-   "n": "Macy Gray",
-   "s": "2026-12-15",
-   "v": "Roig Arena",
-   "k": "concert",
-   "d": {
-    "en": "US soul and R&B.",
-    "es": "Soul y R&B estadounidense.",
-    "it": "Soul e R&B americano.",
-    "de": "US-Soul und R&B.",
-    "fr": "Soul et R&B américain.",
-    "pt": "Soul e R&B norte-americano.",
-    "va": "Soul i R&B nord-americà."
-   },
-   "u": "https://www.roigarena.com/"
-  },
-  {
-   "id": "vb-dubai26",
-   "n": "Valencia Basket – Dubai Basketball",
-   "s": "2026-12-15",
-   "v": "Roig Arena",
-   "k": "sport",
-   "sp": "basketball",
-   "d": {
-    "en": "EuroLeague basketball — top European level.",
-    "es": "Euroliga de baloncesto, la máxima competición europea.",
-    "it": "Eurolega di basket, il top europeo.",
-    "de": "EuroLeague-Basketball – Europas Spitzenklasse.",
-    "fr": "EuroLigue de basket, le plus haut niveau européen.",
-    "pt": "EuroLiga de basquetebol, o topo europeu.",
-    "va": "Eurolliga de bàsquet, la màxima competició europea."
-   },
-   "time": "20:30",
-   "u": "https://www.valenciabasket.com/"
   },
   {
    "id": "rayareal26",
