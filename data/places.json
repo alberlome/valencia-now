@@ -1,5 +1,5 @@
 {
- "version": 7,
+ "version": 8,
  "places": [
   {
    "id": "la3",
@@ -3902,6 +3902,241 @@
     "pt": "Êxitos atuais · Pop · Rock · Latina",
     "va": "Èxits actuals · Pop · Rock · Llatina"
    }
+  },
+  {
+   "id": "h24-farm-espana",
+   "c": "h24",
+   "n": "Farmacia 24h Plaza de España",
+   "a": "extramurs",
+   "h": "Mo-Su 00:00-24:00",
+   "u": "https://farmacia24hplazaespanavalencia.es/",
+   "q": "Farmacia 24h Plaza de España, C/ San Vicente Mártir 107, Valencia",
+   "d": {
+    "en": "Pharmacy open 24 hours, on the corner of Plaza de España, near the centre (C/ San Vicente Mártir 107).",
+    "es": "Farmacia abierta 24 horas, en la esquina con la Plaza de España, cerca del centro (C/ San Vicente Mártir 107).",
+    "it": "Farmacia aperta 24 ore su 24, all'angolo con Plaza de España, vicino al centro (C/ San Vicente Mártir 107).",
+    "de": "Rund um die Uhr geöffnete Apotheke, an der Ecke zur Plaza de España, nahe dem Zentrum (C/ San Vicente Mártir 107).",
+    "fr": "Pharmacie ouverte 24 h/24, à l'angle de la Plaza de España, près du centre (C/ San Vicente Mártir 107).",
+    "pt": "Farmácia aberta 24 horas, na esquina com a Plaza de España, perto do centro (C/ San Vicente Mártir 107).",
+    "va": "Farmàcia oberta 24 hores, al cantó de la plaça d'Espanya, prop del centre (C/ San Vicente Mártir 107)."
+   },
+   "t": {
+    "en": "Phone: 963 411 729",
+    "es": "Teléfono: 963 411 729",
+    "it": "Telefono: 963 411 729",
+    "de": "Telefon: 963 411 729",
+    "fr": "Téléphone : 963 411 729",
+    "pt": "Telefone: 963 411 729",
+    "va": "Telèfon: 963 411 729"
+   },
+   "ll": [
+    39.4659,
+    -0.3815
+   ]
+  },
+  {
+   "id": "h24-farm-puerto33",
+   "c": "h24",
+   "n": "Farmacia 24h Puerto 33",
+   "a": "avport",
+   "h": "Mo-Su 00:00-24:00",
+   "u": "https://farmacia24hpuerto33.es/",
+   "q": "Farmacia 24h Puerto 33, Av. del Puerto 33, Valencia",
+   "d": {
+    "en": "Pharmacy open 24 hours, between the Turia gardens and the port (Av. del Puerto 33).",
+    "es": "Farmacia abierta 24 horas, entre el Jardín del Turia y el puerto (Av. del Puerto 33).",
+    "it": "Farmacia aperta 24 ore su 24, tra i Giardini del Turia e il porto (Av. del Puerto 33).",
+    "de": "Rund um die Uhr geöffnete Apotheke, zwischen Turia-Gärten und Hafen (Av. del Puerto 33).",
+    "fr": "Pharmacie ouverte 24 h/24, entre les jardins du Turia et le port (Av. del Puerto 33).",
+    "pt": "Farmácia aberta 24 horas, entre o Jardim do Turia e o porto (Av. del Puerto 33).",
+    "va": "Farmàcia oberta 24 hores, entre el Jardí del Túria i el port (Av. del Puerto 33)."
+   },
+   "t": {
+    "en": "Phone: 963 600 313",
+    "es": "Teléfono: 963 600 313",
+    "it": "Telefono: 963 600 313",
+    "de": "Telefon: 963 600 313",
+    "fr": "Téléphone : 963 600 313",
+    "pt": "Telefone: 963 600 313",
+    "va": "Telèfon: 963 600 313"
+   },
+   "ll": [
+    39.4672,
+    -0.3564
+   ]
+  },
+  {
+   "id": "h24-farm-benimaclet",
+   "c": "h24",
+   "n": "Farmacia 24h Benimaclet",
+   "a": "benimaclet",
+   "h": "Mo-Su 00:00-24:00",
+   "q": "Farmacia 24h Benimaclet, C/ Emilio Baró 11, Valencia",
+   "d": {
+    "en": "Pharmacy open 24 hours, in the Benimaclet area (C/ Emilio Baró 11).",
+    "es": "Farmacia abierta 24 horas, en la zona de Benimaclet (C/ Emilio Baró 11).",
+    "it": "Farmacia aperta 24 ore su 24, nella zona di Benimaclet (C/ Emilio Baró 11).",
+    "de": "Rund um die Uhr geöffnete Apotheke, im Viertel Benimaclet (C/ Emilio Baró 11).",
+    "fr": "Pharmacie ouverte 24 h/24, dans le quartier de Benimaclet (C/ Emilio Baró 11).",
+    "pt": "Farmácia aberta 24 horas, na zona de Benimaclet (C/ Emilio Baró 11).",
+    "va": "Farmàcia oberta 24 hores, a la zona de Benimaclet (C/ Emilio Baró 11)."
+   },
+   "t": {
+    "en": "Phone: 963 695 722",
+    "es": "Teléfono: 963 695 722",
+    "it": "Telefono: 963 695 722",
+    "de": "Telefon: 963 695 722",
+    "fr": "Téléphone : 963 695 722",
+    "pt": "Telefone: 963 695 722",
+    "va": "Telèfon: 963 695 722"
+   },
+   "ll": [
+    39.4846,
+    -0.3626
+   ]
+  },
+  {
+   "id": "h24-farm-pilar",
+   "c": "h24",
+   "n": "Farmacia del Pilar",
+   "a": "campanar",
+   "h": "Mo-Su 00:00-24:00",
+   "u": "https://farmaciadelpilar.com/",
+   "q": "Farmacia del Pilar, C/ Profesor Beltrán Báguena 4, Valencia",
+   "d": {
+    "en": "Pharmacy open 24 hours, in the Campanar area (C/ Profesor Beltrán Báguena 4).",
+    "es": "Farmacia abierta 24 horas, en la zona de Campanar (C/ Profesor Beltrán Báguena 4).",
+    "it": "Farmacia aperta 24 ore su 24, nella zona di Campanar (C/ Profesor Beltrán Báguena 4).",
+    "de": "Rund um die Uhr geöffnete Apotheke, im Viertel Campanar (C/ Profesor Beltrán Báguena 4).",
+    "fr": "Pharmacie ouverte 24 h/24, dans le quartier de Campanar (C/ Profesor Beltrán Báguena 4).",
+    "pt": "Farmácia aberta 24 horas, na zona de Campanar (C/ Profesor Beltrán Báguena 4).",
+    "va": "Farmàcia oberta 24 hores, a la zona de Campanar (C/ Profesor Beltrán Báguena 4)."
+   },
+   "t": {
+    "en": "Phone: 963 480 588",
+    "es": "Teléfono: 963 480 588",
+    "it": "Telefono: 963 480 588",
+    "de": "Telefon: 963 480 588",
+    "fr": "Téléphone : 963 480 588",
+    "pt": "Telefone: 963 480 588",
+    "va": "Telèfon: 963 480 588"
+   },
+   "ll": [
+    39.4811,
+    -0.3891
+   ]
+  },
+  {
+   "id": "h24-farm-corts",
+   "c": "h24",
+   "n": "Farmacia 24h Corts Valencianes",
+   "a": "benicalap",
+   "h": "Mo-Su 00:00-24:00",
+   "u": "https://farmaciacortsvalencianes.com/",
+   "q": "Farmacia 24h Corts Valencianes, Av. Corts Valencianes 48, Valencia",
+   "d": {
+    "en": "Pharmacy open 24 hours, next to the Conference Centre (Av. Corts Valencianes 48).",
+    "es": "Farmacia abierta 24 horas, junto al Palacio de Congresos (Av. Corts Valencianes 48).",
+    "it": "Farmacia aperta 24 ore su 24, accanto al Palazzo dei Congressi (Av. Corts Valencianes 48).",
+    "de": "Rund um die Uhr geöffnete Apotheke, neben dem Kongresszentrum (Av. Corts Valencianes 48).",
+    "fr": "Pharmacie ouverte 24 h/24, à côté du Palais des congrès (Av. Corts Valencianes 48).",
+    "pt": "Farmácia aberta 24 horas, junto ao Palácio de Congressos (Av. Corts Valencianes 48).",
+    "va": "Farmàcia oberta 24 hores, al costat del Palau de Congressos (Av. Corts Valencianes 48)."
+   },
+   "t": {
+    "en": "Phone: 963 463 360",
+    "es": "Teléfono: 963 463 360",
+    "it": "Telefono: 963 463 360",
+    "de": "Telefon: 963 463 360",
+    "fr": "Téléphone : 963 463 360",
+    "pt": "Telefone: 963 463 360",
+    "va": "Telèfon: 963 463 360"
+   },
+   "ll": [
+    39.4938,
+    -0.401
+   ]
+  },
+  {
+   "id": "h24-lsd-giorgeta",
+   "c": "h24",
+   "n": "LSD 24H Giorgeta",
+   "a": "extramurs",
+   "h": "Mo-Su 00:00-24:00",
+   "q": "LSD 24H, Av. Giorgeta 28, Valencia",
+   "d": {
+    "en": "Shop that never closes, with bakery and snacks at any hour (Av. Giorgeta 28).",
+    "es": "Tienda que no cierra nunca, con panadería y algo para picar a cualquier hora (Av. Giorgeta 28).",
+    "it": "Negozio che non chiude mai, con panetteria e spuntini a ogni ora (Av. Giorgeta 28).",
+    "de": "Laden, der nie schließt, mit Backwaren und Snacks zu jeder Uhrzeit (Av. Giorgeta 28).",
+    "fr": "Boutique qui ne ferme jamais, avec boulangerie et en-cas à toute heure (Av. Giorgeta 28).",
+    "pt": "Loja que nunca fecha, com padaria e petiscos a qualquer hora (Av. Giorgeta 28).",
+    "va": "Botiga que no tanca mai, amb forn i alguna cosa per a picar a qualsevol hora (Av. Giorgeta 28)."
+   },
+   "t": {
+    "en": "Known for its filled paninis, topped doughnuts and the giant “palmerón” pastry.",
+    "es": "Conocida por sus paninis, sus dónuts con toppings y el «palmerón», una palmera gigante.",
+    "it": "Nota per i panini farciti, le ciambelle golose e il «palmerón», una sfoglia gigante.",
+    "de": "Bekannt für gefüllte Paninis, Donuts mit Toppings und das riesige Blätterteiggebäck „Palmerón“.",
+    "fr": "Connue pour ses paninis, ses donuts garnis et le « palmerón », un palmier géant.",
+    "pt": "Conhecida pelos paninis, donuts com cobertura e o «palmerón», um palmier gigante.",
+    "va": "Coneguda pels seus paninis, els dònuts amb toppings i el «palmerón», una palmera gegant."
+   },
+   "ll": [
+    39.4591,
+    -0.3846
+   ]
+  },
+  {
+   "id": "h24-lsd-democracia",
+   "c": "h24",
+   "n": "LSD 24H Democracia",
+   "a": "olivereta",
+   "h": "Mo-Su 00:00-24:00",
+   "q": "LSD 24H, C/ Democracia 85, Valencia",
+   "d": {
+    "en": "Shop that never closes, with bakery and snacks at any hour (C/ Democracia 85).",
+    "es": "Tienda que no cierra nunca, con panadería y algo para picar a cualquier hora (C/ Democracia 85).",
+    "it": "Negozio che non chiude mai, con panetteria e spuntini a ogni ora (C/ Democracia 85).",
+    "de": "Laden, der nie schließt, mit Backwaren und Snacks zu jeder Uhrzeit (C/ Democracia 85).",
+    "fr": "Boutique qui ne ferme jamais, avec boulangerie et en-cas à toute heure (C/ Democracia 85).",
+    "pt": "Loja que nunca fecha, com padaria e petiscos a qualquer hora (C/ Democracia 85).",
+    "va": "Botiga que no tanca mai, amb forn i alguna cosa per a picar a qualsevol hora (C/ Democracia 85)."
+   },
+   "ll": [
+    39.4723,
+    -0.4059
+   ]
+  },
+  {
+   "id": "h24-estanco-puerto",
+   "c": "h24",
+   "n": "Estanco 24h Avenida del Puerto",
+   "a": "avport",
+   "h": "Mo-Su 00:00-24:00",
+   "q": "Estanco 24h, Avenida del Puerto 23, Valencia",
+   "d": {
+    "en": "Tobacconist open 24 hours at Av. del Puerto 23, next to C/ Antonio Suárez. Over-18s only.",
+    "es": "Estanco abierto 24 horas en la Av. del Puerto 23, junto a la C/ Antonio Suárez. Solo mayores de 18 años.",
+    "it": "Tabaccheria aperta 24 ore su 24 in Av. del Puerto 23, accanto a C/ Antonio Suárez. Solo maggiorenni.",
+    "de": "Rund um die Uhr geöffneter Tabakladen, Av. del Puerto 23, bei der C/ Antonio Suárez. Nur ab 18 Jahren.",
+    "fr": "Bureau de tabac ouvert 24 h/24, Av. del Puerto 23, près de la C/ Antonio Suárez. Réservé aux plus de 18 ans.",
+    "pt": "Tabacaria aberta 24 horas na Av. del Puerto 23, junto à C/ Antonio Suárez. Só para maiores de 18 anos.",
+    "va": "Estanc obert 24 hores a l'av. del Port 23, al costat del C/ Antonio Suárez. Només majors de 18 anys."
+   },
+   "t": {
+    "en": "Phone: 619 980 989",
+    "es": "Teléfono: 619 980 989",
+    "it": "Telefono: 619 980 989",
+    "de": "Telefon: 619 980 989",
+    "fr": "Téléphone : 619 980 989",
+    "pt": "Telefone: 619 980 989",
+    "va": "Telèfon: 619 980 989"
+   },
+   "ll": [
+    39.4676,
+    -0.3577
+   ]
   }
  ]
 }
