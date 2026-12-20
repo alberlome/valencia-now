@@ -1,5 +1,5 @@
 {
- "version": 22,
+ "version": 23,
  "events": [
   {
    "id": "jury26",
@@ -400,59 +400,6 @@
     "fr": "Comédie romantique inspirée de Shakespeare, prix Max 2019 du meilleur spectacle. Mer–ven 20h, sam 17h et 20h, dim 18h (relâche le 24 déc). En espagnol.",
     "pt": "Comédia romântica inspirada em Shakespeare, Prémio Max 2019 de melhor espetáculo. Qua–sex 20:00, sáb 17:00 e 20:00, dom 18:00 (sem sessão a 24 dez). Em espanhol.",
     "va": "Comèdia romàntica inspirada en Shakespeare, Premi Max 2019 al millor espectacle. Dc–dv 20:00, ds 17:00 i 20:00, dg 18:00 (sense funció el 24 de des.)."
-   }
-  },
-  {
-   "id": "jsq26",
-   "n": "Japan Sound Quest",
-   "s": "2026-12-18",
-   "v": "Roig Arena",
-   "k": "concert",
-   "d": {
-    "en": "Japanese video-game and anime music live.",
-    "es": "Música de videojuegos y anime japonés en directo.",
-    "it": "Musica di videogiochi e anime giapponesi dal vivo.",
-    "de": "Japanische Videospiel- und Anime-Musik live.",
-    "fr": "Musique de jeux vidéo et d'anime japonais en live.",
-    "pt": "Música de videojogos e anime japoneses ao vivo.",
-    "va": "Música de videojocs i anime japonesos en directe."
-   },
-   "u": "https://www.roigarena.com/"
-  },
-  {
-   "id": "manacorda26",
-   "n": "Manacorda: Mahler's 4th",
-   "s": "2026-12-18",
-   "time": "19:30",
-   "v": "Palau de les Arts",
-   "k": "concert",
-   "u": "https://www.lesarts.com/en/programme/c/1312-antonello-manacorda.html",
-   "d": {
-    "en": "Orquestra de la Comunitat Valenciana and soprano Christiane Karg: Berg and Mahler's Fourth Symphony.",
-    "es": "La Orquestra de la Comunitat Valenciana y la soprano Christiane Karg: Berg y la Cuarta de Mahler.",
-    "it": "L'Orquestra de la Comunitat Valenciana e il soprano Christiane Karg: Berg e la Quarta di Mahler.",
-    "de": "Orquestra de la Comunitat Valenciana und Sopranistin Christiane Karg: Berg und Mahlers Vierte.",
-    "fr": "L'Orquestra de la Comunitat Valenciana et la soprano Christiane Karg : Berg et la 4e de Mahler.",
-    "pt": "A Orquestra de la Comunitat Valenciana e a soprano Christiane Karg: Berg e a Quarta de Mahler.",
-    "va": "L'Orquestra de la Comunitat Valenciana i la soprano Christiane Karg: Berg i la Quarta de Mahler."
-   }
-  },
-  {
-   "id": "ov-mahler1-26",
-   "n": "Orquestra de València – Mahler's 1st",
-   "s": "2026-12-18",
-   "time": "19:30",
-   "v": "Palau de la Música",
-   "k": "concert",
-   "u": "https://www.visitvalencia.com/agenda-valencia/conciertos-de-la-orquesta-de-la-valencia-en-el-palau-de-la-musica",
-   "d": {
-    "en": "Mahler's First Symphony with conductor Alexander Liebreich and trumpeter Pacho Flores.",
-    "es": "Primera Sinfonía de Mahler con Alexander Liebreich a la batuta y Pacho Flores a la trompeta.",
-    "it": "Prima Sinfonia di Mahler con Alexander Liebreich sul podio e Pacho Flores alla tromba.",
-    "de": "Mahlers Erste Sinfonie mit Dirigent Alexander Liebreich und Trompeter Pacho Flores.",
-    "fr": "Première Symphonie de Mahler avec Alexander Liebreich à la baguette et Pacho Flores à la trompette.",
-    "pt": "Primeira Sinfonia de Mahler com Alexander Liebreich na direção e Pacho Flores no trompete.",
-    "va": "Primera Simfonia de Mahler amb Alexander Liebreich a la batuta i Pacho Flores a la trompeta."
    }
   },
   {
