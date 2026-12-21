@@ -1002,13 +1002,13 @@
     },
     "paras": [
      {
-      "en": "Buy a ticket or a rechargeable card at the machines in any station — don't count on tapping your bank card at the gates. A single ticket in zone A costs €1.50, plus the cost of the card. Trips to or from the airport pay an extra supplement.",
-      "es": "Compra el billete o una tarjeta recargable en las máquinas de cualquier estación: no cuentes con pasar tu tarjeta bancaria por los tornos. El billete sencillo de zona A cuesta 1,50 €, más el coste de la tarjeta soporte. Los viajes desde o hacia el aeropuerto pagan un suplemento.",
-      "it": "Compra il biglietto o una tessera ricaricabile alle macchinette di qualsiasi stazione: non contare sul pagamento con carta bancaria ai tornelli. Il biglietto singolo della zona A costa 1,50 €, più il costo della tessera. I viaggi da o per l'aeroporto pagano un supplemento.",
-      "de": "Ticket oder aufladbare Karte an den Automaten jeder Station kaufen – an den Sperren kann man meist nicht mit der Bankkarte zahlen. Ein Einzelticket Zone A kostet 1,50 € plus Kartengebühr. Fahrten zum oder vom Flughafen kosten einen Zuschlag.",
-      "fr": "Achetez un billet ou une carte rechargeable aux automates de n'importe quelle station : ne comptez pas payer avec votre carte bancaire aux portiques. Le billet simple zone A coûte 1,50 €, plus le prix du support. Les trajets vers ou depuis l'aéroport paient un supplément.",
-      "pt": "Compre o bilhete ou um cartão recarregável nas máquinas de qualquer estação — não conte pagar com o cartão bancário nos torniquetes. O bilhete simples da zona A custa 1,50 €, mais o custo do cartão. As viagens de ou para o aeroporto pagam um suplemento.",
-      "va": "Compra el bitllet o una targeta recarregable a les màquines de qualsevol estació: no comptes amb passar la targeta bancària pels tornells. El bitllet senzill de zona A costa 1,50 €, més el cost de la targeta suport. Els viatges des de o cap a l'aeroport paguen un suplement."
+      "en": "Buy a ticket or a rechargeable card at the machines in any station — don't count on tapping your bank card at the gates. A single ticket in zone A costs €1.50, plus the cost of the card. A single to or from the airport (zones A and B+) costs €4.80, plus the card.",
+      "es": "Compra el billete o una tarjeta recargable en las máquinas de cualquier estación: no cuentes con pasar tu tarjeta bancaria por los tornos. El billete sencillo de zona A cuesta 1,50 €, más el coste de la tarjeta soporte. El sencillo desde o hacia el aeropuerto (zonas A y B+) cuesta 4,80 €, más la tarjeta.",
+      "it": "Compra il biglietto o una tessera ricaricabile alle macchinette di qualsiasi stazione: non contare sul pagamento con carta bancaria ai tornelli. Il biglietto singolo della zona A costa 1,50 €, più il costo della tessera. La corsa singola da o per l'aeroporto (zone A e B+) costa 4,80 €, più la tessera.",
+      "de": "Ticket oder aufladbare Karte an den Automaten jeder Station kaufen – an den Sperren kann man meist nicht mit der Bankkarte zahlen. Ein Einzelticket Zone A kostet 1,50 € plus Kartengebühr. Die Einzelfahrt zum oder vom Flughafen (Zonen A und B+) kostet 4,80 € plus Karte.",
+      "fr": "Achetez un billet ou une carte rechargeable aux automates de n'importe quelle station : ne comptez pas payer avec votre carte bancaire aux portiques. Le billet simple zone A coûte 1,50 €, plus le prix du support. Le billet simple vers ou depuis l'aéroport (zones A et B+) coûte 4,80 €, plus le support.",
+      "pt": "Compre o bilhete ou um cartão recarregável nas máquinas de qualquer estação — não conte pagar com o cartão bancário nos torniquetes. O bilhete simples da zona A custa 1,50 €, mais o custo do cartão. O bilhete simples de ou para o aeroporto (zonas A e B+) custa 4,80 €, mais o cartão.",
+      "va": "Compra el bitllet o una targeta recarregable a les màquines de qualsevol estació: no comptes amb passar la targeta bancària pels tornells. El bitllet senzill de zona A costa 1,50 €, més el cost de la targeta suport. El senzill des de o cap a l'aeroport (zones A i B+) costa 4,80 €, més la targeta."
      }
     ],
     "links": [
@@ -2150,8 +2150,8 @@
      },
      {
       "i": "🔌",
-      "n": "Carsharing: Getaround, Malco",
-      "u": "https://www.redtransporte.com/valencia/compartir-coche.html",
+      "n": "Carsharing: Malco, Amovens",
+      "u": "https://www.malcorentacar.com/carsharing-valencia/",
       "w": true,
       "s": {
        "en": "Rent a car in the city by the minute, hour or day through an app — handy for short trips without going to the airport.",
@@ -2194,9 +2194,9 @@
      {
       "i": "🔐",
       "n": "Valencia Lockers (Joaquín Sorolla)",
-      "u": "https://www.google.com/search?q=Valencia+Lockers+Joaqu%C3%ADn+Sorolla",
+      "u": "https://valencialockers.es/",
       "m": "https://www.google.com/maps/search/?api=1&query=Valencia+Lockers+Joaquin+Sorolla",
-      "w": false,
+      "w": true,
       "s": {
        "en": "Self-service lockers near the AVE station; medium lockers from around €5 a day.",
        "es": "Taquillas de autoservicio junto a la estación del AVE; tamaño mediano desde unos 5 € al día.",
@@ -2210,7 +2210,7 @@
      {
       "i": "🔐",
       "n": "Feel Free Lockers (Joaquín Sorolla)",
-      "u": "https://www.ouigo.com/es/consignas-en-valencia",
+      "u": "https://feelfreestorage.com/consigna-estacion-joaquin-sorolla/",
       "m": "https://www.google.com/maps/search/?api=1&query=Feel+Free+Lockers+Joaquin+Sorolla+Valencia",
       "w": true,
       "s": {

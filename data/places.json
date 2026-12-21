@@ -1,5 +1,5 @@
 {
- "version": 8,
+ "version": 9,
  "places": [
   {
    "id": "la3",
@@ -2109,7 +2109,7 @@
    "n": "Mercado de Ruzafa",
    "a": "ruzafa",
    "p": 0,
-   "h": "Mo-Sa 07:30-15:00",
+   "h": "Mo-Fr 07:30-14:00; Sa 07:30-15:00",
    "q": "Mercado de Ruzafa",
    "d": {
     "en": "The neighbourhood market of trendy Ruzafa, in a colourful 1950s building.",
@@ -2123,7 +2123,8 @@
    "ll": [
     39.4625,
     -0.374
-   ]
+   ],
+   "u": "https://www.valencia.es/es/-/infociudad-mercado-municipal-russafa"
   },
   {
    "id": "cabanyalmkt",
@@ -2131,7 +2132,7 @@
    "n": "Mercado del Cabanyal",
    "a": "cabanyal",
    "p": 0,
-   "h": "",
+   "h": "Mo-Sa 07:30-15:00",
    "q": "Mercado del Cabanyal",
    "d": {
     "en": "Local market in the old fishermen's quarter near the beach.",
@@ -2145,7 +2146,8 @@
    "ll": [
     39.468,
     -0.329
-   ]
+   ],
+   "u": "https://www.valencia.es/es/-/infociudad-mercado-municipal-cabanyal"
   },
   {
    "id": "xmasmkt",
@@ -2476,38 +2478,8 @@
    "ll": [
     39.656,
     -0.894
-   ]
-  },
-  {
-   "id": "anna",
-   "c": "nature",
-   "n": "Anna: Gorgo de la Escalera",
-   "a": "outside",
-   "p": 0,
-   "h": "",
-   "q": "Gorgo de la Escalera Anna",
-   "d": {
-    "en": "Just over an hour from Valencia: a natural pool with crystal-clear water and a waterfall, reached down 136 steps. Part of the 'Three Waterfalls' route.",
-    "es": "A poco más de una hora de Valencia: piscina natural de agua cristalina con cascada, a la que se baja por 136 escalones. Forma parte de la Ruta de las Tres Cascadas.",
-    "it": "A poco più di un'ora da Valencia: piscina naturale di acqua cristallina con cascata, raggiungibile scendendo 136 gradini. Fa parte del 'Percorso delle Tre Cascate'.",
-    "de": "Gut eine Stunde von Valencia: Naturbecken mit glasklarem Wasser und Wasserfall, erreichbar über 136 Stufen. Teil der 'Drei-Wasserfälle-Route'.",
-    "fr": "À un peu plus d'une heure de Valence : piscine naturelle aux eaux cristallines avec cascade, accessible par 136 marches. Fait partie de la « route des trois cascades ».",
-    "pt": "A pouco mais de uma hora de Valência: piscina natural de água cristalina com cascata, a que se desce por 136 degraus. Faz parte da rota das 'Três Cascatas'.",
-    "va": "A poc més d'una hora de València: piscina natural d'aigua cristal·lina amb cascada, on es baixa per 136 graons. Forma part de la ruta de les 'Tres Cascades'."
-   },
-   "t": {
-    "en": "Free most of the year; in summer access is controlled and costs €2.",
-    "es": "Gratis casi todo el año; en verano el acceso está controlado y cuesta 2 €.",
-    "it": "Gratis quasi tutto l'anno; d'estate l'accesso è controllato e costa 2 €.",
-    "de": "Den Großteil des Jahres gratis; im Sommer kontrollierter Zugang für 2 €.",
-    "fr": "Gratuit la majeure partie de l'année ; en été, accès contrôlé à 2 €.",
-    "pt": "Grátis durante quase todo o ano; no verão o acesso é controlado e custa 2 €.",
-    "va": "Gratuït quasi tot l'any; a l'estiu l'accés és controlat i costa 2 €."
-   },
-   "ll": [
-    39.025,
-    -0.64
-   ]
+   ],
+   "u": "https://www.chulilla.es/es/pagina/ruta-pantaneros"
   },
   {
    "id": "cabriel",
@@ -2569,7 +2541,8 @@
    "ll": [
     40.068,
     -0.524
-   ]
+   ],
+   "u": "https://www.visitmontanejos.com/naturaleza/fuente-de-los-banos-de-montanejos/"
   },
   {
    "id": "portsaplaya",

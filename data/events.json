@@ -1,5 +1,5 @@
 {
- "version": 23,
+ "version": 24,
  "events": [
   {
    "id": "jury26",
@@ -401,43 +401,6 @@
     "pt": "Comédia romântica inspirada em Shakespeare, Prémio Max 2019 de melhor espetáculo. Qua–sex 20:00, sáb 17:00 e 20:00, dom 18:00 (sem sessão a 24 dez). Em espanhol.",
     "va": "Comèdia romàntica inspirada en Shakespeare, Premi Max 2019 al millor espectacle. Dc–dv 20:00, ds 17:00 i 20:00, dg 18:00 (sense funció el 24 de des.)."
    }
-  },
-  {
-   "id": "locos26",
-   "n": "Locos por la Música",
-   "s": "2026-12-19",
-   "time": "16:00",
-   "v": "Roig Arena",
-   "k": "concert",
-   "u": "https://www.roigarena.com/en/event/locos-por-la-musica-20261219/",
-   "d": {
-    "en": "Seven hours of 80s-90s Spanish pop-rock: M Clan, Duncan Dhu, Despistaos and more.",
-    "es": "Siete horas de pop-rock español de los 80 y 90: M Clan, Duncan Dhu, Despistaos y más.",
-    "it": "Sette ore di pop-rock spagnolo anni '80 e '90: M Clan, Duncan Dhu, Despistaos e altri.",
-    "de": "Sieben Stunden spanischer Pop-Rock der 80er und 90er: M Clan, Duncan Dhu, Despistaos u. a.",
-    "fr": "Sept heures de pop-rock espagnol des années 80-90 : M Clan, Duncan Dhu, Despistaos…",
-    "pt": "Sete horas de pop-rock espanhol dos anos 80 e 90: M Clan, Duncan Dhu, Despistaos e mais.",
-    "va": "Set hores de pop-rock espanyol dels 80 i 90: M Clan, Duncan Dhu, Despistaos i més."
-   }
-  },
-  {
-   "id": "vcf-espanyol26",
-   "n": "Valencia CF – RCD Espanyol",
-   "s": "2026-12-19",
-   "v": "Mestalla",
-   "k": "sport",
-   "sp": "football",
-   "d": {
-    "en": "LaLiga match.",
-    "es": "Partido de LaLiga.",
-    "it": "Partita di LaLiga.",
-    "de": "LaLiga-Spiel.",
-    "fr": "Match de LaLiga.",
-    "pt": "Jogo da LaLiga.",
-    "va": "Partit de LaLiga."
-   },
-   "u": "https://www.valenciacf.com/",
-   "time": "16:15"
   },
   {
    "id": "vb-tenerife26",
@@ -845,7 +808,7 @@
    "id": "vbcf-girona27",
    "n": "Valencia BC (women) – Spar Girona",
    "s": "2027-01-03",
-   "time": "12:15",
+   "time": "12:00",
    "v": "Roig Arena",
    "k": "sport",
    "sp": "basketball",
@@ -959,7 +922,7 @@
    "time": "21:00",
    "v": "Auditorio Roig Arena",
    "k": "concert",
-   "u": "https://www.roigarena.com/en/event/obk-20270116/",
+   "u": "https://www.visitvalencia.com/agenda-valencia/concierto-de-obk-en-valencia",
    "d": {
     "en": "The classic Spanish synth-pop duo plays its 90s hits and new songs.",
     "es": "El mítico dúo español de tecnopop repasa sus éxitos de los 90 y sus nuevas canciones.",
@@ -991,20 +954,21 @@
   {
    "id": "vcf-malaga27",
    "n": "Valencia CF – Málaga CF",
-   "s": "2027-01-10",
+   "s": "2027-01-09",
    "v": "Mestalla",
    "k": "sport",
    "sp": "football",
    "d": {
-    "en": "LaLiga match. Kick-off time to be confirmed (date may move by a day).",
-    "es": "Partido de LaLiga. Horario por confirmar (la fecha puede moverse un día).",
-    "it": "Partita di LaLiga. Orario da confermare (la data può slittare di un giorno).",
-    "de": "LaLiga-Spiel. Anstoßzeit noch offen (Termin kann sich um einen Tag verschieben).",
-    "fr": "Match de LaLiga. Horaire à confirmer (la date peut bouger d'un jour).",
-    "pt": "Jogo da LaLiga. Horário por confirmar (a data pode mudar um dia).",
-    "va": "Partit de LaLiga. Horari per confirmar (la data pot moure's un dia)."
+    "en": "LaLiga match.",
+    "es": "Partido de LaLiga.",
+    "it": "Partita di LaLiga.",
+    "de": "LaLiga-Spiel.",
+    "fr": "Match de LaLiga.",
+    "pt": "Jogo da LaLiga.",
+    "va": "Partit de LaLiga."
    },
-   "u": "https://www.valenciacf.com/"
+   "u": "https://www.valenciacf.com/",
+   "time": "18:30"
   },
   {
    "id": "vb-bilbao27",
@@ -1084,7 +1048,7 @@
    "id": "vbcf-mallorca27",
    "n": "Valencia BC (women) – Azulmarino Mallorca Palma",
    "s": "2027-01-17",
-   "time": "12:15",
+   "time": "12:00",
    "v": "Roig Arena",
    "k": "sport",
    "sp": "basketball",
@@ -1209,6 +1173,499 @@
     "pt": "O Mundial de Superbike regressa a Valência 17 anos depois, com o Mundial feminino. Datas provisórias.",
     "va": "El Mundial de Superbikes torna a València 17 anys després, junt amb el Mundial femení. Dates provisionals."
    }
+  },
+  {
+   "id": "vcf-alaves-copa27",
+   "n": "Valencia CF – Deportivo Alavés (Copa del Rey)",
+   "s": "2027-01-06",
+   "v": "Mestalla",
+   "k": "sport",
+   "sp": "football",
+   "d": {
+    "en": "Copa del Rey round of 16, single match. Kick-off time to be confirmed (date may move by a day).",
+    "es": "Octavos de final de la Copa del Rey, a partido único. Horario por confirmar (la fecha puede moverse un día).",
+    "it": "Ottavi di finale di Copa del Rey, gara unica. Orario da confermare (la data può slittare di un giorno).",
+    "de": "Achtelfinale der Copa del Rey, ein einziges Spiel. Anstoßzeit noch offen (Termin kann sich um einen Tag verschieben).",
+    "fr": "Huitième de finale de la Copa del Rey, match unique. Horaire à confirmer (la date peut bouger d'un jour).",
+    "pt": "Oitavos de final da Copa del Rey, a um só jogo. Horário por confirmar (a data pode mudar um dia).",
+    "va": "Huitens de final de la Copa del Rei, a partit únic. Horari per confirmar (la data pot moure's un dia)."
+   },
+   "u": "https://www.valenciacf.com/"
+  },
+  {
+   "id": "vcf-racing27",
+   "n": "Valencia CF – Racing de Santander",
+   "s": "2027-02-07",
+   "v": "Mestalla",
+   "k": "sport",
+   "sp": "football",
+   "d": {
+    "en": "LaLiga match. Kick-off time to be confirmed (date may move by a day).",
+    "es": "Partido de LaLiga. Horario por confirmar (la fecha puede moverse un día).",
+    "it": "Partita di LaLiga. Orario da confermare (la data può slittare di un giorno).",
+    "de": "LaLiga-Spiel. Anstoßzeit noch offen (Termin kann sich um einen Tag verschieben).",
+    "fr": "Match de LaLiga. Horaire à confirmer (la date peut bouger d'un jour).",
+    "pt": "Jogo da LaLiga. Horário por confirmar (a data pode mudar um dia).",
+    "va": "Partit de LaLiga. Horari per confirmar (la data pot moure's un dia)."
+   },
+   "u": "https://www.valenciacf.com/"
+  },
+  {
+   "id": "vcf-alaves27",
+   "n": "Valencia CF – Deportivo Alavés",
+   "s": "2027-02-14",
+   "v": "Mestalla",
+   "k": "sport",
+   "sp": "football",
+   "d": {
+    "en": "LaLiga match. Kick-off time to be confirmed (date may move by a day).",
+    "es": "Partido de LaLiga. Horario por confirmar (la fecha puede moverse un día).",
+    "it": "Partita di LaLiga. Orario da confermare (la data può slittare di un giorno).",
+    "de": "LaLiga-Spiel. Anstoßzeit noch offen (Termin kann sich um einen Tag verschieben).",
+    "fr": "Match de LaLiga. Horaire à confirmer (la date peut bouger d'un jour).",
+    "pt": "Jogo da LaLiga. Horário por confirmar (a data pode mudar um dia).",
+    "va": "Partit de LaLiga. Horari per confirmar (la data pot moure's un dia)."
+   },
+   "u": "https://www.valenciacf.com/"
+  },
+  {
+   "id": "lud-malaga27",
+   "n": "Levante UD – Málaga CF",
+   "s": "2027-02-14",
+   "v": "Estadi Ciutat de València",
+   "k": "sport",
+   "sp": "football",
+   "d": {
+    "en": "LaLiga match. Kick-off time to be confirmed (date may move by a day).",
+    "es": "Partido de LaLiga. Horario por confirmar (la fecha puede moverse un día).",
+    "it": "Partita di LaLiga. Orario da confermare (la data può slittare di un giorno).",
+    "de": "LaLiga-Spiel. Anstoßzeit noch offen (Termin kann sich um einen Tag verschieben).",
+    "fr": "Match de LaLiga. Horaire à confirmer (la date peut bouger d'un jour).",
+    "pt": "Jogo da LaLiga. Horário por confirmar (a data pode mudar um dia).",
+    "va": "Partit de LaLiga. Horari per confirmar (la data pot moure's un dia)."
+   },
+   "u": "https://www.levanteud.com/es/"
+  },
+  {
+   "id": "vbcf-bourges27",
+   "n": "Valencia BC (women) – Tango Bourges Basket",
+   "s": "2027-01-13",
+   "time": "19:30",
+   "v": "Roig Arena",
+   "k": "sport",
+   "sp": "basketball",
+   "d": {
+    "en": "Women's EuroLeague basketball. Check venue on the club website.",
+    "es": "Euroliga femenina de baloncesto. Confirma el pabellón en la web del club.",
+    "it": "Eurolega femminile di basket. Verifica l'impianto sul sito del club.",
+    "de": "Basketball-EuroLeague der Frauen. Halle auf der Vereinsseite prüfen.",
+    "fr": "Euroligue féminine de basket. Vérifiez la salle sur le site du club.",
+    "pt": "Euroliga feminina de basquetebol. Confirme o pavilhão no site do clube.",
+    "va": "Eurolliga femenina de bàsquet. Confirma el pavelló a la web del club."
+   },
+   "u": "https://www.valenciabasket.com/"
+  },
+  {
+   "id": "vbcf-praha27",
+   "n": "Valencia BC (women) – ZVVZ USK Praha",
+   "s": "2027-01-26",
+   "time": "19:30",
+   "v": "Roig Arena",
+   "k": "sport",
+   "sp": "basketball",
+   "d": {
+    "en": "Women's EuroLeague basketball. Check venue on the club website.",
+    "es": "Euroliga femenina de baloncesto. Confirma el pabellón en la web del club.",
+    "it": "Eurolega femminile di basket. Verifica l'impianto sul sito del club.",
+    "de": "Basketball-EuroLeague der Frauen. Halle auf der Vereinsseite prüfen.",
+    "fr": "Euroligue féminine de basket. Vérifiez la salle sur le site du club.",
+    "pt": "Euroliga feminina de basquetebol. Confirme o pavilhão no site do clube.",
+    "va": "Eurolliga femenina de bàsquet. Confirma el pavelló a la web del club."
+   },
+   "u": "https://www.valenciabasket.com/"
+  },
+  {
+   "id": "vbcf-ensino27",
+   "n": "Valencia BC (women) – Durán Maquinaria Ensino",
+   "s": "2027-02-04",
+   "v": "Roig Arena",
+   "k": "sport",
+   "sp": "basketball",
+   "d": {
+    "en": "Women's basketball, Liga Femenina Endesa. Tip-off time to be confirmed (date may move by a day).",
+    "es": "Baloncesto femenino, Liga Femenina Endesa. Horario por confirmar (la fecha puede moverse un día).",
+    "it": "Basket femminile, Liga Femenina Endesa. Orario da confermare (la data può slittare di un giorno).",
+    "de": "Frauenbasketball, Liga Femenina Endesa. Uhrzeit noch offen (Termin kann sich um einen Tag verschieben).",
+    "fr": "Basket féminin, Liga Femenina Endesa. Horaire à confirmer (la date peut bouger d'un jour).",
+    "pt": "Basquetebol feminino, Liga Femenina Endesa. Horário por confirmar (a data pode mudar um dia).",
+    "va": "Bàsquet femení, Lliga Femenina Endesa. Horari per confirmar (la data pot moure's un dia)."
+   },
+   "u": "https://www.valenciabasket.com/"
+  },
+  {
+   "id": "vb-milan27",
+   "n": "Valencia Basket – Olimpia Milano",
+   "s": "2027-02-03",
+   "time": "20:45",
+   "v": "Roig Arena",
+   "k": "sport",
+   "sp": "basketball",
+   "d": {
+    "en": "EuroLeague basketball, Europe's top competition.",
+    "es": "Euroliga de baloncesto, la máxima competición europea.",
+    "it": "Eurolega di basket, la massima competizione europea.",
+    "de": "Basketball-EuroLeague, Europas höchster Wettbewerb.",
+    "fr": "Euroligue de basket, la plus grande compétition européenne.",
+    "pt": "Euroliga de basquetebol, a principal competição europeia.",
+    "va": "Eurolliga de bàsquet, la màxima competició europea."
+   },
+   "u": "https://www.valenciabasket.com/"
+  },
+  {
+   "id": "vb-barca27",
+   "n": "Valencia Basket – FC Barcelona",
+   "s": "2027-02-05",
+   "time": "20:45",
+   "v": "Roig Arena",
+   "k": "sport",
+   "sp": "basketball",
+   "d": {
+    "en": "EuroLeague basketball, Europe's top competition.",
+    "es": "Euroliga de baloncesto, la máxima competición europea.",
+    "it": "Eurolega di basket, la massima competizione europea.",
+    "de": "Basketball-EuroLeague, Europas höchster Wettbewerb.",
+    "fr": "Euroligue de basket, la plus grande compétition européenne.",
+    "pt": "Euroliga de basquetebol, a principal competição europeia.",
+    "va": "Eurolliga de bàsquet, la màxima competició europea."
+   },
+   "u": "https://www.valenciabasket.com/"
+  },
+  {
+   "id": "vb-joventut27",
+   "n": "Valencia Basket – Asisa Joventut",
+   "s": "2027-02-07",
+   "time": "18:00",
+   "v": "Roig Arena",
+   "k": "sport",
+   "sp": "basketball",
+   "d": {
+    "en": "Liga Endesa basketball (Spanish top league).",
+    "es": "Baloncesto de la Liga Endesa (ACB).",
+    "it": "Basket della Liga Endesa (massima serie spagnola).",
+    "de": "Basketball in der Liga Endesa (spanische Top-Liga).",
+    "fr": "Basket de la Liga Endesa (élite espagnole).",
+    "pt": "Basquetebol da Liga Endesa (principal liga espanhola).",
+    "va": "Bàsquet de la Lliga Endesa (ACB)."
+   },
+   "u": "https://www.valenciabasket.com/"
+  },
+  {
+   "id": "vb-paris27",
+   "n": "Valencia Basket – Paris Basketball",
+   "s": "2027-02-11",
+   "time": "20:30",
+   "v": "Roig Arena",
+   "k": "sport",
+   "sp": "basketball",
+   "d": {
+    "en": "EuroLeague basketball, Europe's top competition.",
+    "es": "Euroliga de baloncesto, la máxima competición europea.",
+    "it": "Eurolega di basket, la massima competizione europea.",
+    "de": "Basketball-EuroLeague, Europas höchster Wettbewerb.",
+    "fr": "Euroligue de basket, la plus grande compétition européenne.",
+    "pt": "Euroliga de basquetebol, a principal competição europeia.",
+    "va": "Eurolliga de bàsquet, la màxima competició europea."
+   },
+   "u": "https://www.valenciabasket.com/"
+  },
+  {
+   "id": "vb-zaragoza27",
+   "n": "Valencia Basket – Casademont Zaragoza",
+   "s": "2027-02-14",
+   "time": "12:00",
+   "v": "Roig Arena",
+   "k": "sport",
+   "sp": "basketball",
+   "d": {
+    "en": "Liga Endesa basketball (Spanish top league).",
+    "es": "Baloncesto de la Liga Endesa (ACB).",
+    "it": "Basket della Liga Endesa (massima serie spagnola).",
+    "de": "Basketball in der Liga Endesa (spanische Top-Liga).",
+    "fr": "Basket de la Liga Endesa (élite espagnole).",
+    "pt": "Basquetebol da Liga Endesa (principal liga espanhola).",
+    "va": "Bàsquet de la Lliga Endesa (ACB)."
+   },
+   "u": "https://www.valenciabasket.com/"
+  },
+  {
+   "id": "10k27",
+   "n": "10K Valencia Ibercaja",
+   "s": "2027-01-10",
+   "time": "09:30",
+   "v": "Paseo de la Alameda",
+   "k": "sport",
+   "d": {
+    "en": "One of the world's fastest 10K races: start and finish on Paseo de la Alameda, first wave at 9:30. Free to watch.",
+    "es": "Una de las carreras de 10 km más rápidas del mundo: salida y meta en el paseo de la Alameda, primera salida a las 9:30. Gratis para el público.",
+    "it": "Una delle 10 km più veloci al mondo: partenza e arrivo al Paseo de la Alameda, prima partenza alle 9:30. Gratis per il pubblico.",
+    "de": "Einer der schnellsten 10-km-Läufe der Welt: Start und Ziel am Paseo de la Alameda, erste Startwelle um 9:30 Uhr. Für Zuschauer gratis.",
+    "fr": "L'un des 10 km les plus rapides du monde : départ et arrivée au Paseo de la Alameda, première vague à 9h30. Gratuit pour le public.",
+    "pt": "Uma das corridas de 10 km mais rápidas do mundo: partida e chegada no Paseo de la Alameda, primeira partida às 9:30. Grátis para o público.",
+    "va": "Una de les carreres de 10 km més ràpides del món: eixida i meta al passeig de l'Albereda, primera eixida a les 9:30. Gratuït per al públic."
+   },
+   "u": "https://www.visitvalencia.com/agenda-valencia/5k-valencia-ibercaja-2026"
+  },
+  {
+   "id": "vassilev26",
+   "n": "Vasko Vassilev & Bulgarian Voices",
+   "s": "2026-12-22",
+   "time": "19:30",
+   "v": "Palau de la Música – Sala Iturbi",
+   "k": "concert",
+   "d": {
+    "en": "Violinist Vasko Vassilev performs with a Bulgarian vocal ensemble.",
+    "es": "El violinista Vasko Vassilev actúa con un conjunto de voces búlgaras.",
+    "it": "Il violinista Vasko Vassilev si esibisce con un ensemble di voci bulgare.",
+    "de": "Der Geiger Vasko Vassilev tritt mit einem bulgarischen Vokalensemble auf.",
+    "fr": "Le violoniste Vasko Vassilev se produit avec un ensemble de voix bulgares.",
+    "pt": "O violinista Vasko Vassilev atua com um conjunto de vozes búlgaras.",
+    "va": "El violinista Vasko Vassilev actua amb un conjunt de veus búlgares."
+   },
+   "u": "https://teatroyconciertosvalencia.com/agenda/vasko-vassilev-violin-con-voces-bulgaras-valencia"
+  },
+  {
+   "id": "mocedades26",
+   "n": "Mocedades & Los Panchos",
+   "s": "2026-12-23",
+   "time": "19:00",
+   "v": "Palacio de Congresos",
+   "k": "concert",
+   "d": {
+    "en": "Two classic groups, one Spanish and one Mexican, share an evening of ballads and boleros.",
+    "es": "Dos grupos clásicos, uno español y otro mexicano, en una noche de baladas y boleros.",
+    "it": "Due gruppi storici, uno spagnolo e uno messicano, in una serata di ballate e boleri.",
+    "de": "Zwei Kultgruppen aus Spanien und Mexiko an einem Abend voller Balladen und Boleros.",
+    "fr": "Deux groupes mythiques, l'un espagnol et l'autre mexicain, pour une soirée de ballades et de boléros.",
+    "pt": "Dois grupos clássicos, um espanhol e outro mexicano, numa noite de baladas e boleros.",
+    "va": "Dos grups clàssics, un espanyol i l'altre mexicà, en una nit de balades i boleros."
+   },
+   "u": "https://palcongres-vlc.com/es/event/concierto-mocedades-y-los-panchos/"
+  },
+  {
+   "id": "zimmer26",
+   "n": "Zimmer, Williams & 100 Years of Cinema",
+   "s": "2026-12-28",
+   "time": "20:00",
+   "v": "Palacio de Congresos",
+   "k": "concert",
+   "d": {
+    "en": "Concert of great film music by Hans Zimmer, John Williams and others.",
+    "es": "Concierto con grandes bandas sonoras de Hans Zimmer, John Williams y otros.",
+    "it": "Concerto con grandi colonne sonore di Hans Zimmer, John Williams e altri.",
+    "de": "Konzert mit großer Filmmusik von Hans Zimmer, John Williams und anderen.",
+    "fr": "Concert de grandes musiques de film de Hans Zimmer, John Williams et d'autres.",
+    "pt": "Concerto com grandes bandas sonoras de Hans Zimmer, John Williams e outros.",
+    "va": "Concert amb grans bandes sonores de Hans Zimmer, John Williams i altres."
+   },
+   "u": "https://palcongres-vlc.com/es/event/concierto-zimmer-williams-y-100-anos-de-cine/"
+  },
+  {
+   "id": "harry27",
+   "n": "Harry Sinfónico",
+   "s": "2027-01-02",
+   "v": "Roig Arena",
+   "k": "show",
+   "d": {
+    "en": "Family symphonic show with music from the Harry Potter films. Check the time on the website.",
+    "es": "Espectáculo sinfónico familiar con la música de las películas de Harry Potter. Consulta la hora en la web.",
+    "it": "Spettacolo sinfonico per famiglie con le musiche dei film di Harry Potter. Verifica l'orario sul sito.",
+    "de": "Sinfonische Familienshow mit der Musik der Harry-Potter-Filme. Uhrzeit auf der Website prüfen.",
+    "fr": "Spectacle symphonique familial avec les musiques des films Harry Potter. Vérifiez l'heure sur le site.",
+    "pt": "Espetáculo sinfónico para famílias com a música dos filmes de Harry Potter. Consulte a hora no site.",
+    "va": "Espectacle simfònic familiar amb la música de les pel·lícules de Harry Potter. Consulta l'hora a la web."
+   },
+   "u": "https://www.visitvalencia.com/agenda-valencia/espectaculo-harry-sinfonico-en-roig-arena"
+  },
+  {
+   "id": "walls27",
+   "n": "Walls – El Día Que Me Olvides Tour",
+   "s": "2027-01-14",
+   "e": "2027-01-15",
+   "time": "20:30",
+   "v": "Auditorio Roig Arena",
+   "k": "concert",
+   "d": {
+    "en": "The young Spanish singer brings his tour for two nights.",
+    "es": "El joven cantante español trae su gira durante dos noches.",
+    "it": "Il giovane cantante spagnolo porta il suo tour per due serate.",
+    "de": "Der junge spanische Sänger macht mit seiner Tour für zwei Abende Station.",
+    "fr": "Le jeune chanteur espagnol présente sa tournée pendant deux soirs.",
+    "pt": "O jovem cantor espanhol traz a sua digressão durante duas noites.",
+    "va": "El jove cantant espanyol porta la seua gira durant dos nits."
+   },
+   "u": "https://www.visitvalencia.com/agenda-valencia/concierto-de-walls-en-valencia"
+  },
+  {
+   "id": "dalma27",
+   "n": "Sergio Dalma – Ritorno a Via Dalma",
+   "s": "2027-01-16",
+   "time": "21:00",
+   "v": "Roig Arena",
+   "k": "concert",
+   "d": {
+    "en": "The Spanish pop singer returns to his Italian classics.",
+    "es": "El cantante de pop español vuelve a sus clásicos italianos.",
+    "it": "Il cantante pop spagnolo torna ai suoi classici italiani.",
+    "de": "Der spanische Popsänger kehrt zu seinen italienischen Klassikern zurück.",
+    "fr": "Le chanteur pop espagnol revient à ses classiques italiens.",
+    "pt": "O cantor pop espanhol regressa aos seus clássicos italianos.",
+    "va": "El cantant de pop espanyol torna als seus clàssics italians."
+   },
+   "u": "https://teatroyconciertosvalencia.com/agenda/sergio-dalma-tour-ritorno-a-via-dalma-valencia"
+  },
+  {
+   "id": "lalaloveyou27",
+   "n": "La La Love You – El Tour Intergaláctico",
+   "s": "2027-01-16",
+   "time": "21:00",
+   "v": "Auditorio Roig Arena",
+   "k": "concert",
+   "d": {
+    "en": "Feel-good Spanish pop-punk band on tour.",
+    "es": "El pop-punk más festivo de la banda madrileña, en gira.",
+    "it": "Il pop-punk più allegro della band madrilena, in tour.",
+    "de": "Fröhlicher Pop-Punk der Madrider Band auf Tour.",
+    "fr": "Le pop-punk festif du groupe madrilène, en tournée.",
+    "pt": "O pop-punk mais festivo da banda madrilena, em digressão.",
+    "va": "El pop-punk més festiu de la banda madrilenya, en gira."
+   },
+   "u": "https://www.visitvalencia.com/agenda-valencia/concierto-de-la-la-love-you-en-valencia"
+  },
+  {
+   "id": "maestrosmagia27",
+   "n": "Maestros de la Magia",
+   "s": "2027-01-17",
+   "time": "17:00",
+   "v": "Auditorio Roig Arena",
+   "k": "show",
+   "d": {
+    "en": "Magic show for the whole family.",
+    "es": "Espectáculo de magia para toda la familia.",
+    "it": "Spettacolo di magia per tutta la famiglia.",
+    "de": "Zaubershow für die ganze Familie.",
+    "fr": "Spectacle de magie pour toute la famille.",
+    "pt": "Espetáculo de magia para toda a família.",
+    "va": "Espectacle de màgia per a tota la família."
+   },
+   "u": "https://teatroyconciertosvalencia.com/agenda/maestros-de-la-magia-valencia"
+  },
+  {
+   "id": "tini27",
+   "n": "TINI – FUTTTURA Tour",
+   "s": "2027-01-19",
+   "e": "2027-01-20",
+   "time": "20:00",
+   "v": "Roig Arena",
+   "k": "concert",
+   "d": {
+    "en": "The Argentine pop star plays two nights in Valencia.",
+    "es": "La estrella argentina del pop ofrece dos noches en Valencia.",
+    "it": "La star argentina del pop si esibisce per due serate a Valencia.",
+    "de": "Der argentinische Popstar spielt an zwei Abenden in Valencia.",
+    "fr": "La star argentine de la pop se produit deux soirs à Valence.",
+    "pt": "A estrela argentina da pop atua duas noites em Valência.",
+    "va": "L'estrela argentina del pop oferix dos nits a València."
+   },
+   "u": "https://www.visitvalencia.com/agenda-valencia/concierto-de-tini-en-valencia"
+  },
+  {
+   "id": "xoel27",
+   "n": "Xoel López",
+   "s": "2027-01-22",
+   "time": "21:00",
+   "v": "Auditorio Roig Arena",
+   "k": "concert",
+   "d": {
+    "en": "The Galician singer-songwriter presents his indie pop.",
+    "es": "El cantautor gallego presenta su pop de autor.",
+    "it": "Il cantautore galiziano presenta il suo pop d'autore.",
+    "de": "Der galicische Singer-Songwriter präsentiert seinen Indie-Pop.",
+    "fr": "L'auteur-compositeur galicien présente sa pop indé.",
+    "pt": "O cantautor galego apresenta o seu pop de autor.",
+    "va": "El cantautor gallec presenta el seu pop d'autor."
+   },
+   "u": "https://www.visitvalencia.com/agenda-valencia/concierto-de-xoel-lopez-en-roig-arena"
+  },
+  {
+   "id": "muse27",
+   "n": "Muse – The Wow! Signal Tour",
+   "s": "2027-01-23",
+   "e": "2027-01-24",
+   "v": "Roig Arena",
+   "k": "concert",
+   "d": {
+    "en": "The British rock giants play two nights in Valencia. Check door times on your ticket.",
+    "es": "Los gigantes del rock británico tocan dos noches en Valencia. Consulta la hora en tu entrada.",
+    "it": "I giganti del rock britannico suonano due serate a Valencia. Verifica l'orario sul biglietto.",
+    "de": "Die britischen Rockgiganten spielen zwei Abende in Valencia. Uhrzeit auf dem Ticket prüfen.",
+    "fr": "Les géants du rock britannique jouent deux soirs à Valence. Vérifiez l'heure sur votre billet.",
+    "pt": "Os gigantes do rock britânico tocam duas noites em Valência. Consulte a hora no bilhete.",
+    "va": "Els gegants del rock britànic toquen dos nits a València. Consulta l'hora a l'entrada."
+   },
+   "u": "https://www.visitvalencia.com/agenda-valencia/concierto-de-muse-en-roig-arena"
+  },
+  {
+   "id": "editors27",
+   "n": "Editors",
+   "s": "2027-01-30",
+   "v": "Roig Arena",
+   "k": "concert",
+   "d": {
+    "en": "British post-punk and indie rock band. Check the time on the website.",
+    "es": "Banda británica de post-punk e indie rock. Consulta la hora en la web.",
+    "it": "Band britannica di post-punk e indie rock. Verifica l'orario sul sito.",
+    "de": "Britische Post-Punk- und Indie-Rock-Band. Uhrzeit auf der Website prüfen.",
+    "fr": "Groupe britannique de post-punk et rock indé. Vérifiez l'heure sur le site.",
+    "pt": "Banda britânica de pós-punk e indie rock. Consulte a hora no site.",
+    "va": "Banda britànica de post-punk i indie rock. Consulta l'hora a la web."
+   },
+   "u": "https://www.visitvalencia.com/agenda-valencia/concierto-de-editors-en-el-roig-arena-de-valencia"
+  },
+  {
+   "id": "vicenteamigo27",
+   "n": "Vicente Amigo – 40th Anniversary Tour",
+   "s": "2027-01-30",
+   "time": "21:00",
+   "v": "Palacio de Congresos",
+   "k": "concert",
+   "d": {
+    "en": "One of the great flamenco guitarists celebrates 40 years on stage.",
+    "es": "Uno de los grandes guitarristas flamencos celebra 40 años sobre los escenarios.",
+    "it": "Uno dei grandi chitarristi di flamenco festeggia 40 anni di carriera.",
+    "de": "Einer der großen Flamencogitarristen feiert 40 Jahre auf der Bühne.",
+    "fr": "L'un des grands guitaristes de flamenco fête ses 40 ans de scène.",
+    "pt": "Um dos grandes guitarristas de flamenco celebra 40 anos de palco.",
+    "va": "Un dels grans guitarristes flamencs celebra 40 anys damunt dels escenaris."
+   },
+   "u": "https://teatroyconciertosvalencia.com/agenda/vicente-amigo-gira-40-aniversario-valencia"
+  },
+  {
+   "id": "kanka27",
+   "n": "El Kanka – Gira La Calma",
+   "s": "2027-01-31",
+   "time": "20:30",
+   "v": "Roig Arena",
+   "k": "concert",
+   "d": {
+    "en": "The witty singer-songwriter from Málaga presents his latest tour.",
+    "es": "El ingenioso cantautor malagueño presenta su última gira.",
+    "it": "L'arguto cantautore di Malaga presenta il suo ultimo tour.",
+    "de": "Der geistreiche Liedermacher aus Málaga stellt seine neue Tour vor.",
+    "fr": "L'auteur-compositeur malicieux de Malaga présente sa dernière tournée.",
+    "pt": "O espirituoso cantautor de Málaga apresenta a sua mais recente digressão.",
+    "va": "L'enginyós cantautor malagueny presenta la seua última gira."
+   },
+   "u": "https://www.visitvalencia.com/agenda-valencia/concierto-de-el-kanka-en-roig-arena"
   }
  ]
 }
