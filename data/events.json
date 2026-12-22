@@ -1,5 +1,5 @@
 {
- "version": 24,
+ "version": 25,
  "events": [
   {
    "id": "jury26",
@@ -400,80 +400,6 @@
     "fr": "Comédie romantique inspirée de Shakespeare, prix Max 2019 du meilleur spectacle. Mer–ven 20h, sam 17h et 20h, dim 18h (relâche le 24 déc). En espagnol.",
     "pt": "Comédia romântica inspirada em Shakespeare, Prémio Max 2019 de melhor espetáculo. Qua–sex 20:00, sáb 17:00 e 20:00, dom 18:00 (sem sessão a 24 dez). Em espanhol.",
     "va": "Comèdia romàntica inspirada en Shakespeare, Premi Max 2019 al millor espectacle. Dc–dv 20:00, ds 17:00 i 20:00, dg 18:00 (sense funció el 24 de des.)."
-   }
-  },
-  {
-   "id": "vb-tenerife26",
-   "n": "Valencia Basket – La Laguna Tenerife",
-   "s": "2026-12-20",
-   "v": "Roig Arena",
-   "k": "sport",
-   "sp": "basketball",
-   "d": {
-    "en": "Liga Endesa (ACB) basketball.",
-    "es": "Baloncesto, Liga Endesa (ACB).",
-    "it": "Basket, Liga Endesa (ACB).",
-    "de": "Basketball, Liga Endesa (ACB).",
-    "fr": "Basket, Liga Endesa (ACB).",
-    "pt": "Basquetebol, Liga Endesa (ACB).",
-    "va": "Bàsquet, Lliga Endesa (ACB)."
-   },
-   "time": "12:30",
-   "u": "https://www.valenciabasket.com/"
-  },
-  {
-   "id": "vbcf-cadi26",
-   "n": "Valencia BC (women) – Cadí La Seu",
-   "s": "2026-12-20",
-   "v": "Roig Arena",
-   "k": "sport",
-   "sp": "basketball",
-   "d": {
-    "en": "Women's basketball, Liga Femenina Endesa. Check venue and time on the club website.",
-    "es": "Baloncesto femenino, Liga Femenina Endesa. Confirma pabellón y hora en la web del club.",
-    "it": "Basket femminile, Liga Femenina Endesa. Verifica impianto e orario sul sito del club.",
-    "de": "Frauenbasketball, Liga Femenina Endesa. Halle und Uhrzeit auf der Vereinsseite prüfen.",
-    "fr": "Basket féminin, Liga Femenina Endesa. Vérifiez salle et horaire sur le site du club.",
-    "pt": "Basquetebol feminino, Liga Femenina Endesa. Confirme pavilhão e hora no site do clube.",
-    "va": "Bàsquet femení, Lliga Femenina Endesa. Confirma pavelló i hora a la web del club."
-   },
-   "time": "17:30",
-   "u": "https://www.valenciabasket.com/"
-  },
-  {
-   "id": "bandanadal26",
-   "n": "Banda Sinfónica Municipal – Christmas Concert",
-   "s": "2026-12-20",
-   "time": "11:30",
-   "v": "Palau de la Música – Sala Iturbi",
-   "k": "concert",
-   "u": "https://palauvalencia.com/event?id=2773&mod=1795093711",
-   "d": {
-    "en": "Free Christmas concert by the city's symphonic band with choir and soloists; tickets (max. 2) from 18 Dec.",
-    "es": "Concierto de Navidad gratuito de la Banda Sinfónica Municipal con coro y solistas; entradas (máx. 2) desde el 18 dic.",
-    "it": "Concerto di Natale gratuito della banda sinfonica municipale con coro e solisti; biglietti (max 2) dal 18 dic.",
-    "de": "Kostenloses Weihnachtskonzert des städtischen Sinfonieblasorchesters mit Chor und Solisten; Karten (max. 2) ab 18. Dez.",
-    "fr": "Concert de Noël gratuit de l'orchestre d'harmonie municipal avec chœur et solistes ; billets (2 max.) dès le 18 déc.",
-    "pt": "Concerto de Natal gratuito da banda sinfónica municipal com coro e solistas; bilhetes (máx. 2) a partir de 18 dez.",
-    "va": "Concert de Nadal gratuït de la Banda Simfònica Municipal amb cor i solistes; entrades (màx. 2) des del 18 de desembre."
-   }
-  },
-  {
-   "id": "papanoelada26",
-   "n": "Papanoelada Motera Solidaria",
-   "s": "2026-12-20",
-   "time": "16:00",
-   "v": "Bulevar Sur → Ausiàs March, Av. Francia, Alameda, Colón, Xàtiva",
-   "k": "other",
-   "u": "https://papanoelada.com/",
-   "d": {
-    "en": "Hundreds of bikers dressed as Santa ride through the city collecting and delivering toys for children in need.",
-    "es": "Cientos de moteros disfrazados de Papá Noel recorren la ciudad repartiendo juguetes a niños en situación vulnerable.",
-    "it": "Centinaia di motociclisti vestiti da Babbo Natale attraversano la città portando giocattoli ai bambini in difficoltà.",
-    "de": "Hunderte als Weihnachtsmann verkleidete Motorradfahrer fahren durch die Stadt und bringen Spielzeug für bedürftige Kinder.",
-    "fr": "Des centaines de motards déguisés en Père Noël traversent la ville en distribuant des jouets aux enfants défavorisés.",
-    "pt": "Centenas de motards vestidos de Pai Natal percorrem a cidade a distribuir brinquedos a crianças carenciadas.",
-    "va": "Centenars de motoristes disfressats de Pare Noel recorren la ciutat repartint joguets a xiquets en situació vulnerable."
    }
   },
   {
