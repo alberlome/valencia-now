@@ -1,5 +1,5 @@
 {
- "version": 25,
+ "version": 27,
  "events": [
   {
    "id": "jury26",
@@ -255,25 +255,6 @@
    }
   },
   {
-   "id": "lohengrin26",
-   "n": "Lohengrin (Wagner)",
-   "s": "2026-12-10",
-   "e": "2026-12-22",
-   "time": "18:30",
-   "v": "Palau de les Arts",
-   "k": "show",
-   "u": "https://www.lesarts.com/en/programme/c/1286-lohengrin.html",
-   "d": {
-    "en": "Wagner's opera conducted by Sir Mark Elder, staged by Damiano Michieletto. Performances 10, 13 (18:00), 16, 19 and 22 Dec.",
-    "es": "Ópera de Wagner dirigida por Sir Mark Elder, con escena de Damiano Michieletto. Funciones 10, 13 (18:00), 16, 19 y 22 dic.",
-    "it": "Opera di Wagner diretta da Sir Mark Elder, regia di Damiano Michieletto. Recite 10, 13 (18:00), 16, 19 e 22 dic.",
-    "de": "Wagners Oper unter Sir Mark Elder, Regie Damiano Michieletto. Vorstellungen am 10., 13. (18:00), 16., 19. und 22. Dez.",
-    "fr": "Opéra de Wagner dirigé par Sir Mark Elder, mise en scène de Damiano Michieletto. Représentations les 10, 13 (18h), 16, 19 et 22 déc.",
-    "pt": "Ópera de Wagner dirigida por Sir Mark Elder, encenação de Damiano Michieletto. Récitas a 10, 13 (18:00), 16, 19 e 22 dez.",
-    "va": "Òpera de Wagner dirigida per Sir Mark Elder, amb escena de Damiano Michieletto. Funcions 10, 13 (18:00), 16, 19 i 22 des."
-   }
-  },
-  {
    "id": "sonrisas26",
    "n": "Sonrisas y Lágrimas (The Sound of Music)",
    "s": "2026-12-10",
@@ -418,62 +399,6 @@
     "fr": "Spectacle de magie de Noël pour toute la famille.",
     "pt": "Espetáculo de magia de Natal para toda a família.",
     "va": "Espectacle de màgia nadalenc per a tota la família."
-   }
-  },
-  {
-   "id": "vbcf-jairis26",
-   "n": "Valencia BC (women) – Hozono Global Jairis",
-   "s": "2026-12-22",
-   "v": "Roig Arena",
-   "k": "sport",
-   "sp": "basketball",
-   "d": {
-    "en": "Women's basketball, Liga Femenina Endesa. Check venue and time on the club website.",
-    "es": "Baloncesto femenino, Liga Femenina Endesa. Confirma pabellón y hora en la web del club.",
-    "it": "Basket femminile, Liga Femenina Endesa. Verifica impianto e orario sul sito del club.",
-    "de": "Frauenbasketball, Liga Femenina Endesa. Halle und Uhrzeit auf der Vereinsseite prüfen.",
-    "fr": "Basket féminin, Liga Femenina Endesa. Vérifiez salle et horaire sur le site du club.",
-    "pt": "Basquetebol feminino, Liga Femenina Endesa. Confirme pavilhão e hora no site do clube.",
-    "va": "Bàsquet femení, Lliga Femenina Endesa. Confirma pavelló i hora a la web del club."
-   },
-   "time": "20:45",
-   "u": "https://www.valenciabasket.com/"
-  },
-  {
-   "id": "ballet-rambleta26",
-   "n": "Swan Lake & The Nutcracker (Imperial Heritage Ballet)",
-   "s": "2026-12-22",
-   "e": "2026-12-23",
-   "time": "20:30",
-   "v": "La Rambleta",
-   "k": "show",
-   "u": "https://www.visitvalencia.com/agenda-valencia/ballet-el-lago-de-los-cisnes-y-el-cascanueces-en-valencia",
-   "d": {
-    "en": "Two Tchaikovsky classics: Swan Lake on 22 Dec and The Nutcracker on 23 Dec.",
-    "es": "Dos clásicos de Chaikovski: «El lago de los cisnes» el 22 de diciembre y «El Cascanueces» el 23.",
-    "it": "Due classici di Čajkovskij: «Il lago dei cigni» il 22 dicembre e «Lo schiaccianoci» il 23.",
-    "de": "Zwei Tschaikowsky-Klassiker: «Schwanensee» am 22. und «Der Nussknacker» am 23. Dezember.",
-    "fr": "Deux classiques de Tchaïkovski : «Le Lac des cygnes» le 22 décembre et «Casse-Noisette» le 23.",
-    "pt": "Dois clássicos de Tchaikovsky: «O Lago dos Cisnes» a 22 de dezembro e «O Quebra-Nozes» a 23.",
-    "va": "Dos clàssics de Txaikovski: «El llac dels cignes» el 22 de desembre i «El Trencanous» el 23."
-   }
-  },
-  {
-   "id": "solocasa26",
-   "n": "Estoy Solo en Casa – family musical",
-   "s": "2026-12-22",
-   "time": "18:30",
-   "v": "Auditorio Roig Arena",
-   "k": "show",
-   "u": "https://www.visitvalencia.com/agenda-valencia/estoy-solo-en-casa-el-musical-familiar-de-navidad-en-roig-arena",
-   "d": {
-    "en": "Family musical based on the 90s Christmas film (in Spanish).",
-    "es": "Musical familiar basado en la película navideña de los 90.",
-    "it": "Musical per famiglie ispirato al film natalizio degli anni '90 (in spagnolo).",
-    "de": "Familienmusical nach dem Weihnachtsfilm aus den 90ern (auf Spanisch).",
-    "fr": "Comédie musicale familiale inspirée du film de Noël des années 90 (en espagnol).",
-    "pt": "Musical familiar baseado no filme de Natal dos anos 90 (em espanhol).",
-    "va": "Musical familiar basat en la pel·lícula nadalenca dels 90."
    }
   },
   {
@@ -1340,42 +1265,6 @@
     "va": "Una de les carreres de 10 km més ràpides del món: eixida i meta al passeig de l'Albereda, primera eixida a les 9:30. Gratuït per al públic."
    },
    "u": "https://www.visitvalencia.com/agenda-valencia/5k-valencia-ibercaja-2026"
-  },
-  {
-   "id": "vassilev26",
-   "n": "Vasko Vassilev & Bulgarian Voices",
-   "s": "2026-12-22",
-   "time": "19:30",
-   "v": "Palau de la Música – Sala Iturbi",
-   "k": "concert",
-   "d": {
-    "en": "Violinist Vasko Vassilev performs with a Bulgarian vocal ensemble.",
-    "es": "El violinista Vasko Vassilev actúa con un conjunto de voces búlgaras.",
-    "it": "Il violinista Vasko Vassilev si esibisce con un ensemble di voci bulgare.",
-    "de": "Der Geiger Vasko Vassilev tritt mit einem bulgarischen Vokalensemble auf.",
-    "fr": "Le violoniste Vasko Vassilev se produit avec un ensemble de voix bulgares.",
-    "pt": "O violinista Vasko Vassilev atua com um conjunto de vozes búlgaras.",
-    "va": "El violinista Vasko Vassilev actua amb un conjunt de veus búlgares."
-   },
-   "u": "https://teatroyconciertosvalencia.com/agenda/vasko-vassilev-violin-con-voces-bulgaras-valencia"
-  },
-  {
-   "id": "mocedades26",
-   "n": "Mocedades & Los Panchos",
-   "s": "2026-12-23",
-   "time": "19:00",
-   "v": "Palacio de Congresos",
-   "k": "concert",
-   "d": {
-    "en": "Two classic groups, one Spanish and one Mexican, share an evening of ballads and boleros.",
-    "es": "Dos grupos clásicos, uno español y otro mexicano, en una noche de baladas y boleros.",
-    "it": "Due gruppi storici, uno spagnolo e uno messicano, in una serata di ballate e boleri.",
-    "de": "Zwei Kultgruppen aus Spanien und Mexiko an einem Abend voller Balladen und Boleros.",
-    "fr": "Deux groupes mythiques, l'un espagnol et l'autre mexicain, pour une soirée de ballades et de boléros.",
-    "pt": "Dois grupos clássicos, um espanhol e outro mexicano, numa noite de baladas e boleros.",
-    "va": "Dos grups clàssics, un espanyol i l'altre mexicà, en una nit de balades i boleros."
-   },
-   "u": "https://palcongres-vlc.com/es/event/concierto-mocedades-y-los-panchos/"
   },
   {
    "id": "zimmer26",
