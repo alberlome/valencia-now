@@ -1,5 +1,5 @@
 {
- "version": 27,
+ "version": 28,
  "events": [
   {
    "id": "jury26",
@@ -325,25 +325,6 @@
     "fr": "Grand marché de Noël avec stands et restauration (24 et 31 déc. jusqu'à 17h ; 25 déc. et 1er janv. dès 17h).",
     "pt": "Grande mercado de Natal com bancas e comida (24 e 31 dez até às 17:00; 25 dez e 1 jan a partir das 17:00).",
     "va": "Gran mercat nadalenc amb parades i menjar (24 i 31 des fins a les 17:00; 25 des i 1 gen des de les 17:00)."
-   }
-  },
-  {
-   "id": "adviento26",
-   "n": "Advent calendar video-mapping – Palau de la Generalitat",
-   "s": "2026-12-12",
-   "e": "2026-12-24",
-   "time": "20:00–22:00",
-   "v": "Palau de la Generalitat / Plaza de la Virgen",
-   "k": "other",
-   "u": "https://www.valenciabonita.es/2026/09/24/navidad-palau-generalitat-valenciana-2026/",
-   "d": {
-    "en": "Free: each night a different Advent-calendar image is projected on the palace tower (repeats about every 15 min), with a 15 m Christmas tree in the square.",
-    "es": "Gratis: cada noche se proyecta una imagen distinta del calendario de Adviento sobre la torre del palacio (se repite cada 15 min aprox.), con un árbol de 15 m en la plaza.",
-    "it": "Gratis: ogni sera un'immagine diversa del calendario dell'Avvento viene proiettata sulla torre del palazzo (si ripete ogni 15 min circa), con un albero di 15 m nella piazza.",
-    "de": "Gratis: Jeden Abend wird ein anderes Adventskalender-Motiv auf den Palastturm projiziert (etwa alle 15 Min.), dazu ein 15 m hoher Baum auf dem Platz.",
-    "fr": "Gratuit : chaque soir, une image différente du calendrier de l'Avent est projetée sur la tour du palais (toutes les 15 min environ), avec un sapin de 15 m sur la place.",
-    "pt": "Grátis: cada noite é projetada uma imagem diferente do calendário do Advento na torre do palácio (repete-se a cada 15 min aprox.), com uma árvore de 15 m na praça.",
-    "va": "Gratuït: cada nit es projecta una imatge diferent del calendari d'Advent sobre la torre del palau (es repeteix cada 15 min aprox.), amb un arbre de 15 m a la plaça."
    }
   },
   {
