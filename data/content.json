@@ -1814,6 +1814,21 @@
        "pt": "Atendimento permanente para a cidade (C/ Juan Llorens 8): seg–sex 21:00–09:00, sáb desde as 17:00, dom e feriados 24 h.",
        "va": "Atenció continuada per a la ciutat (C/ Juan Llorens 8): de dilluns a divendres de 21:00 a 09:00, dissabtes des de les 17:00, diumenges i festius 24 h."
       }
+     },
+     {
+      "i": "🩺",
+      "n": "CAU 24 h — Complejo Sanitario de Campanar",
+      "u": "https://www.google.com/maps/search/?api=1&query=Complejo+Sanitario+Campanar+Valencia",
+      "w": false,
+      "s": {
+       "en": "New 24-hour urgent care centre (opened December 2026) for low- and medium-complexity urgent cases, every day of the year. Not a hospital A&E: serious cases are transferred.",
+       "es": "Nuevo Centro de Atención Urgente 24 h (abierto en diciembre de 2026) para urgencias de baja y media complejidad, todos los días del año. No sustituye a las urgencias hospitalarias: los casos graves se derivan al hospital.",
+       "it": "Nuovo centro di assistenza urgente 24 ore (aperto a dicembre 2026) per urgenze di bassa e media complessità, tutti i giorni dell'anno. Non è un pronto soccorso ospedaliero: i casi gravi vengono trasferiti.",
+       "de": "Neues 24-Stunden-Notfallzentrum (seit Dezember 2026) für leichte und mittelschwere Notfälle, an allen Tagen des Jahres. Keine Krankenhaus-Notaufnahme: schwere Fälle werden verlegt.",
+       "fr": "Nouveau centre de soins urgents 24 h/24 (ouvert en décembre 2026) pour les urgences de faible et moyenne complexité, tous les jours de l'année. Ce ne sont pas des urgences hospitalières : les cas graves sont transférés.",
+       "pt": "Novo Centro de Atendimento Urgente 24 h (aberto em dezembro de 2026) para urgências de baixa e média complexidade, todos os dias do ano. Não substitui as urgências hospitalares: os casos graves são transferidos.",
+       "va": "Nou Centre d'Atenció Urgent 24 h (obert al desembre de 2026) per a urgències de baixa i mitjana complexitat, tots els dies de l'any. No substituïx les urgències hospitalàries: els casos greus es deriven a l'hospital."
+      }
      }
     ]
    },
