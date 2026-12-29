@@ -1,5 +1,5 @@
 {
- "version": 29,
+ "version": 30,
  "events": [
   {
    "id": "jury26",
@@ -402,24 +402,6 @@
    }
   },
   {
-   "id": "jocrol26",
-   "n": "Joc & Rol",
-   "s": "2026-12-26",
-   "e": "2026-12-27",
-   "v": "Feria Valencia",
-   "k": "fair",
-   "u": "https://feriavalencia.com/",
-   "d": {
-    "en": "Board games and role-playing weekend: open play tables, demos and tournaments.",
-    "es": "Fin de semana de juegos de mesa y rol: mesas de juego libre, demos y torneos.",
-    "it": "Weekend di giochi da tavolo e di ruolo: tavoli liberi, demo e tornei.",
-    "de": "Brett- und Rollenspiel-Wochenende: offene Spieltische, Demos und Turniere.",
-    "fr": "Week-end de jeux de société et de rôle : tables libres, démos et tournois.",
-    "pt": "Fim de semana de jogos de tabuleiro e de RPG: mesas livres, demonstrações e torneios.",
-    "va": "Cap de setmana de jocs de taula i de rol: taules de joc lliure, demos i tornejos."
-   }
-  },
-  {
    "id": "magia26",
    "n": "Festival Mundial de Magia",
    "s": "2026-12-26",
@@ -454,23 +436,6 @@
     "fr": "Salon de Noël pour enfants et familles : jeux, ateliers, spectacles. Dès 3 € (31 déc. 10h–14h, 1er janv. 16h–21h).",
     "pt": "Feira de Natal para crianças e famílias: jogos, oficinas e espetáculos. Desde 3 € (31 dez 10–14h, 1 jan 16–21h).",
     "va": "Fira nadalenca per a xiquets i famílies: jocs, tallers i espectacles. Des de 3 € (31 des. 10–14 h, 1 gen. 16–21 h)."
-   }
-  },
-  {
-   "id": "malikian26",
-   "n": "Ara Malikian",
-   "s": "2026-12-27",
-   "v": "Palacio de Congresos",
-   "k": "concert",
-   "u": "https://www.visitvalencia.com/agenda-valencia/concierto-de-ara-malikian-en-valencia",
-   "d": {
-    "en": "The virtuoso violinist plays two end-of-year concerts (afternoon and 21:00).",
-    "es": "El virtuoso violinista ofrece dos conciertos de fin de año (tarde y 21:00).",
-    "it": "Il virtuoso violinista tiene due concerti di fine anno (pomeriggio e 21:00).",
-    "de": "Der Violinvirtuose gibt zwei Jahresendkonzerte (nachmittags und 21:00).",
-    "fr": "Le violoniste virtuose donne deux concerts de fin d'année (après-midi et 21h).",
-    "pt": "O virtuoso violinista dá dois concertos de fim de ano (tarde e 21:00).",
-    "va": "El virtuós violinista ofereix dos concerts de fi d'any (vesprada i 21:00)."
    }
   },
   {
