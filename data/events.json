@@ -1,5 +1,5 @@
 {
- "version": 30,
+ "version": 31,
  "events": [
   {
    "id": "jury26",
@@ -437,24 +437,6 @@
     "pt": "Feira de Natal para crianças e famílias: jogos, oficinas e espetáculos. Desde 3 € (31 dez 10–14h, 1 jan 16–21h).",
     "va": "Fira nadalenca per a xiquets i famílies: jocs, tallers i espectacles. Des de 3 € (31 des. 10–14 h, 1 gen. 16–21 h)."
    }
-  },
-  {
-   "id": "zimmer26",
-   "n": "Zimmer, Williams & 100 Years of Cinema",
-   "s": "2026-12-28",
-   "time": "20:00",
-   "v": "Palacio de Congresos",
-   "k": "concert",
-   "d": {
-    "en": "Concert of great film music by Hans Zimmer, John Williams and others.",
-    "es": "Concierto con grandes bandas sonoras de Hans Zimmer, John Williams y otros.",
-    "it": "Concerto con grandi colonne sonore di Hans Zimmer, John Williams e altri.",
-    "de": "Konzert mit großer Filmmusik von Hans Zimmer, John Williams und anderen.",
-    "fr": "Concert de grandes musiques de film de Hans Zimmer, John Williams et d'autres.",
-    "pt": "Concerto com grandes bandas sonoras de Hans Zimmer, John Williams e outros.",
-    "va": "Concert amb grans bandes sonores de Hans Zimmer, John Williams i altres."
-   },
-   "u": "https://palcongres-vlc.com/es/event/concierto-zimmer-williams-y-100-anos-de-cine/"
   },
   {
    "id": "luli26",
