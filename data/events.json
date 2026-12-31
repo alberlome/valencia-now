@@ -1,5 +1,5 @@
 {
- "version": 31,
+ "version": 32,
  "events": [
   {
    "id": "jury26",
@@ -436,24 +436,6 @@
     "fr": "Salon de Noël pour enfants et familles : jeux, ateliers, spectacles. Dès 3 € (31 déc. 10h–14h, 1er janv. 16h–21h).",
     "pt": "Feira de Natal para crianças e famílias: jogos, oficinas e espetáculos. Desde 3 € (31 dez 10–14h, 1 jan 16–21h).",
     "va": "Fira nadalenca per a xiquets i famílies: jocs, tallers i espectacles. Des de 3 € (31 des. 10–14 h, 1 gen. 16–21 h)."
-   }
-  },
-  {
-   "id": "luli26",
-   "n": "Luli Pampín",
-   "s": "2026-12-29",
-   "time": "18:00",
-   "v": "Roig Arena",
-   "k": "show",
-   "u": "https://www.roigarena.com/",
-   "d": {
-    "en": "Family music show by the children's favourite.",
-    "es": "Espectáculo musical familiar de la estrella infantil.",
-    "it": "Spettacolo musicale per famiglie della star dei bambini.",
-    "de": "Familien-Musikshow des Kinderstars.",
-    "fr": "Spectacle musical familial de la star des enfants.",
-    "pt": "Espetáculo musical familiar da estrela infantil.",
-    "va": "Espectacle musical familiar de l'estrela infantil."
    }
   },
   {
