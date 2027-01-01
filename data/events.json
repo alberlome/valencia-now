@@ -1,5 +1,5 @@
 {
- "version": 32,
+ "version": 33,
  "events": [
   {
    "id": "jury26",
@@ -436,42 +436,6 @@
     "fr": "Salon de Noël pour enfants et familles : jeux, ateliers, spectacles. Dès 3 € (31 déc. 10h–14h, 1er janv. 16h–21h).",
     "pt": "Feira de Natal para crianças e famílias: jogos, oficinas e espetáculos. Desde 3 € (31 dez 10–14h, 1 jan 16–21h).",
     "va": "Fira nadalenca per a xiquets i famílies: jocs, tallers i espectacles. Des de 3 € (31 des. 10–14 h, 1 gen. 16–21 h)."
-   }
-  },
-  {
-   "id": "handel26",
-   "n": "Mr Handel's Christmas Story – Gabrieli Roar",
-   "s": "2026-12-30",
-   "time": "19:30",
-   "v": "Palau de la Música – Sala Iturbi",
-   "k": "concert",
-   "u": "https://palauvalencia.com/event?id=2857&mod=1794320447",
-   "d": {
-    "en": "Paul McCreesh and the young singers of Gabrieli Roar tell the Christmas story through Handel's music.",
-    "es": "Paul McCreesh y los jóvenes cantantes de Gabrieli Roar cuentan la historia de la Navidad con música de Händel.",
-    "it": "Paul McCreesh e i giovani cantanti di Gabrieli Roar raccontano la storia del Natale con la musica di Händel.",
-    "de": "Paul McCreesh und die jungen Sänger von Gabrieli Roar erzählen die Weihnachtsgeschichte mit Musik von Händel.",
-    "fr": "Paul McCreesh et les jeunes chanteurs de Gabrieli Roar racontent l'histoire de Noël en musique avec Haendel.",
-    "pt": "Paul McCreesh e os jovens cantores de Gabrieli Roar contam a história do Natal com música de Händel.",
-    "va": "Paul McCreesh i els jóvens cantants de Gabrieli Roar conten la història del Nadal amb música de Händel."
-   }
-  },
-  {
-   "id": "sansilvestre26",
-   "n": "San Silvestre Valenciana",
-   "s": "2026-12-30",
-   "time": "20:00",
-   "v": "Calle Xàtiva (Plaza del Ayuntamiento)",
-   "k": "sport",
-   "u": "https://www.fdmvalencia.es/es/eventos/san-silvestre-valencia-2026/",
-   "d": {
-    "en": "Festive New Year fun run through the centre, with lots of costumes. Great to watch.",
-    "es": "Carrera popular de fin de año por el centro, con disfraces y mucho ambiente.",
-    "it": "Corsa popolare di fine anno nel centro, con costumi e tanta atmosfera.",
-    "de": "Silvesterlauf durch das Zentrum, mit vielen Kostümen und toller Stimmung.",
-    "fr": "Course populaire de fin d'année dans le centre, déguisements et ambiance festive.",
-    "pt": "Corrida popular de fim de ano pelo centro, com disfarces e muito ambiente.",
-    "va": "Carrera popular de cap d'any pel centre, amb disfresses i molt d'ambient."
    }
   },
   {
