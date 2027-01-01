@@ -1,5 +1,5 @@
 {
- "version": 33,
+ "version": 34,
  "events": [
   {
    "id": "jury26",
@@ -79,16 +79,16 @@
    "s": "2026-11-20",
    "e": "2027-01-05",
    "time": "10:00–22:00",
-   "v": "Plaza de los Pinazo (next to El Corte Inglés Pintor Sorolla)",
+   "v": "Plaza de los Pinazo, C/ Pintor Sorolla 26, València",
    "k": "market",
    "d": {
-    "en": "Christmas stalls and food in the shopping district; 24 and 31 Dec 12:00–20:00, closed 25 Dec and 1 Jan.",
-    "es": "Puestos navideños y comida en la zona comercial; 24 y 31 dic de 12:00 a 20:00, cerrado 25 dic y 1 ene.",
-    "it": "Bancarelle natalizie e cibo nella zona dello shopping; 24 e 31 dic 12:00–20:00, chiuso 25 dic e 1 gen.",
-    "de": "Weihnachtsstände und Essen im Einkaufsviertel; 24. und 31. Dez. 12–20 Uhr, 25. Dez. und 1. Jan. geschlossen.",
-    "fr": "Stands de Noël et restauration dans le quartier commerçant ; 24 et 31 déc. 12h–20h, fermé 25 déc. et 1er janv.",
-    "pt": "Bancas de Natal e comida na zona comercial; 24 e 31 dez. das 12:00 às 20:00, fechado a 25 dez. e 1 jan.",
-    "va": "Parades nadalenques i menjar a la zona comercial; el 24 i 31 de desembre de 12.00 a 20.00, tancat el 25 de desembre i l'1 de gener."
+    "en": "📍 Plaza de los Pinazo, next to El Corte Inglés Pintor Sorolla (city centre, metro Colón). Christmas stalls, gifts and sweets, 10:00–22:00 (food from 12:00); closed 1 Jan, last day 5 Jan.",
+    "es": "📍 Plaza de los Pinazo, junto a El Corte Inglés de Pintor Sorolla (centro, metro Colón). Puestos navideños, regalos y dulces de 10:00 a 22:00 (comida desde las 12:00); cerrado el 1 de enero, último día el 5.",
+    "it": "📍 Plaza de los Pinazo, accanto a El Corte Inglés di Pintor Sorolla (centro, metro Colón). Bancarelle natalizie, regali e dolci 10:00–22:00 (cibo dalle 12:00); chiuso il 1° gennaio, ultimo giorno il 5.",
+    "de": "📍 Plaza de los Pinazo, neben El Corte Inglés Pintor Sorolla (Zentrum, Metro Colón). Weihnachtsstände, Geschenke und Süßes 10:00–22:00 (Essen ab 12:00); am 1. Jan. geschlossen, letzter Tag 5. Jan.",
+    "fr": "📍 Plaza de los Pinazo, à côté d'El Corte Inglés Pintor Sorolla (centre, métro Colón). Stands de Noël, cadeaux et douceurs 10h00–22h00 (restauration dès 12h00) ; fermé le 1er janvier, dernier jour le 5.",
+    "pt": "📍 Plaza de los Pinazo, junto ao El Corte Inglés de Pintor Sorolla (centro, metro Colón). Bancas de Natal, presentes e doces das 10:00 às 22:00 (comida a partir das 12:00); fechado a 1 de janeiro, último dia a 5.",
+    "va": "📍 Plaça dels Pinazo, al costat d'El Corte Inglés de Pintor Sorolla (centre, metro Colón). Parades nadalenques, regals i dolços de 10:00 a 22:00 (menjar des de les 12:00); tancat l'1 de gener, últim dia el 5."
    }
   },
   {
@@ -148,16 +148,16 @@
    "id": "xmasmarket26",
    "n": "Christmas Crafts Fair – Plaza de la Reina",
    "s": "2026-11-27",
-   "v": "Plaza de la Reina",
+   "v": "Plaza de la Reina, València",
    "k": "market",
    "d": {
-    "en": "25th Christmas crafts fair with over 30 local artisans in Plaza de la Reina, with live craft demonstrations from 4 to 31 December.",
-    "es": "25ª Feria de Artesanía de Navidad, con más de 30 artesanos en la plaza de la Reina y talleres demostrativos del 4 al 31 de diciembre.",
-    "it": "25ª Fiera dell'artigianato di Natale con oltre 30 artigiani in Plaza de la Reina e dimostrazioni dal 4 al 31 dicembre.",
-    "de": "25. Weihnachts-Kunsthandwerksmarkt mit über 30 Kunsthandwerkern auf der Plaza de la Reina, Vorführungen vom 4. bis 31. Dezember.",
-    "fr": "25e Foire de l'artisanat de Noël avec plus de 30 artisans place de la Reina, et démonstrations du 4 au 31 décembre.",
-    "pt": "25.ª Feira de Artesanato de Natal com mais de 30 artesãos na Plaza de la Reina e demonstrações de 4 a 31 de dezembro.",
-    "va": "25a Fira d'Artesania de Nadal, amb més de 30 artesans a la plaça de la Reina i tallers demostratius del 4 al 31 de desembre."
+    "en": "📍 Plaza de la Reina, in front of the Cathedral. 25th Christmas Crafts Fair with about 35 artisans: ceramics, jewellery, illustration and decoration, all handmade.",
+    "es": "📍 Plaza de la Reina, frente a la Catedral. 25ª Feria de Artesanía de Navidad con unos 35 artesanos: cerámica, joyería, ilustración y decoración, todo hecho a mano.",
+    "it": "📍 Plaza de la Reina, davanti alla Cattedrale. 25ª Fiera dell'Artigianato di Natale con circa 35 artigiani: ceramica, gioielli, illustrazione e decorazione, tutto fatto a mano.",
+    "de": "📍 Plaza de la Reina, vor der Kathedrale. 25. Weihnachts-Kunsthandwerksmarkt mit rund 35 Kunsthandwerkern: Keramik, Schmuck, Illustration und Deko, alles handgemacht.",
+    "fr": "📍 Plaza de la Reina, face à la cathédrale. 25e Foire artisanale de Noël avec environ 35 artisans : céramique, bijoux, illustration et décoration, tout fait main.",
+    "pt": "📍 Plaza de la Reina, em frente à Catedral. 25.ª Feira de Artesanato de Natal com cerca de 35 artesãos: cerâmica, joalharia, ilustração e decoração, tudo feito à mão.",
+    "va": "📍 Plaça de la Reina, davant de la Catedral. 25a Fira d'Artesania de Nadal amb uns 35 artesans: ceràmica, joieria, il·lustració i decoració, tot fet a mà."
    },
    "e": "2027-01-06",
    "time": "10:30–14:00, 16:30–21:00"
@@ -168,17 +168,18 @@
    "s": "2026-11-27",
    "e": "2027-01-06",
    "time": "11:00–22:00",
-   "v": "Plaza del Ayuntamiento",
+   "v": "Plaza del Ayuntamiento, 46002 València",
    "k": "other",
    "d": {
-    "en": "Christmas ice rink (€10 per 30-min session, skates included, gloves required) and carousel in the main square; weekdays until 4 Dec from 15:00, 24 and 31 Dec until 20:00.",
-    "es": "Pista de hielo navideña (10 € por sesión de 30 min, patines incluidos, guantes obligatorios) y carrusel en la plaza; hasta el 4 dic los laborables desde las 15:00, 24 y 31 dic hasta las 20:00.",
-    "it": "Pista di pattinaggio natalizia (10 € per sessione di 30 min, pattini inclusi, guanti obbligatori) e giostra nella piazza principale; feriali fino al 4 dic dalle 15:00, 24 e 31 dic fino alle 20:00.",
-    "de": "Weihnachtliche Eisbahn (10 € pro 30-Min.-Session, inkl. Schlittschuhe, Handschuhe Pflicht) und Karussell auf dem Rathausplatz; werktags bis 4. Dez. ab 15:00, 24. und 31. Dez. bis 20:00.",
-    "fr": "Patinoire de Noël (10 € la session de 30 min, patins inclus, gants obligatoires) et manège sur la place de l'Hôtel de Ville ; jusqu'au 4 déc. en semaine dès 15h, 24 et 31 déc. jusqu'à 20h.",
-    "pt": "Pista de gelo de Natal (10 € por sessão de 30 min, patins incluídos, luvas obrigatórias) e carrossel na praça principal; dias úteis até 4 dez. a partir das 15:00, 24 e 31 dez. até às 20:00.",
-    "va": "Pista de gel nadalenca (10 € per sessió de 30 min, patins inclosos, guants obligatoris) i carrusel a la plaça; fins al 4 de desembre els dies feiners des de les 15.00, el 24 i 31 de desembre fins a les 20.00."
-   }
+    "en": "📍 In the main square, Plaza del Ayuntamiento, in front of the City Hall (metro Xàtiva or Colón). Christmas ice rink: 10 € per 30-min session, skates included, gloves required; carousel 4 €. Open daily 11:00–22:00 until 6 Jan. A children's Ferris wheel and the Alice train are on C/ Hospital, next to Av. del Oeste.",
+    "es": "📍 En plena plaza del Ayuntamiento, frente al Consistorio (metro Xàtiva o Colón). Pista de hielo navideña: 10 € la sesión de 30 min, patines incluidos, guantes obligatorios; carrusel 4 €. Abre a diario de 11:00 a 22:00 hasta el 6 de enero. La noria infantil y el Tren de Alicia están en la calle Hospital, junto a la avenida del Oeste.",
+    "it": "📍 Nella piazza principale, Plaza del Ayuntamiento, davanti al Municipio (metro Xàtiva o Colón). Pista di pattinaggio natalizia: 10 € a sessione di 30 min, pattini inclusi, guanti obbligatori; giostra 4 €. Aperta tutti i giorni 11:00–22:00 fino al 6 gennaio. La ruota panoramica per bambini e il trenino di Alice sono in calle Hospital, accanto all'avenida del Oeste.",
+    "de": "📍 Auf dem Hauptplatz Plaza del Ayuntamiento, vor dem Rathaus (Metro Xàtiva oder Colón). Weihnachts-Eisbahn: 10 € pro 30-Minuten-Session, Schlittschuhe inklusive, Handschuhe Pflicht; Karussell 4 €. Täglich 11:00–22:00 bis 6. Januar. Das Kinderriesenrad und der Alice-Zug stehen in der Calle Hospital, neben der Avenida del Oeste.",
+    "fr": "📍 Sur la grand-place, Plaza del Ayuntamiento, face à l'hôtel de ville (métro Xàtiva ou Colón). Patinoire de Noël : 10 € la séance de 30 min, patins compris, gants obligatoires ; carrousel 4 €. Ouverte tous les jours 11h00–22h00 jusqu'au 6 janvier. La grande roue pour enfants et le train d'Alice sont calle Hospital, près de l'avenida del Oeste.",
+    "pt": "📍 Na praça principal, Plaza del Ayuntamiento, em frente à Câmara Municipal (metro Xàtiva ou Colón). Pista de gelo de Natal: 10 € por sessão de 30 min, patins incluídos, luvas obrigatórias; carrossel 4 €. Aberta todos os dias das 11:00 às 22:00 até 6 de janeiro. A roda-gigante infantil e o comboio da Alice ficam na calle Hospital, junto à avenida del Oeste.",
+    "va": "📍 En plena plaça de l'Ajuntament, davant del Consistori (metro Xàtiva o Colón). Pista de gel nadalenca: 10 € la sessió de 30 min, patins inclosos, guants obligatoris; carrusel 4 €. Obri cada dia de 11:00 a 22:00 fins al 6 de gener. La sénia infantil i el Tren d'Alícia estan al carrer de l'Hospital, al costat de l'avinguda de l'Oest."
+   },
+   "u": "https://www.visitvalencia.com/agenda-valencia/pista-de-hielo-navidad-2026"
   },
   {
    "id": "playmobil26",
@@ -295,17 +296,17 @@
    "s": "2026-12-10",
    "e": "2027-01-06",
    "time": "09:00–22:00",
-   "v": "Mercado Central",
+   "v": "Avenida del Oeste, next to Mercado Central, València",
    "k": "market",
    "u": "https://www.visitvalencia.com/agenda-valencia/mercadillos-tus-compras-navidenas",
    "d": {
-    "en": "Traditional stalls around the Central Market (open late on 24 Dec and 5 Jan).",
-    "es": "Puestos tradicionales alrededor del Mercado Central (abre hasta tarde el 24 dic y el 5 ene).",
-    "it": "Bancarelle tradizionali intorno al Mercato Centrale (apertura serale prolungata il 24 dic e il 5 gen).",
-    "de": "Traditionelle Stände rund um die Markthalle (am 24.12. und 5.1. bis spät geöffnet).",
-    "fr": "Stands traditionnels autour du Marché central (ouvert tard le 24 déc. et le 5 janv.).",
-    "pt": "Bancas tradicionais à volta do Mercado Central (aberto até tarde a 24 dez e 5 jan).",
-    "va": "Parades tradicionals al voltant del Mercat Central (obri fins tard el 24 des i el 5 gen)."
+    "en": "📍 Avenida del Oeste and C/ Hospital, next to the Mercado Central (old town). Traditional stalls with toys, nativity figures and gifts, 9:00–22:00; on the night of 5 Jan it stays open until 05:00.",
+    "es": "📍 Avenida del Oeste y calle Hospital, junto al Mercado Central (Ciutat Vella). Puestos tradicionales de juguetes, belenes y regalos de 9:00 a 22:00; la noche del 5 de enero abre hasta las 05:00.",
+    "it": "📍 Avenida del Oeste e calle Hospital, accanto al Mercado Central (centro storico). Bancarelle tradizionali di giocattoli, presepi e regali 9:00–22:00; la notte del 5 gennaio resta aperto fino alle 05:00.",
+    "de": "📍 Avenida del Oeste und Calle Hospital, neben dem Mercado Central (Altstadt). Traditionelle Stände mit Spielzeug, Krippenfiguren und Geschenken, 9:00–22:00; in der Nacht zum 6. Jan. bis 05:00 geöffnet.",
+    "fr": "📍 Avenida del Oeste et calle Hospital, à côté du Mercado Central (vieille ville). Stands traditionnels de jouets, crèches et cadeaux 9h00–22h00 ; la nuit du 5 janvier, ouvert jusqu'à 5h00.",
+    "pt": "📍 Avenida del Oeste e calle Hospital, junto ao Mercado Central (centro histórico). Bancas tradicionais de brinquedos, presépios e presentes das 9:00 às 22:00; na noite de 5 de janeiro fica aberto até às 05:00.",
+    "va": "📍 Avinguda de l'Oest i carrer de l'Hospital, al costat del Mercat Central (Ciutat Vella). Parades tradicionals de joguets, betlems i regals de 9:00 a 22:00; la nit del 5 de gener obri fins a les 05:00."
    }
   },
   {
@@ -314,17 +315,17 @@
    "s": "2026-12-11",
    "e": "2027-01-06",
    "time": "11:00–23:00",
-   "v": "Ciutat de les Arts i les Ciències",
+   "v": "Paseo de l'Umbracle, Ciutat de les Arts i les Ciències, València",
    "k": "market",
    "u": "https://www.visitvalencia.com/agenda-valencia/mercadillos-tus-compras-navidenas",
    "d": {
-    "en": "Big Christmas market with stalls and food (24 & 31 Dec until 17:00; 25 Dec & 1 Jan from 17:00).",
-    "es": "Gran mercado navideño con puestos y comida (24 y 31 dic hasta las 17:00; 25 dic y 1 ene desde las 17:00).",
-    "it": "Grande mercatino di Natale con bancarelle e cibo (24 e 31 dic fino alle 17; 25 dic e 1 gen dalle 17).",
-    "de": "Großer Weihnachtsmarkt mit Ständen und Essen (24. & 31.12. bis 17 Uhr; 25.12. & 1.1. ab 17 Uhr).",
-    "fr": "Grand marché de Noël avec stands et restauration (24 et 31 déc. jusqu'à 17h ; 25 déc. et 1er janv. dès 17h).",
-    "pt": "Grande mercado de Natal com bancas e comida (24 e 31 dez até às 17:00; 25 dez e 1 jan a partir das 17:00).",
-    "va": "Gran mercat nadalenc amb parades i menjar (24 i 31 des fins a les 17:00; 25 des i 1 gen des de les 17:00)."
+    "en": "📍 Paseo de l'Umbracle, at the City of Arts and Sciences. Big Christmas market with craft gifts, food trucks and kids' workshops, 11:00–23:00 (1 Jan from 17:00).",
+    "es": "📍 Paseo de l'Umbracle, en la Ciudad de las Artes y las Ciencias. Gran mercado navideño con regalos artesanos, food trucks y talleres infantiles, de 11:00 a 23:00 (el 1 de enero desde las 17:00).",
+    "it": "📍 Paseo de l'Umbracle, alla Città delle Arti e delle Scienze. Grande mercatino di Natale con regali artigianali, food truck e laboratori per bambini, 11:00–23:00 (il 1° gennaio dalle 17:00).",
+    "de": "📍 Paseo de l'Umbracle, in der Stadt der Künste und Wissenschaften. Großer Weihnachtsmarkt mit Kunsthandwerk, Foodtrucks und Kinderworkshops, 11:00–23:00 (1. Jan. ab 17:00).",
+    "fr": "📍 Paseo de l'Umbracle, à la Cité des Arts et des Sciences. Grand marché de Noël avec cadeaux artisanaux, food trucks et ateliers pour enfants, 11h00–23h00 (le 1er janvier dès 17h00).",
+    "pt": "📍 Paseo de l'Umbracle, na Cidade das Artes e das Ciências. Grande mercado de Natal com presentes artesanais, food trucks e oficinas infantis, das 11:00 às 23:00 (a 1 de janeiro a partir das 17:00).",
+    "va": "📍 Passeig de l'Umbracle, a la Ciutat de les Arts i les Ciències. Gran mercat nadalenc amb regals artesans, food trucks i tallers infantils, d'11:00 a 23:00 (l'1 de gener des de les 17:00)."
    }
   },
   {
@@ -384,6 +385,43 @@
    }
   },
   {
+   "id": "xmascolon26",
+   "n": "Christmas & Three Kings crafts market – Mercado de Colón",
+   "s": "2026-12-17",
+   "e": "2027-01-05",
+   "time": "11:00–14:00, 17:00–21:00",
+   "v": "Mercado de Colón, C/ Jorge Juan 19, València",
+   "k": "market",
+   "u": "https://www.visitvalencia.com/agenda-valencia/mercadillos-para-tus-compras-navidenas-en-valencia",
+   "d": {
+    "en": "📍 Inside the Modernist Mercado de Colón, C/ Jorge Juan 19 (Eixample, metro Colón). Artisan stalls by PROA: ceramics, jewellery and woodwork.",
+    "es": "📍 Dentro del modernista Mercado de Colón, C/ Jorge Juan 19 (Ensanche, metro Colón). Puestos de artesanos de PROA: cerámica, joyería y madera.",
+    "it": "📍 Dentro il modernista Mercado de Colón, C/ Jorge Juan 19 (Ensanche, metro Colón). Bancarelle di artigiani PROA: ceramica, gioielli e legno.",
+    "de": "📍 In der Jugendstil-Markthalle Mercado de Colón, C/ Jorge Juan 19 (Ensanche, Metro Colón). Kunsthandwerksstände von PROA: Keramik, Schmuck und Holzarbeiten.",
+    "fr": "📍 Dans le Mercado de Colón, de style moderniste, C/ Jorge Juan 19 (Ensanche, métro Colón). Stands d'artisans PROA : céramique, bijoux et bois.",
+    "pt": "📍 Dentro do modernista Mercado de Colón, C/ Jorge Juan 19 (Ensanche, metro Colón). Bancas de artesãos da PROA: cerâmica, joalharia e madeira.",
+    "va": "📍 Dins del modernista Mercat de Colón, C/ Jorge Juan 19 (Eixample, metro Colón). Parades d'artesans de PROA: ceràmica, joieria i fusta."
+   }
+  },
+  {
+   "id": "xmastapineria26",
+   "n": "HoHoHo! Christmas market – Tapinería",
+   "s": "2026-12-18",
+   "e": "2027-01-05",
+   "v": "Mercado de Tapinería, Plaza del Mercado de Tapinería, València",
+   "k": "market",
+   "u": "https://www.hellovalencia.es/mercadillos-navidad-valencia/",
+   "d": {
+    "en": "📍 Mercado de Tapinería, a small square in the old town between the Cathedral and the Mercado Central. Fashion, accessories, art, antiques and food. Weekdays 11:00–14:00 and 17:00–20:30, weekends 11:00–20:30; 5 Jan 11:00–15:00; closed 1 Jan.",
+    "es": "📍 Mercado de Tapinería, una placita del casco antiguo entre la Catedral y el Mercado Central. Moda, complementos, arte, antigüedades y comida. Laborables de 11:00 a 14:00 y de 17:00 a 20:30, fines de semana de 11:00 a 20:30; el 5 de enero de 11:00 a 15:00; cerrado el 1 de enero.",
+    "it": "📍 Mercado de Tapinería, piazzetta del centro storico tra la Cattedrale e il Mercado Central. Moda, accessori, arte, antiquariato e cibo. Feriali 11:00–14:00 e 17:00–20:30, weekend 11:00–20:30; il 5 gennaio 11:00–15:00; chiuso il 1° gennaio.",
+    "de": "📍 Mercado de Tapinería, ein kleiner Platz in der Altstadt zwischen Kathedrale und Mercado Central. Mode, Accessoires, Kunst, Antiquitäten und Essen. Werktags 11:00–14:00 und 17:00–20:30, Wochenende 11:00–20:30; 5. Jan. 11:00–15:00; 1. Jan. geschlossen.",
+    "fr": "📍 Mercado de Tapinería, petite place de la vieille ville entre la cathédrale et le Mercado Central. Mode, accessoires, art, antiquités et restauration. En semaine 11h00–14h00 et 17h00–20h30, week-end 11h00–20h30 ; le 5 janvier 11h00–15h00 ; fermé le 1er janvier.",
+    "pt": "📍 Mercado de Tapinería, pracinha do centro histórico entre a Catedral e o Mercado Central. Moda, acessórios, arte, antiguidades e comida. Dias úteis das 11:00 às 14:00 e das 17:00 às 20:30, fins de semana das 11:00 às 20:30; a 5 de janeiro das 11:00 às 15:00; fechado a 1 de janeiro.",
+    "va": "📍 Mercat de Tapineria, una placeta del nucli antic entre la Catedral i el Mercat Central. Moda, complements, art, antiguitats i menjar. Feiners d'11:00 a 14:00 i de 17:00 a 20:30, caps de setmana d'11:00 a 20:30; el 5 de gener d'11:00 a 15:00; tancat l'1 de gener."
+   }
+  },
+  {
    "id": "navmagicas26",
    "n": "Navidades Mágicas",
    "s": "2026-12-21",
@@ -399,6 +437,43 @@
     "fr": "Spectacle de magie de Noël pour toute la famille.",
     "pt": "Espetáculo de magia de Natal para toda a família.",
     "va": "Espectacle de màgia nadalenc per a tota la família."
+   }
+  },
+  {
+   "id": "plazeta26",
+   "n": "Valencia Christmas Market (ice rink) – La PlaZeta",
+   "s": "2026-12-24",
+   "e": "2027-01-05",
+   "v": "Teatro La PlaZeta, Av. del Primado Reig 8, València",
+   "k": "market",
+   "u": "https://www.visitvalencia.com/agenda-valencia/mercadillos-para-tus-compras-navidenas-en-valencia",
+   "d": {
+    "en": "📍 Outside Teatro La PlaZeta, Av. del Primado Reig 8 (Benimaclet/Primado Reig area). Christmas village with a 400 m² ice rink, model train, inflatables, food trucks and Elfolandia for kids. Free entry; rink and rides 3–8 €.",
+    "es": "📍 Frente al Teatro La PlaZeta, Av. del Primado Reig 8 (zona Primado Reig/Benimaclet). Pueblo navideño con pista de hielo de 400 m², tren en miniatura, hinchables, food trucks y Elfolandia para niños. Entrada libre; pista y atracciones de 3 a 8 €.",
+    "it": "📍 Davanti al Teatro La PlaZeta, Av. del Primado Reig 8 (zona Primado Reig/Benimaclet). Villaggio natalizio con pista di pattinaggio di 400 m², trenino, gonfiabili, food truck ed Elfolandia per bambini. Ingresso libero; pista e attrazioni 3–8 €.",
+    "de": "📍 Vor dem Teatro La PlaZeta, Av. del Primado Reig 8 (Gegend Primado Reig/Benimaclet). Weihnachtsdorf mit 400 m² Eisbahn, Modelleisenbahn, Hüpfburgen, Foodtrucks und Elfolandia für Kinder. Eintritt frei; Eisbahn und Attraktionen 3–8 €.",
+    "fr": "📍 Devant le Teatro La PlaZeta, Av. del Primado Reig 8 (quartier Primado Reig/Benimaclet). Village de Noël avec patinoire de 400 m², petit train, structures gonflables, food trucks et Elfolandia pour les enfants. Entrée libre ; patinoire et attractions 3–8 €.",
+    "pt": "📍 Em frente ao Teatro La PlaZeta, Av. del Primado Reig 8 (zona Primado Reig/Benimaclet). Aldeia de Natal com pista de gelo de 400 m², comboio em miniatura, insufláveis, food trucks e Elfolandia para crianças. Entrada livre; pista e diversões de 3 a 8 €.",
+    "va": "📍 Davant del Teatre La PlaZeta, Av. del Primat Reig 8 (zona Primat Reig/Benimaclet). Poble nadalenc amb pista de gel de 400 m², tren en miniatura, inflables, food trucks i Elfolàndia per a xiquets. Entrada lliure; pista i atraccions de 3 a 8 €."
+   }
+  },
+  {
+   "id": "xmaslluisvives26",
+   "n": "Christmas fair – IES Lluís Vives",
+   "s": "2026-12-24",
+   "e": "2027-01-05",
+   "time": "10:00–22:00",
+   "v": "IES Lluís Vives, C/ de Xàtiva, València",
+   "k": "market",
+   "u": "https://www.visitvalencia.com/agenda-valencia/mercadillos-para-tus-compras-navidenas-en-valencia",
+   "d": {
+    "en": "📍 At the Lluís Vives secondary school on C/ de Xàtiva, opposite the Estació del Nord (metro Xàtiva). Stalls with jewellery, toys, scented candles, plants and decoration.",
+    "es": "📍 En el Instituto Lluís Vives, calle Xàtiva, frente a la Estación del Norte (metro Xàtiva). Puestos de bisutería, juguetes, velas aromáticas, plantas y decoración.",
+    "it": "📍 All'istituto Lluís Vives, calle Xàtiva, di fronte alla Estació del Nord (metro Xàtiva). Bancarelle di bigiotteria, giocattoli, candele profumate, piante e decorazioni.",
+    "de": "📍 Im Gymnasium Lluís Vives, Calle Xàtiva, gegenüber dem Nordbahnhof (Metro Xàtiva). Stände mit Schmuck, Spielzeug, Duftkerzen, Pflanzen und Deko.",
+    "fr": "📍 Au lycée Lluís Vives, calle Xàtiva, face à la gare du Nord (métro Xàtiva). Stands de bijoux, jouets, bougies parfumées, plantes et décoration.",
+    "pt": "📍 No liceu Lluís Vives, calle Xàtiva, em frente à Estação do Norte (metro Xàtiva). Bancas de bijuteria, brinquedos, velas aromáticas, plantas e decoração.",
+    "va": "📍 A l'Institut Lluís Vives, carrer de Xàtiva, davant de l'Estació del Nord (metro Xàtiva). Parades de bijuteria, joguets, espelmes aromàtiques, plantes i decoració."
    }
   },
   {
@@ -493,6 +568,42 @@
    }
   },
   {
+   "id": "santocaliz27",
+   "n": "The story of the Holy Chalice – free immersive experience",
+   "s": "2027-01-01",
+   "e": "2027-02-28",
+   "v": "Almudín",
+   "k": "art",
+   "u": "https://www.visitvalencia.com/agenda-valencia/la-historia-del-santo-caliz-cobra-vida-en-una-experiencia-inmersiva-gratuita-en-el",
+   "d": {
+    "en": "Free immersive experience on the history of the Holy Chalice kept in Valencia Cathedral.",
+    "es": "Experiencia inmersiva gratuita sobre la historia del Santo Cáliz de la Catedral de València.",
+    "it": "Esperienza immersiva gratuita sulla storia del Santo Calice della Cattedrale di Valencia.",
+    "de": "Kostenlose immersive Erfahrung zur Geschichte des Heiligen Kelchs der Kathedrale von Valencia.",
+    "fr": "Expérience immersive gratuite sur l'histoire du Saint Calice de la cathédrale de Valence.",
+    "pt": "Experiência imersiva gratuita sobre a história do Santo Cálice da Catedral de Valência.",
+    "va": "Experiència immersiva gratuïta sobre la història del Sant Calze de la Catedral de València."
+   }
+  },
+  {
+   "id": "bancaja27",
+   "n": "García Ibáñez, Girbent & Michavila – exhibitions",
+   "s": "2027-01-01",
+   "e": "2027-02-14",
+   "v": "Fundación Bancaja",
+   "k": "art",
+   "u": "https://www.visitvalencia.com/agenda-valencia/garcia-ibanez-girbent-y-michavila-exposiciones-de-arte-contemporaneo-en-la",
+   "d": {
+    "en": "Three exhibitions of contemporary Valencian art.",
+    "es": "Tres exposiciones de arte contemporáneo valenciano.",
+    "it": "Tre mostre di arte contemporanea valenciana.",
+    "de": "Drei Ausstellungen zeitgenössischer valencianischer Kunst.",
+    "fr": "Trois expositions d'art contemporain valencien.",
+    "pt": "Três exposições de arte contemporânea valenciana.",
+    "va": "Tres exposicions d'art contemporani valencià."
+   }
+  },
+  {
    "id": "harry27",
    "n": "Harry Sinfónico",
    "s": "2027-01-02",
@@ -553,16 +664,16 @@
    "s": "2027-01-03",
    "e": "2027-01-06",
    "time": "09:00–22:00",
-   "v": "Around Mercado del Cabanyal",
+   "v": "Mercado del Cabanyal, València",
    "k": "market",
    "d": {
-    "en": "Traditional toy and gift stalls by the seaside market for last-minute Kings' presents; open until 05:00 on the night of 5 Jan.",
-    "es": "Puestos tradicionales de juguetes y regalos junto al mercado del Cabanyal para Reyes; la noche del 5 ene abre hasta las 05:00.",
-    "it": "Bancarelle tradizionali di giocattoli e regali vicino al mercato del Cabanyal per l'Epifania; la notte del 5 gen aperto fino alle 05:00.",
-    "de": "Traditionelle Spielzeug- und Geschenkstände am Markt im Cabanyal für Dreikönigsgeschenke; in der Nacht zum 6. Jan. bis 05:00 geöffnet.",
-    "fr": "Stands traditionnels de jouets et cadeaux près du marché du Cabanyal pour les Rois ; ouvert jusqu'à 5h dans la nuit du 5 janv.",
-    "pt": "Bancas tradicionais de brinquedos e presentes junto ao mercado do Cabanyal para os Reis; na noite de 5 jan. abre até às 05:00.",
-    "va": "Parades tradicionals de joguets i regals al voltant del mercat del Cabanyal per als Reis; la nit del 5 de gener obri fins a les 05.00."
+    "en": "📍 In the streets around the Mercado del Cabanyal (seaside Cabanyal district). Around 129 traditional stalls with toys, sweets and gifts for Three Kings; 9:00–22:00, and on the night of 5 Jan until 05:00.",
+    "es": "📍 En las calles que rodean el Mercado del Cabanyal (barrio marinero). Unos 129 puestos tradicionales de juguetes, dulces y regalos de Reyes; de 9:00 a 22:00 y la noche del 5 de enero hasta las 05:00.",
+    "it": "📍 Nelle strade intorno al Mercado del Cabanyal (quartiere marinaro). Circa 129 bancarelle tradizionali di giocattoli, dolci e regali per l'Epifania; 9:00–22:00, la notte del 5 gennaio fino alle 05:00.",
+    "de": "📍 In den Straßen rund um den Mercado del Cabanyal (altes Fischerviertel). Rund 129 traditionelle Stände mit Spielzeug, Süßem und Geschenken zu Dreikönig; 9:00–22:00, in der Nacht zum 6. Jan. bis 05:00.",
+    "fr": "📍 Dans les rues autour du Mercado del Cabanyal (quartier maritime). Environ 129 stands traditionnels de jouets, friandises et cadeaux pour les Rois ; 9h00–22h00, et la nuit du 5 janvier jusqu'à 5h00.",
+    "pt": "📍 Nas ruas à volta do Mercado del Cabanyal (bairro piscatório). Cerca de 129 bancas tradicionais de brinquedos, doces e presentes de Reis; das 9:00 às 22:00 e na noite de 5 de janeiro até às 05:00.",
+    "va": "📍 Als carrers que envolten el Mercat del Cabanyal (barri mariner). Unes 129 parades tradicionals de joguets, dolços i regals de Reis; de 9:00 a 22:00 i la nit del 5 de gener fins a les 05:00."
    }
   },
   {
@@ -714,6 +825,23 @@
    }
   },
   {
+   "id": "tab27",
+   "n": "Triángulo de Amor Bizarro – Declive",
+   "s": "2027-01-09",
+   "v": "Sala Moon",
+   "k": "concert",
+   "u": "https://dice.fm/partner/tickets/event/oedlk5-tringulo-de-amor-bizarro-declive-9th-jan-sala-moon-valencia-tickets",
+   "d": {
+    "en": "The Galician indie-noise band on their Declive tour.",
+    "es": "La banda gallega de indie-noise presenta su gira Declive.",
+    "it": "La band galiziana indie-noise presenta il tour Declive.",
+    "de": "Die galicische Indie-Noise-Band auf Declive-Tour.",
+    "fr": "Le groupe galicien d'indie-noise présente sa tournée Declive.",
+    "pt": "A banda galega de indie-noise apresenta a digressão Declive.",
+    "va": "La banda gallega d'indie-noise presenta la gira Declive."
+   }
+  },
+  {
    "id": "10k27",
    "n": "10K Valencia Ibercaja",
    "s": "2027-01-10",
@@ -754,7 +882,7 @@
    "id": "vb-bilbao27",
    "n": "Valencia Basket – Surne Bilbao Basket",
    "s": "2027-01-10",
-   "time": "16:30",
+   "time": "19:00",
    "v": "Roig Arena",
    "k": "sport",
    "sp": "basketball",
@@ -826,6 +954,43 @@
    "u": "https://www.visitvalencia.com/agenda-valencia/concierto-de-walls-en-valencia"
   },
   {
+   "id": "lud-espanyol27",
+   "n": "Levante UD – RCD Espanyol",
+   "s": "2027-01-15",
+   "v": "Estadi Ciutat de València",
+   "k": "sport",
+   "sp": "football",
+   "d": {
+    "en": "LaLiga match.",
+    "es": "Partido de LaLiga.",
+    "it": "Partita di LaLiga.",
+    "de": "LaLiga-Spiel.",
+    "fr": "Match de LaLiga.",
+    "pt": "Jogo da LaLiga.",
+    "va": "Partit de LaLiga."
+   },
+   "u": "https://www.levanteud.com/es/",
+   "time": "21:00"
+  },
+  {
+   "id": "cortacable27",
+   "n": "Corta el cable rojo (improv comedy)",
+   "s": "2027-01-15",
+   "e": "2027-01-17",
+   "v": "Teatre Talia",
+   "k": "show",
+   "u": "https://entradas.teatroenvalencia.com/espectaculo/corta-el-cable-rojo/TALCABLEROJO",
+   "d": {
+    "en": "Improv comedy in Spanish where the audience decides how the story goes.",
+    "es": "Comedia de improvisación en la que el público decide el rumbo de la historia.",
+    "it": "Commedia d'improvvisazione (in spagnolo) in cui il pubblico decide la storia.",
+    "de": "Improvisationskomödie (auf Spanisch), bei der das Publikum die Handlung bestimmt.",
+    "fr": "Comédie d'improvisation (en espagnol) où le public décide de l'histoire.",
+    "pt": "Comédia de improviso (em espanhol) em que o público decide o rumo da história.",
+    "va": "Comèdia d'improvisació en què el públic decidix el rumb de la història."
+   }
+  },
+  {
    "id": "dalma27",
    "n": "Sergio Dalma – Ritorno a Via Dalma",
    "s": "2027-01-16",
@@ -860,24 +1025,6 @@
     "va": "El pop-punk més festiu de la banda madrilenya, en gira."
    },
    "u": "https://www.visitvalencia.com/agenda-valencia/concierto-de-la-la-love-you-en-valencia"
-  },
-  {
-   "id": "lud-espanyol27",
-   "n": "Levante UD – RCD Espanyol",
-   "s": "2027-01-17",
-   "v": "Estadi Ciutat de València",
-   "k": "sport",
-   "sp": "football",
-   "d": {
-    "en": "LaLiga match. Kick-off time to be confirmed (date may move by a day).",
-    "es": "Partido de LaLiga. Horario por confirmar (la fecha puede moverse un día).",
-    "it": "Partita di LaLiga. Orario da confermare (la data può slittare di un giorno).",
-    "de": "LaLiga-Spiel. Anstoßzeit noch offen (Termin kann sich um einen Tag verschieben).",
-    "fr": "Match de LaLiga. Horaire à confirmer (la date peut bouger d'un jour).",
-    "pt": "Jogo da LaLiga. Horário por confirmar (a data pode mudar um dia).",
-    "va": "Partit de LaLiga. Horari per confirmar (la data pot moure's un dia)."
-   },
-   "u": "https://www.levanteud.com/es/"
   },
   {
    "id": "vbcf-mallorca27",
@@ -934,6 +1081,23 @@
     "va": "Bàsquet de la Lliga Endesa (ACB)."
    },
    "u": "https://www.valenciabasket.com/"
+  },
+  {
+   "id": "santantoni27",
+   "n": "Sant Antoni del Porquet – blessing of the animals",
+   "s": "2027-01-17",
+   "v": "Calle Sagunto, València",
+   "k": "other",
+   "u": "https://www.visitvalencia.com/agenda-valencia/fiestas/festividad-san-antonio-abad",
+   "d": {
+    "en": "Thousands of pets, horses and carriages parade along Calle Sagunto to be blessed; bonfire and fireworks on the eve (16 Jan, 21:30) and the Mercat del Porrat.",
+    "es": "Miles de mascotas, caballos y carruajes desfilan por la calle Sagunto para recibir la bendición; hoguera y fuegos la víspera (16 de enero, 21:30) y Mercat del Porrat.",
+    "it": "Migliaia di animali, cavalli e carrozze sfilano lungo calle Sagunto per la benedizione; falò e fuochi la vigilia (16 gennaio, 21:30) e Mercat del Porrat.",
+    "de": "Tausende Haustiere, Pferde und Kutschen ziehen zur Segnung durch die Calle Sagunto; Feuer und Feuerwerk am Vorabend (16. Jan., 21:30) und Mercat del Porrat.",
+    "fr": "Des milliers d'animaux, chevaux et calèches défilent calle Sagunto pour être bénis ; feu de joie et feux d'artifice la veille (16 janvier, 21h30) et Mercat del Porrat.",
+    "pt": "Milhares de animais, cavalos e carruagens desfilam pela calle Sagunto para receber a bênção; fogueira e fogo de artifício na véspera (16 de janeiro, 21:30) e Mercat del Porrat.",
+    "va": "Milers de mascotes, cavalls i carruatges desfilen pel carrer de Sagunt per a rebre la benedicció; foguera i focs la vespra (16 de gener, 21:30) i Mercat del Porrat."
+   }
   },
   {
    "id": "donafrancisquita27",
@@ -1028,6 +1192,24 @@
    }
   },
   {
+   "id": "trifonov27",
+   "n": "Daniil Trifonov – piano recital",
+   "s": "2027-01-20",
+   "time": "19:30",
+   "v": "Palau de la Música (Sala Iturbi)",
+   "k": "concert",
+   "u": "https://www.planomato.com/es/valencia/p/concierto-daniil-trifonov-valencia",
+   "d": {
+    "en": "Recital by one of the world's most acclaimed pianists. Tickets 20–40 €.",
+    "es": "Recital de uno de los pianistas más aclamados del mundo. Entradas de 20 a 40 €.",
+    "it": "Recital di uno dei pianisti più acclamati al mondo. Biglietti 20–40 €.",
+    "de": "Klavierabend eines der gefeiertsten Pianisten der Welt. Tickets 20–40 €.",
+    "fr": "Récital de l'un des pianistes les plus acclamés au monde. Billets 20–40 €.",
+    "pt": "Recital de um dos pianistas mais aclamados do mundo. Bilhetes de 20 a 40 €.",
+    "va": "Recital d'un dels pianistes més aclamats del món. Entrades de 20 a 40 €."
+   }
+  },
+  {
    "id": "vb-asvel27",
    "n": "Valencia Basket – LDLC ASVEL Villeurbanne",
    "s": "2027-01-21",
@@ -1066,6 +1248,24 @@
    "u": "https://www.visitvalencia.com/agenda-valencia/concierto-de-xoel-lopez-en-roig-arena"
   },
   {
+   "id": "santvicent27",
+   "n": "Sant Vicent Màrtir – patron saint's day",
+   "s": "2027-01-22",
+   "time": "11:30",
+   "v": "Catedral de València",
+   "k": "other",
+   "u": "https://www.visitvalencia.com/agenda-valencia/fiestas/festividad-san-vicente-martir-valencia",
+   "d": {
+    "en": "Local holiday in Valencia: solemn mass at the Cathedral and procession through the old town (Plaza de la Reina, C/ de la Mar, Almoina). Some shops and museums may close.",
+    "es": "Festivo local en València: misa solemne en la Catedral y procesión por el centro histórico (plaza de la Reina, calle de la Mar, Almoina). Algunas tiendas y museos pueden cerrar.",
+    "it": "Festa locale a Valencia: messa solenne in Cattedrale e processione nel centro storico (Plaza de la Reina, calle de la Mar, Almoina). Alcuni negozi e musei possono chiudere.",
+    "de": "Lokaler Feiertag in Valencia: Festmesse in der Kathedrale und Prozession durch die Altstadt (Plaza de la Reina, Calle de la Mar, Almoina). Manche Läden und Museen schließen.",
+    "fr": "Jour férié local à Valence : messe solennelle à la cathédrale et procession dans la vieille ville (Plaza de la Reina, calle de la Mar, Almoina). Certains commerces et musées peuvent fermer.",
+    "pt": "Feriado local em Valência: missa solene na Catedral e procissão pelo centro histórico (Plaza de la Reina, calle de la Mar, Almoina). Algumas lojas e museus podem fechar.",
+    "va": "Festiu local a València: missa solemne a la Catedral i processó pel centre històric (plaça de la Reina, carrer de la Mar, Almoina). Algunes botigues i museus poden tancar."
+   }
+  },
+  {
    "id": "muse27",
    "n": "Muse – The Wow! Signal Tour",
    "s": "2027-01-23",
@@ -1082,6 +1282,42 @@
     "va": "Els gegants del rock britànic toquen dos nits a València. Consulta l'hora a l'entrada."
    },
    "u": "https://www.visitvalencia.com/agenda-valencia/concierto-de-muse-en-roig-arena"
+  },
+  {
+   "id": "belen27",
+   "n": "Belén Aguilera",
+   "s": "2027-01-23",
+   "time": "21:00",
+   "v": "Palau de les Arts",
+   "k": "concert",
+   "u": "https://www.ticketle.es/en/belen-aguilera-valencia-tickets-23-01-2027/event/751889",
+   "d": {
+    "en": "The Catalan singer-songwriter brings her most danceable live show. Recommended 16+.",
+    "es": "La cantautora catalana presenta su directo más bailable. Edad recomendada: +16.",
+    "it": "La cantautrice catalana porta il suo live più ballabile. Età consigliata: 16+.",
+    "de": "Die katalanische Singer-Songwriterin mit ihrer tanzbarsten Live-Show. Empfohlen ab 16.",
+    "fr": "La chanteuse catalane présente son live le plus dansant. Recommandé dès 16 ans.",
+    "pt": "A cantautora catalã apresenta o seu concerto mais dançável. Idade recomendada: 16+.",
+    "va": "La cantautora catalana presenta el seu directe més ballable. Edat recomanada: +16."
+   }
+  },
+  {
+   "id": "carlosares27",
+   "n": "Carlos Ares – La Boca del Lobo",
+   "s": "2027-01-23",
+   "time": "21:00",
+   "v": "Roig Arena (Sala Auditorio)",
+   "k": "concert",
+   "u": "https://www.roigarena.com/en/event/carlos-ares-20270123/",
+   "d": {
+    "en": "The Galician singer-songwriter closes his tour. Sold out.",
+    "es": "El cantautor gallego cierra su gira. Entradas agotadas.",
+    "it": "Il cantautore galiziano chiude il suo tour. Sold out.",
+    "de": "Der galicische Liedermacher beendet seine Tour. Ausverkauft.",
+    "fr": "Le chanteur galicien clôt sa tournée. Complet.",
+    "pt": "O cantautor galego encerra a sua digressão. Esgotado.",
+    "va": "El cantautor gallec tanca la seua gira. Entrades esgotades."
+   }
   },
   {
    "id": "vcf-sevilla27",
@@ -1137,6 +1373,24 @@
     "fr": "Cent ans d'histoire racontés à travers la danse et la musique de chaque génération.",
     "pt": "Cem anos de história contados através da dança e da música de cada geração.",
     "va": "Cent anys d'història contats a través del ball i la música de cada generació."
+   }
+  },
+  {
+   "id": "cmari27",
+   "n": "C. Marí – Primer Peak Tour",
+   "s": "2027-01-28",
+   "time": "21:00",
+   "v": "Roig Arena (Sala Auditorio)",
+   "k": "concert",
+   "u": "https://www.visitvalencia.com/agenda-valencia/c-mari-arranca-su-gira-primer-peak-tour-en-roig-arena",
+   "d": {
+    "en": "The urban artist kicks off his Primer Peak Tour in Valencia. From 30.60 €.",
+    "es": "El artista urbano arranca en València su Primer Peak Tour. Desde 30,60 €.",
+    "it": "L'artista urban inizia a Valencia il suo Primer Peak Tour. Da 30,60 €.",
+    "de": "Der Urban-Künstler startet seine Primer Peak Tour in Valencia. Ab 30,60 €.",
+    "fr": "L'artiste urbain lance son Primer Peak Tour à Valence. Dès 30,60 €.",
+    "pt": "O artista urbano arranca em Valência a sua Primer Peak Tour. Desde 30,60 €.",
+    "va": "L'artista urbà arranca a València el seu Primer Peak Tour. Des de 30,60 €."
    }
   },
   {
@@ -1304,6 +1558,24 @@
    }
   },
   {
+   "id": "concertgebouw27",
+   "n": "Royal Concertgebouw Orchestra",
+   "s": "2027-02-06",
+   "time": "19:00",
+   "v": "Palau de la Música (Sala Iturbi)",
+   "k": "concert",
+   "u": "https://tickets.palauvalencia.com/entradas/70/royal-concertgebouw-orchestra.html?webfecha=06/02/2027&webhora=19:00",
+   "d": {
+    "en": "The legendary Amsterdam orchestra, one of the best in the world.",
+    "es": "La legendaria orquesta de Ámsterdam, una de las mejores del mundo.",
+    "it": "La leggendaria orchestra di Amsterdam, una delle migliori al mondo.",
+    "de": "Das legendäre Amsterdamer Orchester, eines der besten der Welt.",
+    "fr": "Le légendaire orchestre d'Amsterdam, l'un des meilleurs au monde.",
+    "pt": "A lendária orquestra de Amesterdão, uma das melhores do mundo.",
+    "va": "La llegendària orquestra d'Amsterdam, una de les millors del món."
+   }
+  },
+  {
    "id": "vcf-racing27",
    "n": "Valencia CF – Racing de Santander",
    "s": "2027-02-07",
@@ -1358,6 +1630,24 @@
     "va": "Eurolliga de bàsquet, la màxima competició europea."
    },
    "u": "https://www.valenciabasket.com/"
+  },
+  {
+   "id": "barryb27",
+   "n": "Barry B – Fortuna Tour 27",
+   "s": "2027-02-12",
+   "time": "21:00",
+   "v": "Roig Arena (Sala Auditorio)",
+   "k": "concert",
+   "u": "https://www.roigarena.com/es/event/barry-b-20270212/",
+   "d": {
+    "en": "The Madrid rapper presents his Fortuna Tour 27. Sold out.",
+    "es": "El rapero madrileño presenta su Fortuna Tour 27. Entradas agotadas.",
+    "it": "Il rapper madrileno presenta il suo Fortuna Tour 27. Sold out.",
+    "de": "Der Madrider Rapper präsentiert seine Fortuna Tour 27. Ausverkauft.",
+    "fr": "Le rappeur madrilène présente son Fortuna Tour 27. Complet.",
+    "pt": "O rapper madrileno apresenta a sua Fortuna Tour 27. Esgotado.",
+    "va": "El raper madrileny presenta el seu Fortuna Tour 27. Entrades esgotades."
+   }
   },
   {
    "id": "vcf-alaves27",
