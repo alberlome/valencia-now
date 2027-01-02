@@ -1,5 +1,5 @@
 {
- "version": 34,
+ "version": 35,
  "events": [
   {
    "id": "jury26",
@@ -477,24 +477,6 @@
    }
   },
   {
-   "id": "magia26",
-   "n": "Festival Mundial de Magia",
-   "s": "2026-12-26",
-   "e": "2026-12-31",
-   "v": "Teatro La Rambleta",
-   "k": "show",
-   "u": "https://www.festivalmundialdemagia.com/",
-   "d": {
-    "en": "International magic festival with nightly galas.",
-    "es": "Festival internacional de magia con galas cada día.",
-    "it": "Festival internazionale di magia con gala ogni sera.",
-    "de": "Internationales Zauberfestival mit täglichen Galas.",
-    "fr": "Festival international de magie avec galas chaque soir.",
-    "pt": "Festival internacional de magia com galas diárias.",
-    "va": "Festival internacional de màgia amb gales cada dia."
-   }
-  },
-  {
    "id": "expojove26",
    "n": "Expojove",
    "s": "2026-12-26",
@@ -511,23 +493,6 @@
     "fr": "Salon de Noël pour enfants et familles : jeux, ateliers, spectacles. Dès 3 € (31 déc. 10h–14h, 1er janv. 16h–21h).",
     "pt": "Feira de Natal para crianças e famílias: jogos, oficinas e espetáculos. Desde 3 € (31 dez 10–14h, 1 jan 16–21h).",
     "va": "Fira nadalenca per a xiquets i famílies: jocs, tallers i espectacles. Des de 3 € (31 des. 10–14 h, 1 gen. 16–21 h)."
-   }
-  },
-  {
-   "id": "nochevieja26",
-   "n": "New Year's Eve parties & gala dinners",
-   "s": "2026-12-31",
-   "v": "Various venues",
-   "k": "party",
-   "u": "https://www.visitvalencia.com/agenda-valencia/fiestas-de-nochevieja-2026-en-valencia-cenas-de-gala-fiestas-y-planes-especiales",
-   "d": {
-    "en": "Gala dinners, cotillón parties and clubs open until dawn (Hotel Olympia, Loco Club, Casino Cirsa and more). Book ahead.",
-    "es": "Cenas de gala, cotillones y fiestas hasta el amanecer (Hotel Olympia, Loco Club, Casino Cirsa y más). Reserva con antelación.",
-    "it": "Cene di gala, feste con cotillón e locali aperti fino all'alba (Hotel Olympia, Loco Club, Casino Cirsa e altri). Prenota in anticipo.",
-    "de": "Galadinner, Silvesterpartys und Clubs bis zum Morgen (Hotel Olympia, Loco Club, Casino Cirsa u. a.). Rechtzeitig reservieren.",
-    "fr": "Dîners de gala, réveillons et soirées jusqu'à l'aube (Hotel Olympia, Loco Club, Casino Cirsa et plus). Réservez à l'avance.",
-    "pt": "Jantares de gala, festas de passagem de ano e discotecas até de madrugada (Hotel Olympia, Loco Club, Casino Cirsa e outros). Reserve com antecedência.",
-    "va": "Sopars de gala, cotillons i festes fins a la matinada (Hotel Olympia, Loco Club, Casino Cirsa i més). Reserva amb antelació."
    }
   },
   {
